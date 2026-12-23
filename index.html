@@ -49,9 +49,14 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .soal h3{font-size:19px;line-height:1.35;margin:6px 0 16px}.soal .opts{width:100%}.soal .fb{margin-top:14px;min-height:0;width:100%}
 .cov.sn svg{width:min(64%,220px)}
 @media(max-width:760px){.hero{min-height:440px;padding:18px;border-radius:24px}.hero>svg{height:48%;bottom:92px}.now time{font-size:16px}.hero h1{margin-top:12px;font-size:28px}.hari{grid-template-columns:minmax(0,1fr)}.ttl2{margin-top:30px}.ist,.soal{padding:20px}.soal .opts{grid-template-columns:minmax(0,1fr)}.cov.sn svg{width:76%}}
+.eko{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1.25fr);gap:14px;margin-bottom:22px}.angka{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--line);border-radius:24px}
+.angka div{padding:16px 18px}.angka div+div{border-left:2px solid var(--line)}.angka small,.angka span{display:block;font-size:14px;line-height:1.35}.angka span{color:var(--soft)}.angka b{display:block;font:600 clamp(17px,1.9vw,23px)/1.3 Unbounded,sans-serif;letter-spacing:-.02em}
+.ihsg{background:var(--act);color:var(--actink);border-radius:24px;padding:16px 20px;text-decoration:none;display:flex;align-items:center;gap:12px;justify-content:space-between;line-height:1.35;font-size:14px}.ihsg b{display:block;font-size:16px}.ihsg svg{width:76px;flex:none}
+@media(max-width:900px){.eko{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.eko{gap:10px;margin-bottom:14px}.angka{grid-template-columns:repeat(2,minmax(0,1fr))}.angka div{padding:12px 14px}.angka div:nth-child(3){border-left:0}.angka div:nth-child(n+3){border-top:2px solid var(--line)}}
 </style>
 <section id="v-materi"><div class="w"><div class="hero" id="hero" data-w="siang"><svg id="sky" viewBox="0 0 600 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="ht"><p class="now"><span id="tgl"></span><time id="jam"></time></p><h1><span id="sapa">Halo,</span> mau belajar apa hari ini?</h1><div class="cari"><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div></div>
-<div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><div class="covers" id="covers"></div>
+<div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><section class="eko" aria-label="Angka ekonomi terkini"><div class="angka" id="ek"></div><a class="ihsg" href="#pasar"><span><b>IHSG, saham, dan kurs</b>Lihat grafik dan angka lengkapnya</span><svg viewBox="0 0 120 50" aria-hidden="true"><path d="M4 42 24 30l16 8 20-24 16 12 18-18 22 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
+<div class="covers" id="covers"></div>
 <h2 class="ttl2">Buat hari ini</h2><div class="hari"><div class="ist" id="ist"></div><div class="soal" id="sh"></div></div></div></div></section>
 <style>
 .mkh{background:var(--c);color:var(--k);border-radius:28px;padding:24px 28px 28px;position:relative;overflow:hidden;min-height:230px}.mkh svg{position:absolute;right:0;bottom:0;width:290px}.mkh>*:not(svg){position:relative;z-index:1}.mkh h1{font-size:clamp(26px,4vw,42px);max-width:13em;margin:12px 0 10px}.mkh p{margin:0;max-width:44ch}
@@ -80,6 +85,16 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .rep{margin:14px 0 0 18px;padding:12px 16px;border-radius:4px 18px 18px 18px;background:var(--pane)}.rep.d{background:#ffd43b;color:var(--k)}.rep.d .who,.rep.d b{color:var(--k)}.lnk{min-height:44px;border:0;background:none;padding:0;font-weight:700;text-decoration:underline;cursor:pointer}
 @media(max-width:860px){.disk{grid-template-columns:minmax(0,1fr)}}#ask{display:none}@media(max-width:860px){#ask{display:inline-flex;margin-bottom:18px}}@media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.chips button{flex:none}}
 </style>
+<style>
+.tv{height:520px;border:2px solid var(--line);border-radius:24px;overflow:hidden}.tv>div{height:100%}.cat{color:var(--soft);font-size:14px;margin:10px 0 0;max-width:80ch}
+.dua{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:start}.dua h2,.ttl3{font-size:clamp(22px,2.6vw,30px);margin:40px 0 14px}
+.kurs{width:100%;border-collapse:collapse}.kurs td,.kurs th{padding:11px 4px;border-bottom:1px solid var(--line);text-align:left}.kurs td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.kurs small{color:var(--soft);font-weight:500;margin-left:6px}
+.mak{border-bottom:1px solid var(--line);padding:0 0 18px;margin-bottom:18px}.mak h3{font-size:17px}.mak .big2{font:600 34px/1.2 Unbounded,sans-serif;letter-spacing:-.02em;margin:6px 0}.mak p{margin:0 0 6px}.mak small{color:var(--soft);font-size:14px}
+@media(max-width:760px){.dua{grid-template-columns:minmax(0,1fr);gap:0}.tv{height:440px}}
+</style>
+<section id="v-pasar" hidden><div class="w"><a class="back" href="#materi">Kembali ke halaman awal</a><h1 class="ttl">Pantau ekonomi</h1><p class="lead">Angka nyata untuk bahan diskusi di kelas. Pilih nama di atas grafik untuk berganti saham.</p>
+<div class="tv" id="tv"></div><p class="cat">Grafik dari <a href="https://id.tradingview.com/symbols/IDX-COMPOSITE/" target="_blank" rel="noopener">TradingView</a>. Harga saham di sini adalah data penutupan, bukan detik ini juga. Untuk harga saat bursa buka, lihat <a href="https://www.idx.co.id/id" target="_blank" rel="noopener">situs Bursa Efek Indonesia</a>. Ditampilkan untuk belajar, bukan ajakan membeli atau menjual.</p>
+<div class="dua"><div><h2>Kurs rupiah</h2><table class="kurs"><tbody id="ku"></tbody></table><p class="cat" id="kn"></p></div><div><h2>Indikator ekonomi</h2><div id="mk"></div></div></div></div></section>
 <section id="v-diskusi" hidden><div class="w"><h1 class="ttl">Ruang diskusi</h1><p class="lead">Ada materi yang bikin bingung? Tulis di sini. Pertanyaanmu bisa jadi jawaban buat teman yang lain.</p>
 <button class="btn" id="ask" type="button">Tulis pertanyaan</button><div class="disk"><div><div class="chips" id="dc"></div><div id="dl"></div></div>
 <form id="df"><h2 id="dh">Tulis pertanyaan</h2><div><label for="fn">Nama</label><input class="in" id="fn" maxlength="60" autocomplete="name" required></div><div><label for="fk">Kelas</label><input class="in" id="fk" maxlength="40" placeholder="Misal: II-A" required></div><div id="fmw"><label for="fm">Mata kuliah</label><select class="in" id="fm"></select></div><div><label for="ft">Isi</label><textarea class="in" id="ft" maxlength="1000" required></textarea></div><button class="btn">Kirim</button><button class="lnk" type="button" id="fx" hidden>Batal membalas</button><p id="fs" role="status">Tampil setelah disetujui dosen. Jangan tulis nomor HP atau data pribadi.</p></form></div></div></section>
@@ -93,7 +108,7 @@ label{display:block;font-weight:700;margin-bottom:6px}
 <div class="app" style="background:#5fd4c4"><h2>SiPRIMA UMKM</h2><p>Hitung biaya produk, titik impas, dan harga jual yang pas untuk usaha kecil.</p><small>Dikembangkan bersama Tofan Ibrahim.</small><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M110 60h180v78H110z" fill="#fff"/><path d="M95 22h210l18 42H77z" fill="#1c1836"/><path d="M118 64a18 18 0 0 1-41 0zM200 64a20 20 0 0 1-41 0zM282 64a20 20 0 0 1-41 0z" fill="#ff8db4"/><path d="M159 64a20 20 0 0 1-41 0zM241 64a20 20 0 0 1-41 0zM323 64a20 20 0 0 1-41 0z" fill="#ffd43b"/><path d="M130 96h44v42h-44z" fill="#1c1836"/><path d="M196 96h76v26h-76z" fill="#8fb8ff"/><path d="M60 138h280" stroke="#1c1836" stroke-width="4"/></svg><a class="btn" href="https://sites.google.com/unsil.ac.id/siprima" target="_blank" rel="noopener">Buka SiPRIMA</a></div></div></div></section>
 <section id="v-profil" hidden><div class="w"><div class="me"><h1>Andri Helmi Munawar</h1><p>Dosen Fakultas Ekonomi dan Bisnis, Universitas Siliwangi<br>Dosen STISIP Bina Putera Banjar</p><p>Ruang ini tempat berbagi bahan ajar untuk mahasiswa di semua kelas yang saya ampu.</p><a class="btn" href="https://scholar.google.co.id/citations?user=c2iINvAAAAAJ&amp;hl=id" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://www.youtube.com/@andrihelmi6058" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://www.instagram.com/andrihelmi" target="_blank" rel="noopener">Instagram</a></div>
 <div class="kar"><h2>Karya</h2><div class="chips" id="kc"></div><div class="res" id="kl"></div><button class="btn alt" id="km" type="button">Tampilkan semua</button></div></div></section>
-</main><footer><div class="w">Bahan ajar untuk keperluan belajar. Cantumkan sumber bila mengutip.</div></footer>
+</main><footer><div class="w"><b>© <span id="th">2026</span> Andri Helmi Munawar</b><br>Ilmu bertambah saat dibagikan. Selamat belajar!</div></footer>
 <script type="text/plain" id="data">
 #statistika|Statistika|stat|Dari menyajikan data sampai analisis regresi.
 @Statistika
@@ -285,6 +300,11 @@ Silabus|Silabus|1kJyUjl_Zy1f7cd11g-YltgCAsDFZ3wNF
 2021|Pengembangan Kompetensi Mahasiswa Melalui Pelatihan Magang Online Saat Pandemi Covid 19|Bantenese|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:7PzlFSSx8tAC
 2020|Optimalisasi Kawasan Rumah Pangan Lestari dengan Budikdamber untuk Meningkatkan Ketahanan Pangan Masyarakat di Masa Pandemic Covid-19 di Desa Sukamahi Kecamatan Sukaratu|KOMMAS: Jurnal Pengabdian kepada Masyarakat|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:QIV2ME_5wuYC
 </script>
+<script type="text/plain" id="makro">
+Inflasi tahunan|3,01%|November 2026|3,23% pada Oktober 2026|BPS|https://www.bps.go.id/en/pressrelease/2026/12/01/170382/inflasi-year-on-year--y-on-y--pada-november-2026-sebesar-3-01-persen-.html|Kenaikan harga barang dan jasa secara umum dibandingkan bulan yang sama tahun lalu.
+BI-Rate|6,25%|16 Desember 2026|6,00% pada November 2026|Bank Indonesia|https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx|Suku bunga acuan. Kalau naik, bunga kredit dan simpanan cenderung ikut naik.
+Pertumbuhan ekonomi|5,47%|Triwulan III 2026|5,29% pada triwulan II 2026|BPS|https://www.bps.go.id/id|Kenaikan produk domestik bruto dibandingkan triwulan yang sama tahun lalu.
+</script>
 <script type="text/plain" id="istilah">
 statistika|Median|Nilai yang tepat berada di tengah setelah data diurutkan. Lebih tahan terhadap nilai ekstrem dibanding rata-rata.
 manajemen-keuangan|Nilai waktu uang|Uang yang diterima hari ini lebih berharga daripada jumlah yang sama di masa depan, karena bisa diinvestasikan.
@@ -381,6 +401,17 @@ let hr=-1;function harian(){const n=Math.floor(wib()/864e5);if(n===hr)return;hr=
  $('ist').className='ist '+b.c;$('ist').innerHTML=`<b>Istilah hari ini</b><h3>${e(j)}</h3><p>${e(t)}</p><a href="#${c}">Pelajari di ${e(b.n)}</a>`;
  const L=Object.entries(Q).flatMap(([k,q])=>q.map(x=>[k,x])),[qc,x]=L[n*5%L.length],o=mix(x.o),z=$('sh');z.className='soal';z.innerHTML=`<b>Soal hari ini, ${e(by(qc).n)}</b><h3>${e(x.q)}</h3><div class="opts">${o.map((v,i)=>`<button type="button" data-o="${i}">${e(v)}</button>`).join('')}</div><div class="fb" role="status"></div>`;
  z.onclick=v=>{const a=v.target.dataset.o;if(a==null)return;z.querySelectorAll('.opts button').forEach((y,i)=>{y.disabled=true;if(o[i]===x.o[0])y.className='ok';else if(i==a)y.className='no'});z.querySelector('.fb').innerHTML=`<span><b>${o[a]===x.o[0]?'Benar!':'Belum tepat.'}</b> ${e(x.w)}</span><a class="btn" href="#kuis" data-go="${qc}">Lanjut kuis</a>`}}
+const M=$('makro').textContent.trim().split('\n').map(l=>l.split('|')),rp=(n,d=0)=>'Rp'+n.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d});
+const VAL=[['USD','Dolar AS',1],['EUR','Euro',1],['SGD','Dolar Singapura',1],['MYR','Ringgit Malaysia',1],['CNY','Yuan Tiongkok',1],['SAR','Riyal Saudi',1],['AUD','Dolar Australia',1],['JPY','Yen Jepang',100]];
+let KU=get('kurs');function ekon(){const t=KU&&new Date(KU.t*1e3+252e5),tg=t&&`${t.getUTCDate()} ${BL[t.getUTCMonth()]} ${t.getUTCFullYear()}`;
+ $('ek').innerHTML=`<div><small>1 dolar AS</small><b>${KU?rp(KU.r.IDR):'...'}</b><span>${KU?tg:'Memuat kurs'}</span></div>`+M.map(m=>`<div><small>${e(m[0])}</small><b>${e(m[1])}</b><span>${e(m[2])}</span></div>`).join('');
+ $('ku').innerHTML=KU?VAL.map(([k,n,q])=>`<tr><th>${n}<small>${q} ${k}</small></th><td>${rp(KU.r.IDR/KU.r[k]*q,k==='USD'||KU.r.IDR/KU.r[k]*q>999?0:2)}</td></tr>`).join(''):'<tr><th>Kurs belum bisa dimuat. Cek internet lalu buka ulang halaman ini.</th></tr>';
+ $('kn').innerHTML=`${KU?`Kurs tengah ${tg}, diperbarui sekali sehari. Kurs jual dan beli di bank berbeda. `:''}Sumber: <a href="https://www.exchangerate-api.com" ${A}>Rates By Exchange Rate API</a>. Kurs acuan resmi: <a href="https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx" ${A}>JISDOR Bank Indonesia</a>.`;
+ $('mk').innerHTML=M.map(m=>`<div class="mak"><h3>${e(m[0])}</h3><div class="big2">${e(m[1])}</div><p>${e(m[6])}</p><small>${e(m[2])}. Sebelumnya ${e(m[3])}. Sumber: <a href="${e(m[5])}" ${A}>${e(m[4])}</a></small></div>`).join('')}
+function kurs(){if(KU&&Date.now()<KU.x*1e3)return;fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{if(d.result!=='success'||!d.rates.IDR)return;const r={IDR:d.rates.IDR};for(const [k] of VAL)r[k]=d.rates[k];KU={t:d.time_last_update_unix,x:d.time_next_update_unix,r};put('kurs',KU);ekon()}).catch(()=>{})}
+let tvd=0;function pasar(){if(tvd)return;tvd=1;const b=$('tv'),d=document.createElement('div'),q=document.createElement('script');b.className='tv tradingview-widget-container';d.className='tradingview-widget-container__widget';q.async=true;q.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';
+ q.textContent=JSON.stringify({symbols:[['IHSG','IDX:COMPOSITE|3M'],['BBCA','IDX:BBCA|3M'],['BBRI','IDX:BBRI|3M'],['BMRI','IDX:BMRI|3M'],['TLKM','IDX:TLKM|3M'],['ASII','IDX:ASII|3M'],['Dolar/Rupiah','FX_IDC:USDIDR|3M'],['Emas dunia','OANDA:XAUUSD|3M']],chartOnly:false,width:'100%',height:'100%',autosize:true,locale:'id',colorTheme:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light',showVolume:false,hideDateRanges:false,scalePosition:'right',scaleMode:'Normal',fontSize:'12',noTimeScale:false,valuesTracking:'1',changeMode:'price-and-percent',chartType:'area',dateRanges:['1m|1D','3m|1D','12m|1D','60m|1W','all|1M']});
+ q.onerror=()=>{b.innerHTML='<p style="padding:20px">Grafik belum bisa dimuat. Cek internet lalu muat ulang halaman ini.</p>'};b.append(d,q)}
 function find(){
  const s=$('q').value.trim().toLowerCase(),on=s.length>1;$('res').hidden=!on;$('home').hidden=on;if(!on)return;
  const w=s.split(/\s+/),ok=t=>w.every(x=>t.toLowerCase().includes(x)),r=C.flatMap(c=>c.s.flatMap(b=>b.m.length?b.m.filter(m=>ok(c.n+' '+m.j)).map(m=>[c,m,b]):ok(b.n+" "+c.c)?[[c,null,b]]:[]));
@@ -418,15 +449,15 @@ $('qc').onclick=v=>{const k=v.target.dataset.k;if(k)quiz(k)};$('dc').onclick=v=>
 document.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;if(a.dataset.c)put('terakhir',{c:a.dataset.c,u:a.getAttribute('href')});if(a.dataset.go){dk=a.dataset.go;$('fm').value=dk;if(Q[dk])quiz(dk)}});
 $('v-mk').onchange=v=>{const m=cur.s[sb].m[v.target.dataset.i];if(m){if(v.target.checked)done[m.u]=1;else delete done[m.u];put('selesai',done);prog()}};
 $('q').oninput=find;
-function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis','diskusi','aplikasi','profil'].includes(h)?h:'materi';
+function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis','diskusi','aplikasi','profil','pasar'].includes(h)?h:'materi';
  for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+v;
- for(const a of document.querySelectorAll('nav a'))a.getAttribute('href')==='#'+(c?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
- document.title=(c?c.n+' | ':'')+'Ruang Kuliah Andri Helmi';if(c)course(c);else if(v==='materi'){home();find()}else if(v==='diskusi')talk();scrollTo(0,0)}
+ for(const a of document.querySelectorAll('nav a'))a.getAttribute('href')==='#'+(c||v==='pasar'?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ document.title=(c?c.n+' | ':'')+'Ruang Kuliah Andri Helmi';if(c)course(c);else if(v==='materi'){home();find()}else if(v==='diskusi')talk();else if(v==='pasar')pasar();scrollTo(0,0)}
 const W={};{let k;for(const l of $('karya').textContent.trim().split('\n'))if(l[0]==='#')W[k=l.slice(1)]=[];else{const [y,j,t,u]=l.split('|');W[k].push({y,j,t,u:/^https?:/.test(u)?u:u.startsWith('isbn:')?'https://www.google.com/search?tbm=bks&q='+u:u?'https://doi.org/'+u:'https://scholar.google.co.id/scholar?q='+encodeURIComponent('"'+j+'"')})}}
 let wk='Buku',all=0;function works(){const L=W[wk];$('kc').innerHTML=Object.keys(W).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===wk}">${k}</button>`).join('');$('km').hidden=true;
  $('kl').innerHTML=L.map(x=>`<a href="${e(x.u)}" ${A}><span class="yr">${x.y}</span><span><b>${e(x.j)}</b><small>${e(x.t)}</small></span></a>`).join('')}
 $('kc').onclick=v=>{const k=v.target.dataset.k;if(k){wk=k;all=0;works()}};$('km').onclick=()=>{all=1;works()};works();
-addEventListener('hashchange',route);quiz(qk);route();langit();harian();setInterval(()=>{langit();harian()},5e3);
+addEventListener('hashchange',route);quiz(qk);route();ekon();kurs();$('th').textContent=wib().getUTCFullYear();langit();harian();setInterval(()=>{langit();harian()},5e3);
 if(API)fetch(API).then(r=>r.json()).then(d=>{if(Array.isArray(d.diskusi)){T=d.diskusi;talk()}
  for(const m of d.materi||[]){const c=by(m.c);if(c&&m.j&&/^https:\/\//.test(m.u)&&!c.m.some(x=>x.u===m.u)){const x={p:m.p,j:m.j,u:m.u};(c.s.find(b=>b.n===m.s)||c.s[0]).m.push(x);c.m.push(x)}}if(!location.hash.match(/kuis|diskusi/))route()}).catch(()=>{});
 }</script></body></html>
