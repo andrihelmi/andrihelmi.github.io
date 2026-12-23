@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Kuliah Andri Helmi</title>
+<meta name="description" content="Portal e-learning berisi mata kuliah statistika, metode penelitian, keuangan, perbankan, dan bisnis. Mahasiswa memilih mata kuliah, membuka materi per sesi, mencoba kuis kilat, dan membuka aplikasi pendukung. Tampilan kartu warna cerah seperti aplikasi ponsel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Unbounded:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#181530);--ink:light-dark(#1c1836,#f5f3ff);--soft:light-dark(#5c5779,#bcb6de);--line:light-dark(#e3e0ef,#3a3560);--pane:light-dark(#f3f1fb,#252048);--act:light-dark(#1c1836,#ffd43b);--actink:light-dark(#fff,#1c1836);--k:#1c1836}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Plus Jakarta Sans",sans-serif;font-weight:600;line-height:1.18;margin:0;text-wrap:balance;letter-spacing:-.02em}
+b{font-weight:700}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}[hidden]{display:none!important}
+.w{max-width:1200px;margin:auto;padding-inline:20px}:focus-visible{outline:3px solid #ff5c8a;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--act);color:var(--actink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn{padding-block:8px;text-align:center;line-height:1.3}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.stat{--c:#ffd43b}.met{--c:#ff8db4}.mk{--c:#5fd4c4}.alk{--c:#ff9259}.llp{--c:#8fb8ff}.krd{--c:#c4a8ff}.bi{--c:#ff8a80}.bm{--c:#bde56f}.crm{--c:#7fdcf2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><style>.side[hidden],.nodis a[href="#diskusi"]{display:none!important}</style></head><body>
+<style>
+header .w{display:flex;align-items:center;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:600 17px Unbounded,sans-serif;letter-spacing:-.02em}.logo svg{width:36px;height:36px;flex:none}
+nav{display:flex;gap:4px}nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-weight:700;font-size:15px}
+nav svg{display:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav a:hover{background:var(--pane)}nav a[aria-current]{background:var(--act);color:var(--actink)}
+@media(max-width:760px){header .w{min-height:60px}nav{position:fixed;inset:auto 0 0;z-index:9;background:var(--bg);border-top:1px solid var(--line);padding:6px 8px 8px;justify-content:space-around}nav a{flex:1;flex-direction:column;justify-content:center;gap:2px;padding:4px 2px;font-size:13px;min-height:52px;border-radius:14px}nav svg{display:block}body{padding-bottom:76px}}
+</style>
+<header><div class="w"><a class="logo" href="#materi"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#ffd43b"/><path d="m5 25 5.500-14L16 25M7 20.500h7M20.500 11v14M30 11v14M20.500 18H30" fill="none" stroke="#1c1836" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>Andri Helmi</a>
+<nav aria-label="Menu utama"><a href="#materi"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg>Materi</a><a href="#kuis"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg>Kuis</a><a href="#diskusi"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Diskusi</a><a href="#aplikasi"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Aplikasi</a><a href="#profil"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg>Profil</a></nav></div></header>
+<main>
+<style>
+main>section{padding-block:28px 56px}
+.hi{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px 40px;align-items:end;margin-bottom:26px}h1{font-size:clamp(30px,4.4vw,48px)}
+.in{width:100%;min-height:52px;border:2px solid var(--line);border-radius:16px;background:var(--bg);padding:10px 16px;font-size:16px}.in:hover{border-color:var(--soft)}
+label{display:block;font-weight:700;margin-bottom:6px}
+.last{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;background:var(--pane);border-radius:18px;padding:12px 18px;margin-bottom:18px}
+.covers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.cov{grid-column:span 2;background:var(--c);color:var(--k);border-radius:26px;padding:22px;min-height:250px;display:flex;flex-direction:column;text-decoration:none;position:relative;overflow:hidden}
+.cov h2{font-size:clamp(19px,2.2vw,26px);max-width:12em}.cov span{font-weight:700;margin-top:8px}
+.cov svg{position:absolute;right:0;bottom:0;width:min(78%,290px);transition:transform .25s}.cov:hover svg{transform:translateY(-6px) rotate(-2deg)}
+.res a,.row{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:12px 4px;text-decoration:none}.dot{width:14px;height:40px;border-radius:7px;background:var(--c);flex:none}.res small,.row small{display:block;color:var(--soft);font-size:14px}
+@media(max-width:760px){main>section{padding-block:12px 36px}.hi{grid-template-columns:minmax(0,1fr);margin-bottom:18px}.covers{gap:10px}.cov{grid-column:span 3;min-height:212px;padding:16px;border-radius:22px}.cov:first-child{grid-column:1/-1;min-height:178px}.cov h2{font-size:clamp(15px,4.300vw,20px)}.cov:first-child h2{font-size:24px}.cov svg{width:88%}.cov:first-child svg{width:56%}}
+</style>
+<section id="v-materi"><div class="w"><div class="hi"><h1>Mau belajar apa hari ini?</h1><div><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div>
+<div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><div class="covers" id="covers"></div></div></div></section>
+<style>
+.mkh{background:var(--c);color:var(--k);border-radius:28px;padding:24px 28px 28px;position:relative;overflow:hidden;min-height:230px}.mkh svg{position:absolute;right:0;bottom:0;width:290px}.mkh>*:not(svg){position:relative;z-index:1}.mkh h1{font-size:clamp(26px,4vw,42px);max-width:13em;margin:12px 0 10px}.mkh p{margin:0;max-width:44ch}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:16px}.subs button{min-height:76px;padding:12px 18px;border-radius:20px;border:2px solid var(--line);background:none;font:600 16px/1.25 Unbounded,sans-serif;letter-spacing:-.02em;text-align:left;cursor:pointer}.subs button:hover{border-color:var(--c)}.subs button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--k)}.soon{background:var(--pane);border-radius:24px;padding:24px}.soon h2{font-size:20px}.soon p{margin:8px 0 16px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.bar{height:12px;border-radius:6px;background:var(--pane);overflow:hidden;margin:8px 0 14px}.bar i{display:block;height:100%;background:var(--c);transition:width .3s}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;margin-top:24px;align-items:start}.row{padding:4px 0}.row a{flex:1;padding:10px 0;text-decoration:none}.row a:hover b{text-decoration:underline}
+.row input{appearance:none;width:44px;height:44px;margin:0;flex:none;cursor:pointer;display:grid;place-items:center}.row input::before{content:"";width:26px;height:26px;border-radius:9px;border:2px solid var(--soft);background:var(--bg)}.row input:checked::before{border-color:var(--k);background:var(--c) center/18px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m4 9 4 4 6-8' fill='none' stroke='%231c1836' stroke-width='2.500'/%3E%3C/svg%3E")}
+.side{background:var(--pane);border-radius:24px;padding:22px;display:grid;gap:12px}.side h2{font-size:19px}.side p{margin:0}
+@media(max-width:760px){.mkh{padding:14px 18px 20px;min-height:220px}.mkh svg{width:150px}.mkh p{max-width:calc(100% - 135px)}.subs{gap:8px}.subs button{min-height:56px}.two{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section id="v-mk" hidden></section>
+<style>
+.ttl{font-size:clamp(28px,4vw,42px)}.lead{margin:10px 0 22px;max-width:60ch;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:none;font-weight:700;font-size:15px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--c,var(--act));color:var(--k);border-color:transparent}.chips button:not([class])[aria-pressed=true]{color:var(--actink)}
+#qz{background:var(--c);color:var(--k);border-radius:28px;padding:clamp(20px,4vw,40px);min-height:400px;display:flex;flex-direction:column}#qz h2{font-size:clamp(20px,2.800vw,30px);margin:14px 0 22px;max-width:24em}
+.steps{display:flex;gap:6px}.steps i{height:8px;flex:1;border-radius:4px;background:#1c183633}.steps i.on{background:var(--k)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;text-decoration:line-through}
+.fb{margin:18px 0 0;min-height:52px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}#qz .btn{background:var(--k);color:#fff}.big{font:600 clamp(64px,12vw,120px)/1 Unbounded,sans-serif;margin:10px 0}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-kuis" hidden><div class="w"><h1 class="ttl">Kuis kilat</h1><p class="lead">Empat soal per mata kuliah untuk mengecek pemahaman. Hasilnya hanya untuk kamu dan tidak masuk nilai.</p><div class="chips" id="qc"></div><div id="qz" aria-live="polite"></div></div></section>
+<style>
+.disk{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:36px;align-items:start}form{display:grid;gap:14px;background:var(--pane);border-radius:26px;padding:22px}form h2{font-size:20px}form .in{border-color:transparent}form .in:focus{border-color:var(--ink)}textarea.in{min-height:120px;resize:vertical}form p{margin:0;font-size:14px;color:var(--soft)}
+.th{border-radius:22px;border:2px solid var(--line);padding:18px 20px;margin-bottom:14px}.th p{margin:8px 0 0;overflow-wrap:anywhere;white-space:pre-line}.who{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}.tag{background:var(--c);color:var(--k);border-radius:12px;padding:2px 10px;font-weight:700}
+.rep{margin:14px 0 0 18px;padding:12px 16px;border-radius:4px 18px 18px 18px;background:var(--pane)}.rep.d{background:#ffd43b;color:var(--k)}.rep.d .who,.rep.d b{color:var(--k)}.lnk{min-height:44px;border:0;background:none;padding:0;font-weight:700;text-decoration:underline;cursor:pointer}
+@media(max-width:860px){.disk{grid-template-columns:minmax(0,1fr)}}#ask{display:none}@media(max-width:860px){#ask{display:inline-flex;margin-bottom:18px}}@media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.chips button{flex:none}}
+</style>
+<section id="v-diskusi" hidden><div class="w"><h1 class="ttl">Ruang diskusi</h1><p class="lead">Ada materi yang bikin bingung? Tulis di sini. Pertanyaanmu bisa jadi jawaban buat teman yang lain.</p>
+<button class="btn" id="ask" type="button">Tulis pertanyaan</button><div class="disk"><div><div class="chips" id="dc"></div><div id="dl"></div></div>
+<form id="df"><h2 id="dh">Tulis pertanyaan</h2><div><label for="fn">Nama</label><input class="in" id="fn" maxlength="60" autocomplete="name" required></div><div><label for="fk">Kelas</label><input class="in" id="fk" maxlength="40" placeholder="Misal: II-A" required></div><div id="fmw"><label for="fm">Mata kuliah</label><select class="in" id="fm"></select></div><div><label for="ft">Isi</label><textarea class="in" id="ft" maxlength="1000" required></textarea></div><button class="btn">Kirim</button><button class="lnk" type="button" id="fx" hidden>Batal membalas</button><p id="fs" role="status">Tampil setelah disetujui dosen. Jangan tulis nomor HP atau data pribadi.</p></form></div></div></section>
+<style>
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.app{border-radius:28px;padding:26px;min-height:380px;display:flex;flex-direction:column;align-items:flex-start;color:var(--k)}.app h2{font-size:clamp(24px,3vw,34px)}.app p{margin:10px 0 4px;max-width:46ch}.app small{font-size:14px}.app svg{width:100%;height:150px;margin:auto 0 18px}.app .btn{background:var(--k);color:#fff}
+.me{background:#ffd43b;color:var(--k);border-radius:28px;padding:clamp(24px,5vw,56px)}.me h1{font-size:clamp(30px,5.500vw,64px)}.me p{max-width:54ch;font-size:18px}.me .btn{background:var(--k);color:#fff;margin:8px 8px 0 0}
+.kar{margin-top:44px}.kar h2{font-size:clamp(24px,3vw,34px);margin-bottom:16px}.kar .res a{padding:14px 4px}.kar .res a:hover b{text-decoration:underline}.kar .yr{flex:none;width:52px;font-weight:700}#km{margin-top:20px}footer{color:var(--soft);font-size:14px;padding-block:0 28px}@media(max-width:760px){.apps{grid-template-columns:minmax(0,1fr)}.app{min-height:340px;padding:22px}}
+</style>
+<section id="v-aplikasi" hidden><div class="w"><h1 class="ttl">Aplikasi pendukung</h1><p class="lead">Gratis dan langsung jalan di browser.</p><div class="apps">
+<div class="app" style="background:#ffd43b"><h2>SiMETRIS</h2><p>Olah data statistik dan susun rancangan penelitian, kuantitatif maupun kualitatif.</p><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M20 135h360" stroke="#1c1836" stroke-width="4"/><path d="M30 130C120 130 140 20 200 20s80 110 170 110z" fill="#fff"/><path d="M200 20v112" stroke="#1c1836" stroke-width="4" stroke-dasharray="8 8"/><g fill="#1c1836"><circle cx="90" cy="112" r="7"/><circle cx="135" cy="80" r="7"/><circle cx="250" cy="62" r="7"/><circle cx="300" cy="104" r="7"/></g></svg><a class="btn" href="https://andrihelmi.github.io/Simetris/" target="_blank" rel="noopener">Buka SiMETRIS</a></div>
+<div class="app" style="background:#5fd4c4"><h2>SiPRIMA UMKM</h2><p>Hitung biaya produk, titik impas, dan harga jual yang pas untuk usaha kecil.</p><small>Dikembangkan bersama Tofan Ibrahim.</small><svg viewBox="0 0 400 150" aria-hidden="true"><path d="M110 60h180v78H110z" fill="#fff"/><path d="M95 22h210l18 42H77z" fill="#1c1836"/><path d="M118 64a18 18 0 0 1-41 0zM200 64a20 20 0 0 1-41 0zM282 64a20 20 0 0 1-41 0z" fill="#ff8db4"/><path d="M159 64a20 20 0 0 1-41 0zM241 64a20 20 0 0 1-41 0zM323 64a20 20 0 0 1-41 0z" fill="#ffd43b"/><path d="M130 96h44v42h-44z" fill="#1c1836"/><path d="M196 96h76v26h-76z" fill="#8fb8ff"/><path d="M60 138h280" stroke="#1c1836" stroke-width="4"/></svg><a class="btn" href="https://sites.google.com/unsil.ac.id/siprima" target="_blank" rel="noopener">Buka SiPRIMA</a></div></div></div></section>
+<section id="v-profil" hidden><div class="w"><div class="me"><h1>Andri Helmi Munawar</h1><p>Dosen Fakultas Ekonomi dan Bisnis, Universitas Siliwangi<br>Dosen STISIP Bina Putera Banjar</p><p>Ruang ini tempat berbagi bahan ajar untuk mahasiswa di semua kelas yang saya ampu.</p><a class="btn" href="https://scholar.google.co.id/citations?user=c2iINvAAAAAJ&amp;hl=id" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://www.youtube.com/@andrihelmi6058" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://www.instagram.com/andrihelmi" target="_blank" rel="noopener">Instagram</a></div>
+<div class="kar"><h2>Karya</h2><div class="chips" id="kc"></div><div class="res" id="kl"></div><button class="btn alt" id="km" type="button">Tampilkan semua</button></div></div></section>
+</main><footer><div class="w">Bahan ajar untuk keperluan belajar. Cantumkan sumber bila mengutip.</div></footer>
+<script type="text/plain" id="data">
+#statistika|Statistika|stat|Dari menyajikan data sampai analisis regresi.
+@Statistika
+Silabus|Silabus|1YFlkqpvu7ggq_-MU_LHfDKkhOncy0xmZ
+1|Pengantar statistika|1xRMO_qhoPQwlD1sUA94-UqNJRnDMAJRD
+2|Penyajian data dan distribusi frekuensi|1GtFrUVAuXP9Ucl6Wn_qTm6UqmmzymsoQ
+3-4|Ukuran gejala pusat dan ukuran letak|1LyjE-6o8Yt3zZYTOxekf-XCsjWqJBjzU
+5|Ukuran dispersi data|14o_TGAtdPDHAlpsXgdl6-mT-TlbrJ_i5
+6-7|Analisis deret berkala|1cgZes4hpzRR_GVoaK3dr66RVwPHRgFYY
+9|Uji beda rata-rata satu sampel|1s4iPibooU82PgJ5k_w1u3P3O5OOx-QKF
+10|Uji beda rata-rata dua sampel|1xWpPwU5oMt8R_unQalaUl71VycDa-hU1
+11|Uji beda lebih dari dua sampel (ANOVA)|1Mqj2QV-usb2vH1l-e-X3f0xP6jpXyla2
+12-13|Analisis korelasi|1AQbvmTG73gWvZbXNL3FG7kCgdysUvxxx
+14-15|Analisis regresi linear|1OBArY78pJjlAxUk3SdPxe3u8uu78gngL
+@Statistika Bisnis
+@Pengantar Statistika Sosial
+#metode-penelitian|Metode Penelitian|met|Bekal menyusun proposal, dari rumusan masalah sampai analisis data.
+@Metode Penelitian
+1|Tujuan umum penelitian|1mkYkeq1RZOxtBsWd6u5QkrrJb8ATa4EC
+2|Ruang lingkup dan klasifikasi penelitian|1dE3dTlRvJeSki8EHAM5Qb8ya0l1oEJWI
+3|Perumusan masalah penelitian|1UdqhYzF4jB9ZXjiXcflXmk-xAj-09XM3
+4|Telaah pustaka dan hipotesis|1znSi6p6vP6dEb86LalStVjuWiz2OLPfE
+5|Variabel penelitian|16QnMnD3L48f1u1RF3RfznutLbQv54qHi
+6|Definisi operasional variabel|1raajpGa70tuIcECcsKxg_t6qnCY0PLsO
+7|Menyusun instrumen penelitian|1lvboxJOvNHdrTR2iuc0TLNbDa--cH8W9
+9|Teknik sampling|1QnqHS-t4jW3u9f8DANU3SzzTLPmywfbs
+10|Teknik pengumpulan data|1IVEE0pwdKtTWAD_W6ZpdwoIUbQwXDIA-
+11|Interpretasi dan analisis data 1|10xtn62JwfbAC1D0dl0DsQlRwcz_ZE9sj
+12|Interpretasi dan analisis data 2|1xXspbidsKyYPKzWMY45hAyguutTC735M
+13|Interpretasi dan analisis data 3|1rmkQiA3mZ5scEXEyKCjM0jIsqCjs6jiY
+@Metode Penelitian Bisnis
+@Perencanaan Penelitian
+#manajemen-keuangan|Manajemen Keuangan|mk|Cara perusahaan mencari, mengelola, dan menginvestasikan dana.
+@Manajemen Keuangan
+1|Ruang lingkup manajemen keuangan|1I0PfuXWW1IZ1Fe_1RLIJ5WPdFR88ngl_
+2|Pasar uang dan pasar modal|10IEIZlXN8BGxt8P1CMabb7097TLv3OOK
+3|Analisis laporan keuangan|1w92FYgVel6anWzls_cWvab0kuRJ5LbOw
+4-5|Analisis rasio keuangan|1PaAz2lofWM3-2QO3aacSfv2FYWzzjbVB
+6|Manajemen modal kerja|1_hf6sVFcUrFBh_DFIsnOrB8KkaCePSsi
+7|Manajemen kas|1YmKyKRyq9hknUSjpQBZVvI64tF_9d2dz
+8|Manajemen piutang|1_uUQSti-y6J0g_s6DKkUQPiD__9rTOrT
+9|Manajemen persediaan|1h0RH9AC0S4hPYPl4gGq4VN_TwnLr41HI
+10|Nilai waktu uang|10Ue2_WLXNg3A31LONh5DNwTBt0bSusmv
+11|Penganggaran modal|1W4MB4E3Vrv4oioQ173uRT4gn7ckznjbM
+12|Teknik penilaian investasi|16L0YKGXhrD953fbeu0vXI0PRdkpvJ1zF
+Modul|Modul Manajemen Keuangan|1Xd_wIU5Jsy4h9yw9iakul2Zaxa1x73gX
+Modul|Modul Praktika Manajemen Keuangan 2025|1kf0vAslelR2Ia5fdLX-MNzn0hT5K3GiQ
+@Keuangan Bisnis
+#analisa-laporan-keuangan|Analisa Laporan Keuangan|alk|Membaca kondisi perusahaan lewat angka di laporannya.
+@Analisa Laporan Keuangan
+1|Pengantar analisa laporan keuangan|1FrzTluBqO5HFdcNo_OhNsSnhWx9rUZpl
+2|Konsep analisa laporan keuangan|18nP93PTdzWzgoKPnd7-iFGjr6a-SioVS
+3|Teknik dan tahapan analisa|138Sepu2yV217JQK2mCNH0qcubFluZtTo
+4|Analisis komparatif|12fT5YDGEh9RC3jsLhAIhOoSIXL8eBwBd
+5|Analisis tren (indeks)|1l4Yfu00kMf8g8C7KXo-ZfNWHk-660l39
+6|Analisis common size|1JOf6yid2toy50GcBqpaxJboe6EJH_CD3
+7|Sumber dan penggunaan dana (modal kerja)|1u810OIya_92bWccd5-lR_BZHQgBQuMT0
+8|Sumber dan penggunaan kas|12rAVTsjor2iJMQwAtbjMaJ2aBMsChPAP
+9-10|Analisis rasio keuangan|1wWP1JFPxiDNoi7zsxsIVDthxXWaLjkJb
+11|Break even point|1ZP1I0fihXRvHnuxJBLrXb6aI3bysIRil
+12-13|Analisa laba kotor|1wGoccH_ui07hYHSEF8sSdLThCy9X1ftc
+Modul|Modul Analisa Laporan Keuangan|1TBT9fVmj1v_CbiFc-y5KUuJXquv1zQpk
+#analisa-kredit|Analisa Kredit|krd|Menilai kelayakan calon debitur, dari proses sampai pengawasan kredit.
+@Analisa Kredit
+2|Organisasi perkreditan|1GGZMkRLXC9OhFtgIzMhzsCbCpSy2ltj7
+3|Budaya kredit|1Jmb0P5G8iU_g0iYFXJ-UhHbWeA9qBXpa
+4|Produk kredit|1mLEI4gWZKeTZ7XdfQncNFr7BeQx8EPXW
+5|Perjanjian dan prinsip pemberian kredit|1frsKAr6_KsYw20TELuwtWLV7-wWau0ac
+6|Risiko perkreditan|16aG3avh7mMEs7j88vha0NG2vVlb-7XiI
+7|Proses kredit|1ycFZoUFiv2Av3PgzrGT-4TzudvaVY4oi
+9|Penetapan suku bunga kredit|1oYcgRBNS0UtC7x8EyMEMBbqqp6whxK84
+10|Hukum perkreditan|1_O79Ls1p8hoIHvXWLke_I-5vP6WZTi6G
+11|Persiapan dan aspek penilaian kredit|1ZeN7SVDoDqvsum_aVvp1X3nv1t0YQkJe
+12|Pemasaran perkreditan|11Xfb3IW_qV3Z0oUwt_H3T70YYZmaIlHM
+13|Pengawasan dan struktur kredit|18V0MGwxaIm6Byi1sVqCEW2HMMV_Ekjfx
+14-15|Analisa laporan keuangan debitur|1ZtpuWDhJ8OF62pEc3IDKEJXztSmTAwou
+Modul|Modul Analisa Kredit|12VgZo0aPatlAYt7JpHyrz944Xn9Hb56d
+#lalu-lintas-pembayaran|Lalu Lintas Pembayaran Dalam dan Luar Negeri|llp|Ekspor impor, letter of credit, dan jasa bank untuk transaksi luar negeri.
+@Lalu Lintas Pembayaran
+2|Terjadinya perdagangan internasional|1r4QcrQivM_3P37js5nLoXQ3oB92roZP8
+3|Pengenalan transaksi ekspor impor|1-pMMPfxq8mGYibvP-jkTRmy_-I_OLMcE
+4|Ekspor impor dengan letter of credit|1KzQNPoK3SO7pyISLIeOP1GSZNufbewbS
+5|Dokumen L/C|1wyghDHXdZJXjyHlCPUCN0nlNGU4wfKpm
+6|Garis besar pelaksanaan ekspor impor dengan L/C|1JCfkn4XBnE-CLSXb9k2_EdWVTTlUaadh
+7|Pembukuan, penerusan, dan pengolahan L/C|1Y_fO2nsS18Cbc_C6bb_fk6tbFw2AfB43
+8|Pemeriksaan dokumen L/C|1iuSCkL8DnhG3XRFRmWDyBRXMO92GZuED
+9|Penyelesaian pembayaran atas L/C|1H2R8EIoGBAtyhZIdUBzNnyAKxyvmz25e
+10|Pembiayaan luar negeri pada bank|1adVg2ChL0WCMPSiUxAK710RShm8Dp3F-
+11|Jasa transaksi luar negeri pada bank|1a9DMmkKF4GQrUng_5q2F-nQNO20xRZrn
+12|Ketentuan dan tata laksana ekspor impor|1jQf1gqzJFu1Q3eoNgLF8QAvcNRIh0Iv6
+13-14|Kasus dalam transaksi ekspor impor|1MxAA_njCtyCwCCqee_eS-57bO849EUap
+#bisnis-internasional|Bisnis Internasional|bi|Memahami perdagangan, budaya, dan strategi bisnis lintas negara.
+@Bisnis Internasional
+Silabus|Silabus|1kJyUjl_Zy1f7cd11g-YltgCAsDFZ3wNF
+1|Pengertian dan ruang lingkup bisnis internasional|1YwCKf_ZvC2xC328KiWBWOXmTXGt8EVjR
+2|Kebijakan perdagangan internasional|1xW8s5m0eabhoSsLG3eoTUHXQ7KvPrlui
+3|Hambatan dalam bisnis internasional|1jnvA2qd58c224u-sHRtGvdm1QQCo6NbJ
+4|Globalisasi|1W639e2KMOew61jb350pGHmMGGEk7aXTR
+5|Kekuatan budaya|1x3md3CgFY8E1JYvB0x7N5uvJvOqZAUuB
+6|Kekuatan hukum, politik, dan teknologi|1OngA6TKi0FilglcIhW2_kZGmxR93oiuo
+7|Kekuatan ekonomi dan sosioekonomi|1ne7l0RXmBmIE08qcnyefoVChuU_B9WKv
+9|Foreign direct investment|15QhqxXvpoGKcOkWX5-2hzuLg1_XvjmxL
+10|Integrasi ekonomi regional|1Rk1FyNaA5ryXwmXhi2NjH8g2iFLYKfjT
+11|Pasar keuangan internasional|1zX2hVrytL8HW6YQyyNtoo8w9tTGq_c6G
+12|MSDM dalam bisnis internasional|1Mo-fO7g8rGEg-qLIqUhAZg4tXi8b5u-z
+13|Manajemen operasi internasional|1rmsDw_yPACBHpss6HwqqgFflqpEFY1Fi
+14|Pemasaran internasional|1OhkQ1Xn6x8zPgVGUCu0ok0AF7jpmWkY_
+14|Pemasaran internasional (tambahan)|17be6CQ6iQGzdLshRRXzk4OQJwPMnDxwh
+15|Strategi dan manajemen bisnis internasional|1a8sFk3xZxf07MLCGSAwQeGNWGZkjGkPo
+#business-modelling|Business Modelling|bm|Merancang model bisnis dari ide sampai siap dijalankan.
+@Business Modelling
+#customer-relationship-management|Customer Relationship Management|crm|Membangun hubungan jangka panjang dengan pelanggan.
+@Customer Relationship Management|Buku Ajar Customer Relationship Management|https://penerbiteureka.com/2025/05/17/buku-ajar-customer-relationship-management/
+</script>
+<script type="text/plain" id="karya">
+#Buku
+2026|Keuangan Korporasi: Struktur Modal, Investasi, dan Kebijakan Dividen|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/keuangan-korporasi-struktur-modal-investasi-dan-kebijakan-dividen/
+2026|Akuntansi Manajemen untuk UMKM dan Startup Digital|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/akuntansi-manajemen-untuk-umkm-dan-startup-digital/
+2026|Akuntansi Perilaku: Analisis Psikologi dalam Keputusan Keuangan|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/akuntansi-perilaku-analisis-psikologi-dalam-keputusan-keuangan/
+2026|Manajemen Pemasaran Kreatif untuk Keunggulan Kompetitif|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/manajemen-pemasaran-kreatif-untuk-keunggulan-kompetitif/
+2026|Manajemen Pemasaran Terpadu: Konsep, Strategi, dan Dinamika Pasar Modern|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/manajemen-pemasaran-terpadu-konsep-strategi-dan-dinamika-pasar-modern/
+2026|Akuntansi Dasar Terpadu: Pendekatan Siklus, Jurnal, dan Laporan Keuangan|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/akuntansi-dasar-terpadu-pendekatan-siklus-jurnal-dan-laporan-keuangan/
+2026|Pengantar Bisnis Berbasis Ekosistem Digital|Buku referensi, Yayasan Literasi Sains Indonesia|https://literasisains.id/pengantar-bisnis-berbasis-ekosistem-digital/
+2025|Membongkar Rahasia Laporan Keuangan: Panduan Praktis untuk Investor|Buku referensi, Ganesha Kreasi Semesta|https://ganeshakreasisemesta.com/2025/08/28/membongkar-rahasia-laporan-keuangan-panduan-praktis-untuk-investor/
+2025|Customer Relationship Management|Buku ajar, Eureka Media Aksara|https://penerbiteureka.com/2025/05/17/buku-ajar-customer-relationship-management/
+2025|UMKM Berdaya Finansial: Sinergi Teknologi dan Literasi Keuangan|Monograf, Eureka Media Aksara|https://penerbiteureka.com/2025/04/16/umkm-berdaya-finansial-sinergi-teknologi-dan-literasi-keuangan/
+2025|Filsafat Ilmu Manajemen|Buku ajar, Penerbit NEM|https://play.google.com/store/books/details/Buku_Ajar_Filsafat_Ilmu_Manajemen?id=eHZsEQAAQBAJ
+2025|Isu-Isu Kontemporer dalam Manajemen Pemasaran, Sumber Daya Manusia, Keuangan di Era Digital|Buku ajar, Universitas Jenderal Soedirman|https://www.researchgate.net/publication/393415625_ISU-ISU_KONTEMPORER_DALAM_MANAJEMEN_PEMASARAN_SUMBER_DAYA_MANUSIA_KEUANGAN_DI_ERA_DIGITAL
+#Penelitian
+2026|Beyond Access: Financing Decisions and Digital Literacy Shaping MSME Capital Structure|Jurnal Perspektif Pembiayaan dan Pembangunan Daerah|10.22437/ppd.v14i4.59796
+2026|Post-Pandemic Transformation of the Creative Industry: Opportunities and Challenges for the New Economic Ecosystem|Veredas do Direito|10.18623/rvd.v23.5393
+2026|Operational Efficiency and Financial Structure as Determinants of Return on Assets: Panel ARDL Estimation in the Banking Industry|Jurnal Manajemen Bisnis|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:sSrBHYA8nusC
+2026|Market Orientation and Marketing Performance of MSMEs: The Mediating Role of Product Innovation Capability and the Moderating Role of Local Social Network Dependence|Journal of Business and Management Review|10.47153/jbmr.v7i2.2174
+2026|Digital Marketing Capability, Customer Value, and Customer Engagement: Enhancing MSME Performance in Emerging Economies|Journal of Management and Innovation Entrepreneurship|10.70248/jmie.v4i1.4656
+2026|Interest Rate Dynamics as a Moderator of Credit Risk and Liquidity on Bank Profitability: Panel Data Evidence from Indonesia|EKOMA|10.56799/ekoma.v5i3.15888
+2026|Financial Constraints and Investment Decisions: A Systematic Literature Review of Proxies, Theories, and Transmission Mechanisms|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:5ugPr518TE4C
+2026|Transforming Customer Experience into Customer Loyalty: The Mediating Role of Customer Satisfaction at Mie Gacoan Banjar Branch|JMB: Jurnal Manajemen dan Bisnis|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:q3oQSFYPqjQC
+2026|The Effect of TikTok Electronic Word of Mouth on Wardah Purchase Decisions: The Mediating Role of Brand Trust and the Moderating Role of Fear of Missing Out|JMB: Jurnal Manajemen dan Bisnis|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:BrmTIyaxlBUC
+2026|Entertainment Experience and Purchase Decisions in Coffee Shops: The Non-Significant Moderating Role of Consumer Lifestyle|JMB: Jurnal Manajemen dan Bisnis|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:eflP2zaiRacC
+2026|Funding Constraints, Stakeholder Pressure, and Access to Finance: The Moderating Role of Financial Resilience in MSME Financial Performance|Tidar International Conference|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:D03iK_w7-QYC
+2025|Linking Entrepreneurial Financial Literacy to SME Outcomes: The Role of Green Capital and Financial Constraints|Prosiding ICSEMA|10.32424/icsema.1.1.145
+2025|Do Determinants of Firm Value Influence Profitability? Exploring the Moderating Role of Financial Technology|JMB: Jurnal Manajemen dan Bisnis|10.31000/jmb.v14i1.13787
+2025|Transformasi Finansial UMKM dalam Rantai Hilirisasi Industri: Peran Strategis Literasi Keuangan, Financial Capability, dan Akses Fintech di Priangan Timur|Prosiding APDOVI|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:70eg2SAEIzsC
+2025|Assessing the Causal Relationship Between Payment Gateway Integration, Financial Literacy, and MSME Financial Performance|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:SeFeTyx0c_EC
+2025|Eksplorasi Work-Life Balance dan Work Engagement terhadap Kinerja Karyawan PT Bank Rakyat Indonesia (Persero) Tbk. Tasikmalaya|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:3s1wT3WcHBgC
+2025|Determinasi Profitabilitas pada Industri Pertanian: Tinjauan atas Pengaruh Biaya Operasional dan Debt to Assets Ratio|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:ZHo1McVdvXMC
+2025|Breaking Financial Barriers: The Strategic Role of Access to Finance and Resilience in Enhancing MSME Performance under Stakeholder Pressure|Prosiding ICOSEI|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:pyW8ca7W8N0C
+2024|Analisis Financial Technology (Fintech) dalam Transaksi Pembayaran Menggunakan Pendekatan Adaptive Structuration Theory pada UMKM di Kota Banjar|INOVASI|10.30872/jinv.v20i2.1789
+2024|Green Finance dalam Perspektif Analisis Bibliometrik: Trend, Kontribusi, dan Implikasi|Jurnal Ilmiah MEA|10.31955/mea.v8i3.4425
+2024|Pengaruh Promosi Penjualan terhadap Keputusan Pembelian di Toko Dinol Ollshop Kota Banjar|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:RGFaLdJalmkC
+2024|Pengaruh Corporate Social Responsibility terhadap Return on Investment Perusahaan (Kasus pada PT Bank Mandiri Tbk)|Jurnal Manajemen Bisnis Unbara|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:GnPB-g6toBAC
+2023|Kontribusi Financial Technology (Fintech) Payment terhadap Perilaku Manajemen Keuangan pada Masa Pandemi Covid-19 di Kota Banjar|INOVASI|10.30872/jinv.v19i3.2996
+2023|Reaksi Pasar pada Aksi Korporasi Stock Split Emiten di Bursa Efek Indonesia|Value: Jurnal Manajemen dan Akuntansi|10.32534/jv.v18i2.4224
+2023|Analisis Determinasi Profitabilitas Perusahaan Sektor Pertanian di Bursa Efek Indonesia|BanKu|10.37058/banku.v4i2.9537
+2023|Pengaruh Earning Per Share terhadap Harga Saham dengan Debt Ratio sebagai Variabel Pemoderating pada PT Akasha Wira Internasional Tbk|Jurnal Keuangan dan Bisnis|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:HDshCWvjkbEC
+2023|Pengaruh Market Share dan Debt to Equity Ratio terhadap Return on Equity pada PT Kimia Farma Tbk|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:r0BpntZqJG4C
+2022|Financial Technology (Fintech) dalam Inklusi Keuangan UMKM Kota Banjar di Masa Pandemi Covid-19|INOVASI|10.30872/jinv.v18i1.10454
+2022|Analisis Earning Per Share dan Dividend Per Share terhadap Harga Saham (Kasus pada PT Kimia Farma Tbk)|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:IWHjjKOFINEC
+2022|Analysis of the Mobile Banking Service Model at Bank Syariah Indonesia from the Sharia Concept Review|Prosiding Seminar Nasional & Call for Paper Fakultas Ekonomi|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:tOudhMTPpwUC
+2022|Pengaruh Debt Ratio terhadap Return on Equity|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:-f6ydRqryjwC
+2021|Meningkatkan Daya Saing UMKM di Era New Normal Melalui Pendekatan Analytic Network Process (ANP)|Jurnal Ekonomi Indonesia|10.52813/jei.v10i2.68
+2021|Determinasi Market Share dan Debt to Equity Ratio terhadap Return on Equity pada PT Indofood Sukses Makmur Tbk|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:dhFuZR0502QC
+2020|Location Quotient Analysis (LQ) in Determining the Excellent Commodity|Prosiding ICoSHEET|10.2991/ahsr.k.200723.015
+2020|Determinasi Funding dan Lending terhadap Profitabilitas Bank (Kasus pada PT Bank Negara Indonesia (Persero) Tbk)|BanKu|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:aqlVkmm33-oC
+2020|Analisis Kinerja Saham sebagai Dampak dari Determinasi Non Performing Loan terhadap Profitabilitas|AdBispreneur|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:qxL8FJ1GzNcC
+2020|Riset Kepemiluan Kota Banjar|KPU Kota Banjar|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:u9iWguZQMMsC
+2019|Firm Age Memoderasi ROE dan DER terhadap Kebijakan Dividen Berdasarkan Indeks IDX High Dividend 20|Jurnal Akuntansi|10.37058/jak.v14i1.960
+2019|Firm Size Memoderasi Pengaruh Return on Equity terhadap Harga Saham|Jurnal Ekonomi Manajemen|10.37058/jem.v5i1.854
+2019|Keputusan Memilih Jasa Wedding Organizer Berdasarkan Physical Evidence Factor (Studi Kasus pada CV Anpian Wedding Organizer Ciamis)|JKBM|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:4TOpqqG69KYC
+2019|Analysis of Porter’s Generic Strategies in Enhancing Competitiveness in Retail Industry (A Survey on Pajajaran Sindangkasih Minimarket, Ciamis)|Jurnal Bisnis dan Kewirausahaan|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:M3ejUd6NZC8C
+2019|Analisis Net Profit Margin terhadap Dividend Payout Ratio (Studi Kasus pada PT Gudang Garam Tbk)|JIM UPB|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:ULOm3_A8WrAC
+2018|Pengaruh Loan to Deposit Ratio dan Debt to Equity Ratio terhadap Return on Asset|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:kNdYIx-mwKoC
+2018|Pengaruh Sikap dan Motivasi terhadap Minat Berwirausaha Siswa|OIKOS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:kRWSkSYxWN8C
+2017|Pengaruh Capital Adequacy Ratio (CAR) terhadap Return on Asset (ROA) (Kasus pada PT Bank Mandiri Tbk)|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:Wp0gIr-vW9MC
+2017|Pengaruh Struktur Modal dan Earning Per Share terhadap Dividend Pay Out Ratio|Jurnal Ilmiah ADBIS|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:8k81kl-MbHgC
+2014|Analisis Pengaruh Brand Trust dan Customer Satisfaction terhadap Loyalitas Pelanggan (Pengguna Kartu Esia PT Bakrie Telecom Tasikmalaya)|Jurnal Ekonomi Manajemen|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:fPk4N6BV_jEC
+|Pengaruh Pinjaman Jangka Panjang terhadap Rentabilitas Ekonomi|Tahun tidak tercantum|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:maZDTaKrznsC
+|Pengaruh Fixed Asset Investment terhadap Operational Income pada PT Telekomunikasi Indonesia Tbk|Tahun tidak tercantum|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:k_IJM867U9cC
+|Pengaruh Capital, Asset, Management, Earning, Liquidity (Unsur CAMEL) dan Economic Value Added terhadap Harga Saham|Tahun tidak tercantum|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:TFP_iSt0sucC
+#Pengabdian
+2026|Coconut Value Co-Creation: Diversifikasi Virgin Coconut Oil Menjadi Sabun Cair Herbal untuk Penguatan UMKM|Sahabat Sosial: Jurnal Pengabdian Masyarakat|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:mvPsJ3kp5DgC
+2025|Digital Empowerment dan Pemberdayaan UMKM Melalui Optimalisasi E-Commerce dan Media Sosial|Masyarakat: Jurnal Pengabdian|10.58740/m-jp.v2i3.536
+2025|Co-Innovation Kelapa Sangrai Naik Kelas: Strategi Diversifikasi Kuliner Lokal Menuju Ikon Ekonomi Kreatif|Masyarakat: Jurnal Pengabdian|10.58740/m-jp.v2i3.535
+2025|Metode Pendampingan UMKM Melalui Corporate Social Responsibility|Permana|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:J_g5lzvAfSwC
+2024|Value Co-Creation in Banana Corm Innovation Developing Creative Food Products in Margahayu Village, Manonjaya, Tasikmalaya Regency|Journal Inclusive Society Community Services|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:BqipwSGYUEgC
+2023|Penguatan Komoditi Unggulan Masyarakat Melalui Inovasi Produk Olahan Ikan di Desa Putrapinggan Kecamatan Kalipucang Kabupaten Pangandaran di Masa Pandemic Covid-19|Bubungan Tinggi|10.20527/btjpm.v5i2.7411
+2023|Transformation of MSMEs in Putrapinggan Village Through Digital Marketing Training for Technology-Based Development|Journal Inclusive Society Community Services|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:iH-uZ7U-co4C
+2022|Community Empowerment Through Diversification of Processed Fish Towards Food Security Based on Local Wisdom in the Pandemic Covid-19|JCES|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:L8Ckcad2t8MC
+2021|Pengembangan Kompetensi Mahasiswa Melalui Pelatihan Magang Online Saat Pandemi Covid 19|Bantenese|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:7PzlFSSx8tAC
+2020|Optimalisasi Kawasan Rumah Pangan Lestari dengan Budikdamber untuk Meningkatkan Ketahanan Pangan Masyarakat di Masa Pandemic Covid-19 di Desa Sukamahi Kecamatan Sukaratu|KOMMAS: Jurnal Pengabdian kepada Masyarakat|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:QIV2ME_5wuYC
+</script>
+<script type="text/plain" id="soal">
+#statistika
+Nilai yang paling sering muncul dalam sekumpulan data disebut apa?|Modus|Median|Rata-rata|Kuartil|Modus adalah nilai dengan frekuensi terbesar.
+Kamu ingin membandingkan rata-rata tiga kelompok independen. Uji mana yang cocok?|ANOVA satu arah|Uji t dua sampel|Analisis korelasi|Deret berkala|ANOVA dipakai untuk membandingkan rata-rata lebih dari dua kelompok.
+Koefisien korelasi r = -0,90 menunjukkan apa?|Hubungan kuat, berlawanan arah|Hubungan lemah, berlawanan arah|Hubungan kuat, searah|Tidak ada hubungan|Angka mendekati 1 berarti kuat, tanda minus berarti berlawanan arah.
+Persamaan regresi Y = 10 + 2X. Berapa nilai Y jika X = 5?|20|15|60|17|Y = 10 + (2 x 5) = 20.
+#metode-penelitian
+Variabel yang dipengaruhi oleh variabel lain disebut apa?|Variabel dependen|Variabel independen|Variabel kontrol|Variabel moderasi|Variabel dependen adalah akibat yang ingin dijelaskan.
+Memilih sampel berdasarkan kriteria tertentu dari peneliti adalah teknik apa?|Purposive sampling|Simple random sampling|Snowball sampling|Systematic sampling|Purposive sampling memakai pertimbangan atau kriteria yang ditetapkan peneliti.
+Apa arti hipotesis dalam penelitian kuantitatif?|Dugaan sementara yang akan diuji|Kesimpulan akhir penelitian|Daftar pertanyaan kuesioner|Ringkasan penelitian terdahulu|Hipotesis adalah jawaban sementara yang dibuktikan lewat data.
+Jawaban kuesioner yang kamu kumpulkan langsung dari responden termasuk data apa?|Data primer|Data sekunder|Data panel|Data arsip|Data primer diperoleh langsung dari sumber pertama.
+#manajemen-keuangan
+Uang Rp1.000.000 dibungakan majemuk 10% per tahun. Berapa nilainya setelah 2 tahun?|Rp1.210.000|Rp1.200.000|Rp1.100.000|Rp1.020.000|1.000.000 x 1,10 x 1,10 = 1.210.000.
+NPV sebuah proyek bernilai positif. Apa artinya?|Proyek layak secara finansial|Proyek pasti rugi|Modal belum kembali|Tingkat diskonto nol|NPV positif berarti nilai kini arus kas masuk melebihi investasinya.
+Bagaimana rumus current ratio?|Aset lancar dibagi liabilitas jangka pendek|Total utang dibagi ekuitas|Laba bersih dibagi penjualan|Kas dibagi total aset|Current ratio mengukur kemampuan membayar kewajiban jangka pendek.
+Apa tujuan utama manajemen keuangan perusahaan?|Memaksimalkan nilai perusahaan|Memperbanyak persediaan|Menghindari semua utang|Menyimpan kas sebanyak mungkin|Keputusan keuangan diarahkan untuk meningkatkan nilai perusahaan.
+#analisa-laporan-keuangan
+Pada neraca common size, pos mana yang menjadi dasar 100%?|Total aset|Laba bersih|Kas|Utang lancar|Setiap pos neraca dinyatakan sebagai persentase dari total aset.
+Biaya tetap Rp20 juta, harga Rp50.000, biaya variabel Rp30.000 per unit. Berapa titik impasnya?|1.000 unit|400 unit|667 unit|2.000 unit|20.000.000 : (50.000 - 30.000) = 1.000 unit.
+Penjualan tahun dasar Rp200 juta, tahun ini Rp250 juta. Berapa angka indeksnya?|125|80|50|150|(250 : 200) x 100 = 125.
+Laba kotor dihitung dari penjualan bersih dikurangi apa?|Harga pokok penjualan|Beban pajak|Beban bunga|Dividen|Laba kotor belum memperhitungkan beban operasi, bunga, dan pajak.
+#analisa-kredit
+Dalam prinsip 5C, penilaian terhadap watak dan itikad baik calon debitur disebut apa?|Character|Capacity|Capital|Condition|Character menilai kemauan debitur untuk membayar kembali kreditnya.
+Agunan yang diserahkan calon debitur termasuk unsur 5C yang mana?|Collateral|Capital|Character|Capacity|Collateral adalah jaminan bila sumber pembayaran utama gagal.
+Rasio NPL membandingkan apa?|Kredit bermasalah dengan total kredit|Total kredit dengan dana pihak ketiga|Laba bersih dengan total aset|Modal dengan aset berisiko|NPL yang tinggi menandakan kualitas kredit bank menurun.
+Kredit untuk membeli rumah yang ditempati sendiri termasuk jenis apa?|Kredit konsumtif|Kredit modal kerja|Kredit investasi|Kredit ekspor|Kredit konsumtif dipakai untuk kebutuhan pribadi, bukan kegiatan usaha.
+#lalu-lintas-pembayaran
+Siapa yang menerbitkan letter of credit?|Bank penerbit atas permintaan importir|Eksportir|Perusahaan pelayaran|Kantor bea cukai|Bank penerbit (issuing bank) membuka L/C atas permintaan importir.
+Dokumen apa yang menjadi bukti muat barang lewat laut?|Bill of lading|Invoice|Packing list|Polis asuransi|Bill of lading diterbitkan oleh pihak pengangkut.
+Dalam L/C, pihak yang berhak menerima pembayaran disebut apa?|Beneficiary|Applicant|Issuing bank|Carrier|Beneficiary umumnya adalah eksportir atau penjual.
+Siapa yang disebut applicant dalam L/C?|Importir yang mengajukan pembukaan L/C|Eksportir yang mengirim barang|Bank penerus L/C|Perusahaan asuransi|Applicant adalah pembeli yang meminta bank menerbitkan L/C.
+#bisnis-internasional
+Perusahaan membangun dan mengendalikan pabrik di negara lain. Kegiatan ini disebut apa?|Foreign direct investment|Investasi portofolio|Ekspor tidak langsung|Lisensi|FDI memberi investor kendali atas usaha di negara tujuan.
+Pajak yang dikenakan pada barang impor disebut apa?|Tarif|Kuota|Subsidi|Embargo|Tarif membuat harga barang impor lebih mahal di dalam negeri.
+Pembatasan jumlah barang yang boleh diimpor disebut apa?|Kuota|Tarif|Dumping|Devaluasi|Kuota membatasi jumlah, sedangkan tarif mengenakan pajak.
+Negara anggota bebas bea satu sama lain dan memakai tarif luar yang sama, tetapi tenaga kerja dan modal belum bebas bergerak. Bentuk integrasi apa ini?|Serikat pabean|Kawasan perdagangan bebas|Pasar bersama|Uni ekonomi|Pada kawasan perdagangan bebas, tiap negara masih memakai tarif luar sendiri.
+</script>
+<script>{
+// Alamat layanan Google Apps Script (Code.gs). Kosong = mode pratinjau.
+const API='';if(!API)document.documentElement.classList.add('nodis');
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('rk-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('rk-'+k,JSON.stringify(v))}catch{}};
+const K='#1c1836',ART={
+stat:`<path d="M10 178C90 178 105 40 150 40s60 138 140 138z" fill="#fff"/><path d="M150 40v138" stroke="${K}" stroke-width="5" stroke-dasharray="9 9"/><path d="M60 178v-22h26v22zM98 178v-66h26v66zM176 178v-66h26v66zM214 178v-22h26v22z" fill="${K}"/>`,
+met:`<path d="M120 30h130v170H120z" fill="#fff" transform="rotate(8 185 115)"/><path d="m150 66 74 10M147 88l74 10M144 110l50 7" stroke="${K}" stroke-width="6" stroke-linecap="round"/><circle cx="186" cy="122" r="42" fill="#ffd43b" stroke="${K}" stroke-width="10"/><path d="m217 153 42 42" stroke="${K}" stroke-width="18" stroke-linecap="round"/>`,
+mk:[[70,2],[145,4],[220,6]].map(([x,n])=>Array.from({length:n},(_,i)=>`<path d="M${x-34} ${168-i*21}v12a34 11 0 0 0 68 0v-12z" fill="${K}"/><ellipse cx="${x}" cy="${168-i*21}" rx="34" ry="11" fill="#ffd43b" stroke="${K}" stroke-width="4"/>`).join('')).join(''),
+alk:`<rect x="70" y="24" width="180" height="180" rx="14" fill="#fff"/><path d="M96 56h70M96 76h44" stroke="${K}" stroke-width="7" stroke-linecap="round"/><path d="M98 180v-34h26v34zM138 180v-54h26v54zM178 180v-42h26v42zM216 180v-90h20v90z" fill="${K}"/><path d="m106 126 44-24 42 14 40-46" fill="none" stroke="#ff5c8a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`,
+krd:`<rect x="80" y="30" width="130" height="172" rx="12" fill="#fff"/><path d="M102 62h84M102 84h84M102 106h50" stroke="${K}" stroke-width="7" stroke-linecap="round"/><circle cx="214" cy="140" r="46" fill="#ffd43b" stroke="${K}" stroke-width="8"/><path d="m193 141 15 15 29-33" fill="none" stroke="${K}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`,
+bi:`<circle cx="190" cy="118" r="78" fill="#fff" stroke="${K}" stroke-width="8"/><path d="M112 118h156M190 40c-52 44-52 112 0 156M190 40c52 44 52 112 0 156M124 78h132M124 158h132" fill="none" stroke="${K}" stroke-width="6"/><circle cx="142" cy="78" r="13" fill="#ffd43b" stroke="${K}" stroke-width="5"/><circle cx="238" cy="158" r="13" fill="#5fd4c4" stroke="${K}" stroke-width="5"/>`,
+bm:`<rect x="50" y="50" width="230" height="140" rx="12" fill="#fff" stroke="${K}" stroke-width="7"/><path d="M96 50v98M142 50v98M188 50v98M234 50v98M50 148h230M165 148v42M96 99h46M188 99h46" stroke="${K}" stroke-width="5"/><path fill="#ffd43b" d="M150 66h30v28h-30z"/><path fill="#ff8db4" d="M60 72h26v26H60zM244 90h26v26h-26z"/><path fill="#5fd4c4" d="M104 110h28v26h-28zM196 62h28v26h-28z"/><path fill="#8fb8ff" d="M70 158h72v20H70zM184 158h72v20h-72z"/>`,
+crm:`<path d="M60 46h130a18 18 0 0 1 18 18v52a18 18 0 0 1-18 18H104l-30 26v-26H60a18 18 0 0 1-18-18V64a18 18 0 0 1 18-18z" fill="#fff"/><path d="M125 116c-60-34-22-68 0-44 22-24 60 10 0 44z" fill="#ff5c8a"/><path d="M176 104h84a16 16 0 0 1 16 16v34a16 16 0 0 1-16 16h-4v22l-24-22h-56a16 16 0 0 1-16-16v-34a16 16 0 0 1 16-16z" fill="${K}"/><path d="M190 128h56M190 146h34" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/>`,
+llp:`<path d="M96 88h38v34H96zM138 88h38v34h-38z" fill="#ff8db4"/><path d="M180 88h38v34h-38zM117 50h38v34h-38z" fill="#ffd43b"/><path d="M159 50h38v34h-38z" fill="#fff"/><path d="M226 60h30v62h-30z" fill="#fff"/><path d="M60 126h222l-28 46H92z" fill="${K}"/><path d="M-14 178q22-16 44 0t44 0 44 0 44 0 44 0 44 0 50-6v28H-14z" fill="#fff"/>`};
+const art=c=>`<svg viewBox="0 0 300 200" aria-hidden="true">${ART[c]}</svg>`;
+const link=x=>/^https?:/.test(x)?x:`https://drive.google.com/file/d/${x}/view`;
+const read=()=>{const o=[];for(const l of $('data').textContent.trim().split('\n')){const p=l.split('|'),c=o.at(-1);if(l[0]==='#')o.push({id:p[0].slice(1),n:p[1],c:p[2],d:p[3],s:[],m:[]});else if(l[0]==='@')c.s.push({n:p[0].slice(1),b:p[1],bu:p[2],m:[]});else{const m={p:p[0],j:p[1],u:link(p[2])};c.s.at(-1).m.push(m);c.m.push(m)}}return o};
+const C=read(),Q={};{let k;for(const l of $('soal').textContent.trim().split('\n'))if(l[0]==='#')Q[k=l.slice(1)]=[];else{const p=l.split('|');Q[k].push({q:p[0],o:p.slice(1,5),w:p[5]})}}
+const by=i=>C.find(c=>c.id===i),done=get('selesai',{}),ses=p=>/^\d/.test(p)?'Sesi '+p:p,A='target="_blank" rel="noopener"';
+
+const chips=(el,cur,all,L=C)=>$(el).innerHTML=(all?`<button type="button" data-k="" aria-pressed="${!cur}">Semua</button>`:'')+L.map(c=>`<button type="button" class="${c.c}" data-k="${c.id}" aria-pressed="${cur===c.id}">${e(c.c==='llp'?c.s[0].n:c.n)}</button>`).join('');
+function home(){
+ $('covers').innerHTML=C.map(c=>`<a class="cov ${c.c}" href="#${c.id}"><h2>${e(c.n)}</h2>${c.m.length?'':'<span>Segera hadir</span>'}${art(c.c)}</a>`).join('');
+ const l=get('terakhir'),c=l&&by(l.c),m=c&&c.m.find(x=>x.u===l.u);$('last').hidden=!m;if(m)$('last').innerHTML=`<span>Terakhir dibuka: <b>${e(m.j)}</b>, ${e(c.n)}</span><a class="btn" href="${e(m.u)}" ${A}>Lanjutkan</a>`;
+}
+function find(){
+ const s=$('q').value.trim().toLowerCase(),on=s.length>1;$('res').hidden=!on;$('home').hidden=on;if(!on)return;
+ const w=s.split(/\s+/),ok=t=>w.every(x=>t.toLowerCase().includes(x)),r=C.flatMap(c=>c.s.flatMap(b=>b.m.length?b.m.filter(m=>ok(c.n+' '+m.j)).map(m=>[c,m,b]):ok(b.n+" "+c.c)?[[c,null,b]]:[]));
+ $('res').innerHTML=r.length?r.map(([c,m,b])=>m?`<a class="${c.c}" href="${e(m.u)}" data-c="${c.id}" ${A}><i class="dot"></i><span><b>${e(m.j)}</b><small>${e(b.n)}, ${e(ses(m.p))}</small></span></a>`:`<a class="${c.c}" href="#${c.id}"><i class="dot"></i><span><b>${e(b.n)}</b><small>Materi segera hadir</small></span></a>`).join(''):'<p>Belum ada materi yang cocok. Coba kata lain, misalnya "rasio" atau "hipotesis".</p>';
+}
+let cur,sb=0;
+function prog(){const m=cur.s[sb].m,n=m.length?Math.round(m.filter(x=>done[x.u]).length/m.length*100):0;if($('pt')){$('pt').textContent=n+'% selesai';$('pb').style.width=n+'%'}}
+function list(){const c=cur,b=c.s[sb],f=c.s[0];
+ return b.m.length?`<b id="pt"></b><div class="bar"><i id="pb"></i></div>${b.m.map((m,i)=>`<div class="row"><input type="checkbox" data-i="${i}" aria-label="Tandai ${e(m.j)} selesai" ${done[m.u]?'checked':''}><a href="${e(m.u)}" data-c="${c.id}" ${A}><b>${e(m.j)}</b><small>${e(ses(m.p))}</small></a></div>`).join('')}`
+ :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:'<p>Materinya sedang disiapkan. Cek lagi nanti, ya.</p>'}</div>`}
+function course(c){if(cur!==c)sb=0;cur=c;$('v-mk').className=c.c;
+ $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${Q[c.id]||API?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba empat soal singkat.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`;prog()}
+$('v-mk').onclick=v=>{const b=v.target.closest('[data-s]');if(!b)return;sb=+b.dataset.s;$('sl').innerHTML=list();document.querySelectorAll('.subs button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sb));prog()};
+let qk=C[0].id,qi=0,sc=0,ord=[];
+const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+function quiz(k){qk=k;qi=sc=0;chips('qc',k,0,C.filter(c=>Q[c.id]));ask()}
+function ask(){const c=by(qk),L=Q[qk],z=$('qz');z.className=c.c;
+ if(qi>=L.length){z.innerHTML=`<b>${e(c.n)}</b><div class="big">${sc}/${L.length}</div><h2>${sc===L.length?'Sempurna, semua benar!':sc>=L.length/2?'Bagus, tinggal sedikit lagi.':'Yuk, buka lagi materinya lalu coba ulang.'}</h2><div class="fb" style="justify-content:flex-start"><button class="btn" data-a="ulang">Coba lagi</button><a class="btn" href="#${c.id}">Buka materi</a></div>`;return}
+ const s=L[qi];ord=mix(s.o);z.innerHTML=`<div class="steps">${L.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div><h2>${e(s.q)}</h2><div class="opts">${ord.map((o,i)=>`<button type="button" data-o="${i}">${e(o)}</button>`).join('')}</div><div class="fb"></div>`}
+$('qz').onclick=v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.a==='ulang')return quiz(qk);if(b.dataset.a==='lanjut'){qi++;return ask()}
+ const s=Q[qk][qi],ok=ord[b.dataset.o]===s.o[0];if(ok)sc++;$('qz').querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(ord[i]===s.o[0])x.className='ok';else if(x===b)x.className='no'});
+ $('qz').querySelector('.fb').innerHTML=`<span><b>${ok?'Benar!':'Belum tepat.'}</b> ${e(s.w)}</span><button class="btn" data-a="lanjut">${qi+1<Q[qk].length?'Soal berikutnya':'Lihat hasil'}</button>`};
+let dk='',to=null,T=API?[]:[{id:'c1',c:'statistika',n:'Contoh mahasiswa',k:'II-A',t:'Pak, kapan kita pakai median dan kapan pakai rata-rata?'},{id:'c2',r:'c1',n:'Andri Helmi',d:1,t:'Pakai median kalau ada nilai yang ekstrem, misalnya data pendapatan. Kalau datanya cukup merata, rata-rata sudah mewakili.'}];
+function talk(){chips('dc',dk,1);const L=T.filter(x=>!x.r&&(!dk||x.c===dk));
+ $('dl').innerHTML=(API?'':'<p class="lead" style="margin-top:0">Percakapan ini contoh tampilan. Kiriman saat pratinjau hanya terlihat olehmu.</p>')+(L.map(x=>{const c=by(x.c);return `<article class="th ${c?c.c:''}"><div class="who"><b>${e(x.n)}</b>${e(x.k)}${c?`<span class="tag">${e(c.n)}</span>`:''}</div><p>${e(x.t)}</p>${T.filter(y=>y.r===x.id).map(y=>`<div class="rep ${y.d?'d':''}"><div class="who"><b>${e(y.n)}</b>${y.d?'Dosen':e(y.k)}</div><p>${e(y.t)}</p></div>`).join('')}<button class="lnk" type="button" data-r="${e(x.id)}">Balas</button></article>`}).join('')||'<p>Belum ada pertanyaan di mata kuliah ini. Jadilah yang pertama bertanya.</p>')}
+$('fm').innerHTML=C.map(c=>`<option value="${c.id}">${e(c.n)}</option>`).join('');
+for(const f of ['fn','fk','ft']){$(f).value=get(f,'');$(f).oninput=()=>put(f,$(f).value)}
+function reply(x){to=x;$('dh').textContent=x?'Balas '+x.n:'Tulis pertanyaan';$('fmw').hidden=!!x;$('fx').hidden=!x;if(x){$('df').scrollIntoView({block:'center'});$('ft').focus()}}
+$('fx').onclick=()=>reply(null);$('ask').onclick=()=>{reply(null);$('df').scrollIntoView();$('fn').focus({preventScroll:true})};$('dl').onclick=v=>{const r=v.target.dataset.r;if(r)reply(T.find(x=>x.id===r))};
+$('df').onsubmit=async v=>{v.preventDefault();const p={id:'p'+Date.now(),n:$('fn').value.trim(),k:$('fk').value.trim(),t:$('ft').value.trim(),c:to?to.c:$('fm').value,r:to?to.id:''},s=$('fs');if(!p.n||!p.k||!p.t){s.textContent='Lengkapi nama, kelas, dan isi dulu.';return}
+ if(API){s.textContent='Mengirim...';try{const r=await(await fetch(API,{method:'POST',body:JSON.stringify(p)})).json();if(!r.ok)throw r.pesan}catch(x){s.textContent=typeof x==='string'?x:'Belum terkirim. Cek internet lalu tekan Kirim lagi, tulisanmu masih ada.';return}s.textContent='Terkirim. Kirimanmu tampil setelah disetujui dosen.'}
+ else{T.push(p);dk='';s.textContent='Tersimpan untuk pratinjau ini saja.'}
+ $('ft').value='';put('ft','');reply(null);talk()};
+$('qc').onclick=v=>{const k=v.target.dataset.k;if(k)quiz(k)};$('dc').onclick=v=>{const k=v.target.dataset.k;if(k!=null){dk=k;if(k)$('fm').value=k;talk()}};
+document.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;if(a.dataset.c)put('terakhir',{c:a.dataset.c,u:a.getAttribute('href')});if(a.dataset.go){dk=a.dataset.go;$('fm').value=dk;if(Q[dk])quiz(dk)}});
+$('v-mk').onchange=v=>{const m=cur.s[sb].m[v.target.dataset.i];if(m){if(v.target.checked)done[m.u]=1;else delete done[m.u];put('selesai',done);prog()}};
+$('q').oninput=find;
+function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis',API?'diskusi':'','aplikasi','profil'].includes(h)?h:'materi';
+ for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+v;
+ for(const a of document.querySelectorAll('nav a'))a.getAttribute('href')==='#'+(c?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ document.title=(c?c.n+' | ':'')+'Ruang Kuliah Andri Helmi';if(c)course(c);else if(v==='materi'){home();find()}else if(v==='diskusi')talk();scrollTo(0,0)}
+const W={};{let k;for(const l of $('karya').textContent.trim().split('\n'))if(l[0]==='#')W[k=l.slice(1)]=[];else{const [y,j,t,u]=l.split('|');W[k].push({y,j,t,u:/^https?:/.test(u)?u:u.startsWith('isbn:')?'https://www.google.com/search?tbm=bks&q='+u:u?'https://doi.org/'+u:'https://scholar.google.co.id/scholar?q='+encodeURIComponent('"'+j+'"')})}}
+let wk='Buku',all=0;function works(){const L=W[wk];$('kc').innerHTML=Object.keys(W).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===wk}">${k}</button>`).join('');$('km').hidden=true;
+ $('kl').innerHTML=L.map(x=>`<a href="${e(x.u)}" ${A}><span class="yr">${x.y}</span><span><b>${e(x.j)}</b><small>${e(x.t)}</small></span></a>`).join('')}
+$('kc').onclick=v=>{const k=v.target.dataset.k;if(k){wk=k;all=0;works()}};$('km').onclick=()=>{all=1;works()};works();
+addEventListener('hashchange',route);quiz(qk);route();
+if(API)fetch(API).then(r=>r.json()).then(d=>{if(Array.isArray(d.diskusi)){T=d.diskusi;talk()}
+ for(const m of d.materi||[]){const c=by(m.c);if(c&&m.j&&/^https:\/\//.test(m.u)&&!c.m.some(x=>x.u===m.u)){const x={p:m.p,j:m.j,u:m.u};(c.s.find(b=>b.n===m.s)||c.s[0]).m.push(x);c.m.push(x)}}if(!location.hash.match(/kuis|diskusi/))route()}).catch(()=>{});
+}</script></body></html>
