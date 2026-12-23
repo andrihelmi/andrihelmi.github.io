@@ -38,9 +38,21 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .cov svg{position:absolute;right:0;bottom:0;width:min(78%,290px);transition:transform .25s}.cov:hover svg{transform:translateY(-6px) rotate(-2deg)}
 .res a,.row{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:12px 4px;text-decoration:none}.dot{width:14px;height:40px;border-radius:7px;background:var(--c);flex:none}.res small,.row small{display:block;color:var(--soft);font-size:14px}
 @media(max-width:760px){main>section{padding-block:12px 36px}.hi{grid-template-columns:minmax(0,1fr);margin-bottom:18px}.covers{gap:10px}.cov{grid-column:span 3;min-height:212px;padding:16px;border-radius:22px}.cov:first-child{grid-column:1/-1;min-height:178px}.cov h2{font-size:clamp(15px,4.300vw,20px)}.cov:first-child h2{font-size:24px}.cov svg{width:88%}.cov:first-child svg{width:56%}}
+
+.hero{position:relative;overflow:hidden;border-radius:32px;background:var(--sky);color:var(--on);min-height:400px;padding:30px 36px;margin-bottom:22px;display:flex;--on:#1c1836}
+.hero[data-w=pagi]{--sky:#ffe08a;--hill:#fff3c9}.hero[data-w=siang]{--sky:#9ad7ff;--hill:#d8f0ff}.hero[data-w=sore]{--sky:#ffa987;--hill:#ffd0ba}.hero[data-w=malam]{--sky:#2a2266;--hill:#43389a;--on:#fff}
+.hero>svg{position:absolute;inset:auto 0 0 0;width:100%;height:82%;overflow:visible}.ht{position:relative;width:100%;display:flex;flex-direction:column}
+.now{margin:0;display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;font-weight:700}.now time{font:600 22px/1.2 Unbounded,sans-serif;font-variant-numeric:tabular-nums}
+.hero h1{margin:16px 0 0;max-width:11.5em}.hero h1 span{display:block}.cari{margin-top:auto;padding-top:24px;max-width:430px}.hero .in{border-color:transparent;background:#fff;color:#1c1836}.hero .in::placeholder{color:#5c5779}
+.ttl2{font-size:clamp(22px,2.6vw,30px);margin:40px 0 16px}.hari{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px}
+.ist,.soal{border-radius:26px;padding:24px;background:var(--pane);display:flex;flex-direction:column;align-items:flex-start}.ist h3{font-size:clamp(24px,3vw,34px);margin:6px 0 10px}.ist p,.soal p{margin:0 0 16px}.ist a{margin-top:auto;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.soal h3{font-size:19px;line-height:1.35;margin:6px 0 16px}.soal .opts{width:100%}.soal .fb{margin-top:14px;min-height:0;width:100%}
+.cov.sn svg{width:min(64%,220px)}
+@media(max-width:760px){.hero{min-height:440px;padding:18px;border-radius:24px}.hero>svg{height:48%;bottom:92px}.now time{font-size:16px}.hero h1{margin-top:12px;font-size:28px}.hari{grid-template-columns:minmax(0,1fr)}.ttl2{margin-top:30px}.ist,.soal{padding:20px}.soal .opts{grid-template-columns:minmax(0,1fr)}.cov.sn svg{width:76%}}
 </style>
-<section id="v-materi"><div class="w"><div class="hi"><h1>Mau belajar apa hari ini?</h1><div><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div>
-<div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><div class="covers" id="covers"></div></div></div></section>
+<section id="v-materi"><div class="w"><div class="hero" id="hero" data-w="siang"><svg id="sky" viewBox="0 0 600 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="ht"><p class="now"><span id="tgl"></span><time id="jam"></time></p><h1><span id="sapa">Halo,</span> mau belajar apa hari ini?</h1><div class="cari"><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div></div>
+<div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><div class="covers" id="covers"></div>
+<h2 class="ttl2">Buat hari ini</h2><div class="hari"><div class="ist" id="ist"></div><div class="soal" id="sh"></div></div></div></div></section>
 <style>
 .mkh{background:var(--c);color:var(--k);border-radius:28px;padding:24px 28px 28px;position:relative;overflow:hidden;min-height:230px}.mkh svg{position:absolute;right:0;bottom:0;width:290px}.mkh>*:not(svg){position:relative;z-index:1}.mkh h1{font-size:clamp(26px,4vw,42px);max-width:13em;margin:12px 0 10px}.mkh p{margin:0;max-width:44ch}
 .subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:16px}.subs button{min-height:76px;padding:12px 18px;border-radius:20px;border:2px solid var(--line);background:none;font:600 16px/1.25 Unbounded,sans-serif;letter-spacing:-.02em;text-align:left;cursor:pointer}.subs button:hover{border-color:var(--c)}.subs button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--k)}.soon{background:var(--pane);border-radius:24px;padding:24px}.soon h2{font-size:20px}.soon p{margin:8px 0 16px}
@@ -57,7 +69,7 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:none;font-weight:700;font-size:15px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--c,var(--act));color:var(--k);border-color:transparent}.chips button:not([class])[aria-pressed=true]{color:var(--actink)}
 #qz{background:var(--c);color:var(--k);border-radius:28px;padding:clamp(20px,4vw,40px);min-height:400px;display:flex;flex-direction:column}#qz h2{font-size:clamp(20px,2.800vw,30px);margin:14px 0 22px;max-width:24em}
 .steps{display:flex;gap:6px}.steps i{height:8px;flex:1;border-radius:4px;background:#1c183633}.steps i.on{background:var(--k)}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;text-decoration:line-through}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;color:inherit;text-decoration:line-through}
 .fb{margin:18px 0 0;min-height:52px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}#qz .btn{background:var(--k);color:#fff}.big{font:600 clamp(64px,12vw,120px)/1 Unbounded,sans-serif;margin:10px 0}
 @media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -273,6 +285,28 @@ Silabus|Silabus|1kJyUjl_Zy1f7cd11g-YltgCAsDFZ3wNF
 2021|Pengembangan Kompetensi Mahasiswa Melalui Pelatihan Magang Online Saat Pandemi Covid 19|Bantenese|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:7PzlFSSx8tAC
 2020|Optimalisasi Kawasan Rumah Pangan Lestari dengan Budikdamber untuk Meningkatkan Ketahanan Pangan Masyarakat di Masa Pandemic Covid-19 di Desa Sukamahi Kecamatan Sukaratu|KOMMAS: Jurnal Pengabdian kepada Masyarakat|https://scholar.google.co.id/citations?view_op=view_citation&hl=id&user=c2iINvAAAAAJ&citation_for_view=c2iINvAAAAAJ:QIV2ME_5wuYC
 </script>
+<script type="text/plain" id="istilah">
+statistika|Median|Nilai yang tepat berada di tengah setelah data diurutkan. Lebih tahan terhadap nilai ekstrem dibanding rata-rata.
+manajemen-keuangan|Nilai waktu uang|Uang yang diterima hari ini lebih berharga daripada jumlah yang sama di masa depan, karena bisa diinvestasikan.
+metode-penelitian|Populasi|Seluruh objek atau orang yang ingin disimpulkan dalam penelitian. Sampel adalah sebagian yang benar-benar diteliti.
+analisa-laporan-keuangan|Likuiditas|Kemampuan perusahaan melunasi kewajiban jangka pendeknya dengan aset lancar yang dimiliki.
+analisa-kredit|Prinsip 5C|Character, capacity, capital, collateral, dan condition. Lima hal yang dinilai bank sebelum memberi kredit.
+lalu-lintas-pembayaran|Letter of credit|Janji tertulis bank untuk membayar penjual, asalkan dokumen yang diserahkan sesuai dengan syaratnya.
+bisnis-internasional|Dumping|Menjual barang di luar negeri dengan harga lebih murah daripada harga jual normal di dalam negeri.
+statistika|Standar deviasi|Ukuran seberapa jauh data menyebar dari rata-ratanya. Makin besar nilainya, makin beragam datanya.
+manajemen-keuangan|Biaya modal|Tingkat pengembalian minimum yang harus dihasilkan investasi agar layak bagi pemberi dananya.
+metode-penelitian|Validitas|Sejauh mana sebuah alat ukur benar-benar mengukur hal yang ingin diukur.
+analisa-laporan-keuangan|Titik impas|Tingkat penjualan saat total pendapatan sama dengan total biaya. Perusahaan tidak untung dan tidak rugi.
+analisa-kredit|Agunan|Aset yang dijaminkan debitur. Menjadi sumber pelunasan cadangan kalau kredit gagal dibayar.
+lalu-lintas-pembayaran|Bill of lading|Dokumen pengangkutan laut yang menjadi tanda terima barang sekaligus bukti kepemilikan atas barang itu.
+bisnis-internasional|Kuota impor|Batas jumlah barang yang boleh masuk ke suatu negara dalam periode tertentu.
+statistika|Korelasi|Ukuran kuat dan arah hubungan dua variabel. Hubungan yang kuat belum tentu berarti sebab-akibat.
+manajemen-keuangan|Diversifikasi|Menyebar dana ke beberapa aset supaya kerugian di satu tempat tidak menghabiskan semuanya.
+metode-penelitian|Reliabilitas|Konsistensi alat ukur. Kalau dipakai berulang pada kondisi yang sama, hasilnya relatif sama.
+analisa-laporan-keuangan|Analisis tren|Membandingkan angka laporan keuangan beberapa periode untuk melihat arah perkembangannya.
+analisa-kredit|NPL|Non-performing loan, yaitu kredit yang kualitasnya kurang lancar, diragukan, atau macet.
+bisnis-internasional|Kurs|Harga satu mata uang yang dinyatakan dalam mata uang lain.
+</script>
 <script type="text/plain" id="soal">
 #statistika
 Nilai yang paling sering muncul dalam sekumpulan data disebut apa?|Modus|Median|Rata-rata|Kuartil|Modus adalah nilai dengan frekuensi terbesar.
@@ -333,9 +367,20 @@ const by=i=>C.find(c=>c.id===i),done=get('selesai',{}),ses=p=>/^\d/.test(p)?'Ses
 
 const chips=(el,cur,all,L=C)=>$(el).innerHTML=(all?`<button type="button" data-k="" aria-pressed="${!cur}">Semua</button>`:'')+L.map(c=>`<button type="button" class="${c.c}" data-k="${c.id}" aria-pressed="${cur===c.id}">${e(c.c==='llp'?c.s[0].n:c.n)}</button>`).join('');
 function home(){
- $('covers').innerHTML=C.map(c=>`<a class="cov ${c.c}" href="#${c.id}"><h2>${e(c.n)}</h2>${c.m.length?'':'<span>Segera hadir</span>'}${art(c.c)}</a>`).join('');
+ $('covers').innerHTML=C.map(c=>`<a class="cov ${c.c}${c.m.length?'':' sn'}" href="#${c.id}"><h2>${e(c.n)}</h2>${c.m.length?'':'<span>Segera hadir</span>'}${art(c.c)}</a>`).join('');
  const l=get('terakhir'),c=l&&by(l.c),m=c&&c.m.find(x=>x.u===l.u);$('last').hidden=!m;if(m)$('last').innerHTML=`<span>Terakhir dibuka: <b>${e(m.j)}</b>, ${e(c.n)}</span><a class="btn" href="${e(m.u)}" ${A}>Lanjutkan</a>`;
 }
+// Waktu selalu WIB, supaya sama untuk semua mahasiswa
+const wib=()=>new Date(Date.now()+252e5),HR=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+let wl='';function langit(){const d=wib(),h=d.getUTCHours()+d.getUTCMinutes()/60,w=h>=4&&h<11?'pagi':h>=11&&h<15?'siang':h>=15&&h<18?'sore':'malam',dd=n=>String(n).padStart(2,'0');
+ $('tgl').textContent=`${HR[d.getUTCDay()]}, ${d.getUTCDate()} ${BL[d.getUTCMonth()]} ${d.getUTCFullYear()}`;$('jam').textContent=`${dd(d.getUTCHours())}.${dd(d.getUTCMinutes())} WIB`;
+ const k=w+dd(d.getUTCHours())+dd(d.getUTCMinutes());if(k===wl)return;wl=k;$('hero').dataset.w=w;$('sapa').textContent=`Selamat ${w},`;
+ const f=x=>232-165*Math.exp(-(((x-400)/92)**2)/2),mal=h>=18||h<6,t=mal?((h+6)%24)/12:(h-6)/12,x=235+t*330,y=f(x);let c='M-3000 232';for(let i=0;i<=600;i+=10)c+='L'+i+' '+f(i).toFixed(1);
+ $('sky').innerHTML=(mal?[[250,40],[310,86],[470,30],[545,70],[590,24],[205,60]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="2.500" fill="#fff"/>`).join(''):'')+`<path d="${c}L3000 232V900H-3000Z" fill="var(--hill)"/><path d="M400 67v833" stroke="var(--on)" stroke-width="2.500" stroke-dasharray="6 7" opacity=".45"/><circle cx="${x}" cy="${y}" r="24" fill="${mal?'#fff3c4':'#ffd43b'}" stroke="#1c1836" stroke-width="4"/>${mal?`<circle cx="${x-7}" cy="${y-5}" r="4.500" fill="#e2cf8a"/><circle cx="${x+8}" cy="${y+7}" r="3" fill="#e2cf8a"/>`:''}`}
+let hr=-1;function harian(){const n=Math.floor(wib()/864e5);if(n===hr)return;hr=n;const I=$('istilah').textContent.trim().split('\n'),[c,j,t]=I[n%I.length].split('|'),b=by(c);
+ $('ist').className='ist '+b.c;$('ist').innerHTML=`<b>Istilah hari ini</b><h3>${e(j)}</h3><p>${e(t)}</p><a href="#${c}">Pelajari di ${e(b.n)}</a>`;
+ const L=Object.entries(Q).flatMap(([k,q])=>q.map(x=>[k,x])),[qc,x]=L[n*5%L.length],o=mix(x.o),z=$('sh');z.className='soal';z.innerHTML=`<b>Soal hari ini, ${e(by(qc).n)}</b><h3>${e(x.q)}</h3><div class="opts">${o.map((v,i)=>`<button type="button" data-o="${i}">${e(v)}</button>`).join('')}</div><div class="fb" role="status"></div>`;
+ z.onclick=v=>{const a=v.target.dataset.o;if(a==null)return;z.querySelectorAll('.opts button').forEach((y,i)=>{y.disabled=true;if(o[i]===x.o[0])y.className='ok';else if(i==a)y.className='no'});z.querySelector('.fb').innerHTML=`<span><b>${o[a]===x.o[0]?'Benar!':'Belum tepat.'}</b> ${e(x.w)}</span><a class="btn" href="#kuis" data-go="${qc}">Lanjut kuis</a>`}}
 function find(){
  const s=$('q').value.trim().toLowerCase(),on=s.length>1;$('res').hidden=!on;$('home').hidden=on;if(!on)return;
  const w=s.split(/\s+/),ok=t=>w.every(x=>t.toLowerCase().includes(x)),r=C.flatMap(c=>c.s.flatMap(b=>b.m.length?b.m.filter(m=>ok(c.n+' '+m.j)).map(m=>[c,m,b]):ok(b.n+" "+c.c)?[[c,null,b]]:[]));
@@ -381,7 +426,7 @@ const W={};{let k;for(const l of $('karya').textContent.trim().split('\n'))if(l[
 let wk='Buku',all=0;function works(){const L=W[wk];$('kc').innerHTML=Object.keys(W).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===wk}">${k}</button>`).join('');$('km').hidden=true;
  $('kl').innerHTML=L.map(x=>`<a href="${e(x.u)}" ${A}><span class="yr">${x.y}</span><span><b>${e(x.j)}</b><small>${e(x.t)}</small></span></a>`).join('')}
 $('kc').onclick=v=>{const k=v.target.dataset.k;if(k){wk=k;all=0;works()}};$('km').onclick=()=>{all=1;works()};works();
-addEventListener('hashchange',route);quiz(qk);route();
+addEventListener('hashchange',route);quiz(qk);route();langit();harian();setInterval(()=>{langit();harian()},5e3);
 if(API)fetch(API).then(r=>r.json()).then(d=>{if(Array.isArray(d.diskusi)){T=d.diskusi;talk()}
  for(const m of d.materi||[]){const c=by(m.c);if(c&&m.j&&/^https:\/\//.test(m.u)&&!c.m.some(x=>x.u===m.u)){const x={p:m.p,j:m.j,u:m.u};(c.s.find(b=>b.n===m.s)||c.s[0]).m.push(x);c.m.push(x)}}if(!location.hash.match(/kuis|diskusi/))route()}).catch(()=>{});
 }</script></body></html>
