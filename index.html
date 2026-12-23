@@ -75,11 +75,11 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:none;font-weight:700;font-size:15px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--c,var(--act));color:var(--k);border-color:transparent}.chips button:not([class])[aria-pressed=true]{color:var(--actink)}
 #qz{background:var(--c);color:var(--k);border-radius:28px;padding:clamp(20px,4vw,40px);min-height:400px;display:flex;flex-direction:column}#qz h2{font-size:clamp(20px,2.800vw,30px);margin:14px 0 22px;max-width:24em}
 .steps{display:flex;gap:6px}.steps i{height:8px;flex:1;border-radius:4px;background:#1c183633}.steps i.on{background:var(--k)}
-.ket{margin:16px 0 0;font-weight:700}#qz .ket+h2{margin-top:6px}.ulas{max-width:44em}.ulas p{margin:10px 0 0;padding-top:10px;border-top:2px solid rgba(28,24,54,.18)}.ulas a{color:inherit;font-weight:700}.shh .lnk{white-space:nowrap;flex:none}.shh b{min-width:0}.shh{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;color:inherit;text-decoration:line-through}
+.ket{margin:16px 0 0;font-weight:700}#qz .ket+h2{margin-top:6px}.ulas{max-width:44em}.ulas p{margin:10px 0 0;padding-top:10px;border-top:2px solid rgba(28,24,54,.18)}.ulas a{color:inherit;font-weight:700}.shh .lnk{white-space:nowrap;flex:none}.shh b{min-width:0}.shh{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}.soon .btn{margin:10px 8px 0 0}.qn{display:flex;align-items:center;gap:8px;margin:0 0 16px}.qn b{margin-right:4px;font-size:15px}.qn button{min-width:48px;min-height:44px;border-radius:22px;border:2px solid var(--line);background:none;color:inherit;font-weight:700;cursor:pointer}.qn button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;color:inherit;text-decoration:line-through}
 .fb{margin:18px 0 0;min-height:52px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}#qz .btn{background:var(--k);color:#fff}.big{font:600 clamp(64px,12vw,120px)/1 Unbounded,sans-serif;margin:10px 0}
 @media(max-width:380px){.hero h1{font-size:19.500px}}@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="v-kuis" hidden><div class="w"><h1 class="ttl">Kuis kilat</h1><p class="lead">Lima soal acak, selalu berganti setiap kali kamu main. Hasilnya hanya untuk kamu dan tidak masuk nilai.</p><div class="chips" id="qc"></div><div id="qz" aria-live="polite"></div></div></section>
+<section id="v-kuis" hidden><div class="w"><h1 class="ttl">Kuis kilat</h1><p class="lead">Soal acak dan selalu berganti setiap kali kamu main. Hasilnya hanya untuk kamu dan tidak masuk nilai.</p><div class="chips" id="qc"></div><div class="qn" id="qn" role="group" aria-label="Jumlah soal"></div><div id="qz" aria-live="polite"></div></div></section>
 <style>
 .disk{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:36px;align-items:start}form{display:grid;gap:14px;background:var(--pane);border-radius:26px;padding:22px}form h2{font-size:20px}form .in{border-color:transparent}form .in:focus{border-color:var(--ink)}textarea.in{min-height:120px;resize:vertical}form p{margin:0;font-size:14px;color:var(--soft)}
 .th{border-radius:22px;border:2px solid var(--line);padding:18px 20px;margin-bottom:14px}.th p{margin:8px 0 0;overflow-wrap:anywhere;white-space:pre-line}.who{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}.tag{background:var(--c);color:var(--k);border-radius:12px;padding:2px 10px;font-weight:700}
@@ -510,6 +510,26 @@ Koefisien determinasi (R kuadrat) bernilai 0,64. Apa artinya?|64% variasi Y dije
 Penjualan sirop selalu naik setiap Ramadan. Pola ini disebut apa dalam deret berkala?|Variasi musiman|Tren jangka panjang|Variasi siklis|Variasi acak|Pola musiman berulang secara teratur, biasanya dalam satu tahun.
 Pada persamaan Y = 10 + 2X, apa arti angka 2?|Perubahan Y saat X naik satu satuan|Nilai Y ketika X sama dengan nol|Kuatnya korelasi X dan Y|Jumlah sampel yang dipakai|Angka 2 adalah koefisien regresi. Angka 10 adalah nilai Y saat X nol.
 Rata-rata 50 dan standar deviasi 5. Berapa koefisien variasinya?|10%|5%|45%|55%|Koefisien variasi = (5 : 50) x 100% = 10%.
+Mana yang termasuk data kualitatif?|Warna favorit pelanggan|Jumlah karyawan|Tinggi badan mahasiswa|Harga saham harian|Data kualitatif berupa kategori, bukan angka hasil hitung atau ukur.
+Menurut aturan Sturges, kira-kira berapa kelas untuk 100 data?|8 kelas|3 kelas|15 kelas|20 kelas|1 + 3,3 x log 100 = 1 + 6,6 = 7,6, dibulatkan menjadi 8.
+Berapa titik tengah kelas interval 50-59?|54,5|50|55|59|(50 + 59) : 2 = 54,5.
+Grafik garis yang menggambarkan frekuensi kumulatif disebut apa?|Ogif|Histogram|Piktogram|Diagram batang|Ogif memudahkan kita membaca berapa data yang berada di bawah nilai tertentu.
+Nilai 80 berbobot 2 SKS dan nilai 90 berbobot 3 SKS. Berapa rata-rata tertimbangnya?|86|85|87|84|(80 x 2 + 90 x 3) : 5 = 430 : 5 = 86.
+Data: 5, 7, 7, 8, 10, 10, 10. Berapa modusnya?|10|7|8|5|Angka 10 muncul tiga kali, paling sering dibanding yang lain.
+Pada data yang menceng ke kanan, bagaimana posisi rata-ratanya?|Lebih besar dari median|Lebih kecil dari median|Sama persis dengan median|Selalu bernilai nol|Beberapa nilai yang sangat besar menarik rata-rata ke kanan.
+Q1 = 40 dan Q3 = 65. Berapa jangkauan antarkuartilnya?|25|52,5|105|65|Jangkauan antarkuartil = Q3 - Q1 = 65 - 40 = 25.
+Desil kelima (D5) sama dengan ukuran apa?|Median|Modus|Kuartil pertama|Standar deviasi|Desil kelima membagi data menjadi dua bagian sama banyak.
+Pada distribusi normal, kira-kira berapa persen data berada dalam satu standar deviasi dari rata-rata?|68%|50%|95%|99%|Dalam dua standar deviasi sekitar 95%, dalam tiga standar deviasi sekitar 99,7%.
+Nilai Rani 80, rata-rata kelas 70, standar deviasi 5. Berapa nilai z-nya?|2|10|0,5|1,5|(80 - 70) : 5 = 2. Nilai Rani dua standar deviasi di atas rata-rata.
+Uji t satu sampel memakai 25 responden. Berapa derajat bebasnya?|24|25|23|50|Derajat bebas uji t satu sampel adalah n - 1.
+Hipotesis alternatif menyatakan rata-rata lebih besar dari 75. Uji apa yang dipakai?|Uji satu pihak kanan|Uji satu pihak kiri|Uji dua pihak|Uji tanpa hipotesis nol|Tanda lebih besar mengarah ke sisi kanan kurva.
+Hasil ANOVA menolak H0. Apa artinya?|Setidaknya ada satu rata-rata yang berbeda|Semua rata-rata pasti saling berbeda|Semua rata-rata kelompok sama|Data setiap kelompok tidak valid|ANOVA belum menunjukkan kelompok mana yang berbeda.
+ANOVA signifikan. Uji apa yang menunjukkan pasangan kelompok mana yang berbeda?|Uji lanjut (post hoc)|Uji normalitas|Uji reliabilitas|Uji t satu sampel|Contoh uji lanjut adalah Tukey dan Bonferroni.
+Korelasi Pearson bernilai 0. Apa kesimpulan yang tepat?|Tidak ada hubungan linear|Tidak ada hubungan bentuk apa pun|Hubungannya berlawanan arah|Datanya pasti salah|Bisa saja ada hubungan yang bentuknya melengkung.
+Penjualan es krim dan jumlah orang berenang sama-sama naik. Apa kesimpulan yang tepat?|Berkorelasi, belum tentu sebab-akibat|Es krim menyebabkan orang berenang|Berenang menyebabkan orang jualan|Keduanya tidak berhubungan sama sekali|Ada faktor lain yang memengaruhi keduanya, yaitu cuaca panas.
+Dalam regresi, apa yang disebut residual?|Selisih nilai asli dan nilai prediksi|Jumlah seluruh variabel bebas|Kemiringan garis regresi|Rata-rata variabel terikat|Makin kecil residualnya, makin dekat garis regresi dengan data.
+Penjualan tiga bulan terakhir: 10, 14, 18 unit. Berapa ramalan bulan depan dengan rata-rata bergerak 3 bulan?|14 unit|18 unit|16 unit|42 unit|(10 + 14 + 18) : 3 = 14.
+Korelasi antara dua data peringkat paling tepat dihitung dengan apa?|Korelasi Spearman|Korelasi Pearson|Uji t berpasangan|Regresi berganda|Spearman bekerja dengan peringkat, cocok untuk data ordinal.
 #metode-penelitian
 Variabel yang dipengaruhi oleh variabel lain disebut apa?|Variabel dependen|Variabel independen|Variabel kontrol|Variabel moderasi|Variabel dependen adalah akibat yang ingin dijelaskan.
 Memilih sampel berdasarkan kriteria tertentu dari peneliti adalah teknik apa?|Purposive sampling|Simple random sampling|Snowball sampling|Systematic sampling|Purposive sampling memakai pertimbangan atau kriteria yang ditetapkan peneliti.
@@ -531,6 +551,26 @@ Judul: "Pengaruh Harga terhadap Keputusan Pembelian". Mana variabel independenny
 Data 30 perusahaan selama 5 tahun termasuk jenis data apa?|Data panel|Data cross-section|Data time series|Data nominal|Data panel menggabungkan banyak objek dengan beberapa periode waktu.
 Apa yang dimaksud kesalahan tipe I?|Menolak H0 padahal H0 benar|Gagal menolak H0 padahal H0 salah|Salah memasukkan data responden|Memilih sampel yang terlalu besar|Peluang kesalahan tipe I dibatasi oleh taraf signifikansi.
 Peneliti mencatat perilaku pembeli langsung di toko tanpa bertanya. Teknik apa ini?|Observasi|Wawancara|Kuesioner|Studi pustaka|Observasi mengumpulkan data lewat pengamatan langsung.
+Mana rumusan masalah yang paling baik?|Apakah harga berpengaruh terhadap minat beli?|Harga adalah hal yang penting|Penelitian tentang harga dan pembeli|Meningkatkan minat beli konsumen|Rumusan masalah berbentuk pertanyaan yang jelas dan bisa dijawab dengan data.
+Apa tujuan utama telaah pustaka?|Memahami apa yang sudah dan belum diteliti|Menambah jumlah halaman naskah|Menggantikan pengumpulan data|Memilih responden penelitian|Telaah pustaka menjadi dasar teori dan membantu menemukan celah penelitian.
+Menulis ulang gagasan orang lain dengan kalimat sendiri dan mencantumkan sumbernya disebut apa?|Parafrase|Plagiarisme|Kutipan langsung|Abstraksi|Parafrase tetap wajib mencantumkan sumber.
+Peneliti memilih setiap orang ke-10 dari daftar pelanggan. Teknik apa ini?|Systematic sampling|Snowball sampling|Purposive sampling|Quota sampling|Sampel diambil dengan jarak yang tetap dari daftar populasi.
+Peneliti memilih beberapa kecamatan secara acak, lalu meneliti semua warganya. Teknik apa ini?|Cluster sampling|Quota sampling|Purposive sampling|Snowball sampling|Yang dipilih acak adalah kelompoknya, bukan orangnya satu per satu.
+Semua anggota populasi dijadikan responden. Disebut apa cara ini?|Sensus|Eksperimen|Snowball sampling|Studi kasus|Sensus atau sampling jenuh cocok untuk populasi yang kecil.
+Butir kuesioner dinyatakan valid bila r hitung bagaimana?|Lebih besar dari r tabel|Lebih kecil dari r tabel|Sama dengan nol|Bernilai negatif|Artinya butir itu berkorelasi cukup kuat dengan skor totalnya.
+Diskusi terarah bersama 6 sampai 10 orang untuk menggali pendapat disebut apa?|Focus group discussion|Survei daring|Observasi partisipan|Eksperimen lapangan|FGD memanfaatkan interaksi antarpeserta untuk memunculkan gagasan.
+Penelitian yang memberi perlakuan dan membandingkannya dengan kelompok kontrol disebut apa?|Eksperimen|Studi pustaka|Penelitian deskriptif|Etnografi|Kelompok kontrol membantu melihat dampak perlakuan yang sebenarnya.
+Data dikumpulkan satu kali pada satu waktu dari banyak responden. Desain apa ini?|Cross-sectional|Longitudinal|Time series|Panel|Longitudinal mengamati objek yang sama berulang kali.
+Apa isi hipotesis nol (H0)?|Tidak ada pengaruh atau perbedaan|Ada pengaruh yang signifikan|Pengaruhnya selalu positif|Semua responden setuju|Hipotesis alternatif menyatakan sebaliknya.
+Nilai VIF dalam regresi dipakai untuk memeriksa apa?|Multikolinearitas|Normalitas|Reliabilitas|Validitas isi|VIF tinggi berarti variabel bebasnya saling berkorelasi kuat.
+Uji Kolmogorov-Smirnov sering dipakai untuk memeriksa apa?|Normalitas data|Validitas kuesioner|Jumlah sampel|Pengaruh mediasi|Uji lain yang sering dipakai adalah Shapiro-Wilk.
+Variabel yang dijaga tetap agar tidak mengganggu hasil penelitian disebut apa?|Variabel kontrol|Variabel mediasi|Variabel dependen|Variabel laten|Contohnya ukuran perusahaan dalam penelitian kinerja keuangan.
+Bagan yang menunjukkan hubungan antarvariabel yang diteliti disebut apa?|Kerangka pemikiran|Daftar pustaka|Jadwal penelitian|Lembar observasi|Kerangka pemikiran disusun berdasarkan teori dan penelitian terdahulu.
+Mengapa kuesioner diuji coba dulu ke sebagian kecil responden?|Menemukan pertanyaan yang membingungkan|Mendapatkan kesimpulan lebih cepat|Mengurangi jumlah variabel|Menghindari penulisan laporan|Uji coba juga dipakai untuk menguji validitas dan reliabilitas.
+Persetujuan responden setelah mendapat penjelasan penelitian disebut apa?|Informed consent|Peer review|Purposive sampling|Member checking|Responden berhak tahu tujuan penelitian dan boleh menolak ikut.
+Wawancara dihentikan karena jawaban baru tidak memunculkan informasi baru. Keadaan ini disebut apa?|Kejenuhan data|Bias responden|Kesalahan tipe II|Data hilang|Kejenuhan data menjadi tanda jumlah informan sudah cukup.
+Peneliti membandingkan hasil wawancara, observasi, dan dokumen. Teknik apa ini?|Triangulasi|Randomisasi|Tabulasi silang|Interpolasi|Triangulasi memperkuat kepercayaan terhadap temuan kualitatif.
+Bagian mana yang meringkas tujuan, metode, dan hasil penelitian dalam satu paragraf singkat?|Abstrak|Kata pengantar|Daftar isi|Lampiran|Abstrak membantu pembaca memutuskan apakah perlu membaca lengkapnya.
 #manajemen-keuangan
 Uang Rp1.000.000 dibungakan majemuk 10% per tahun. Berapa nilainya setelah 2 tahun?|Rp1.210.000|Rp1.200.000|Rp1.100.000|Rp1.020.000|1.000.000 x 1,10 x 1,10 = 1.210.000.
 NPV sebuah proyek bernilai positif. Apa artinya?|Proyek layak secara finansial|Proyek pasti rugi|Modal belum kembali|Tingkat diskonto nol|NPV positif berarti nilai kini arus kas masuk melebihi investasinya.
@@ -552,6 +592,26 @@ Apa arti syarat pembayaran 2/10, n/30?|Diskon 2% bila dibayar dalam 10 hari|Disk
 Perusahaan menyimpan kas untuk kebutuhan mendadak. Motif apa ini?|Motif berjaga-jaga|Motif transaksi|Motif spekulasi|Motif konsumsi|Motif transaksi untuk kebutuhan rutin, motif berjaga-jaga untuk hal tak terduga.
 Bagaimana rumus return on equity (ROE)?|Laba bersih dibagi ekuitas|Laba bersih dibagi penjualan|Penjualan dibagi total aset|Utang dibagi ekuitas|ROE menunjukkan laba yang dihasilkan dari modal pemilik.
 Rp1.000.000 dibungakan sederhana (bukan majemuk) 10% per tahun. Berapa nilainya setelah 2 tahun?|Rp1.200.000|Rp1.210.000|Rp1.100.000|Rp1.020.000|Bunganya Rp100.000 per tahun, jadi totalnya Rp200.000.
+Memilih mesin mana yang dibeli termasuk keputusan keuangan apa?|Keputusan investasi|Keputusan pendanaan|Keputusan dividen|Keputusan pemasaran|Keputusan investasi menentukan aset apa yang akan dimiliki perusahaan.
+Menentukan porsi utang dan modal sendiri termasuk keputusan apa?|Keputusan pendanaan|Keputusan investasi|Keputusan dividen|Keputusan produksi|Keputusan pendanaan menentukan dari mana dana perusahaan berasal.
+Manajer mementingkan diri sendiri, bukan pemegang saham. Masalah ini disebut apa?|Masalah keagenan|Risiko likuiditas|Risiko sistematis|Masalah persediaan|Masalah keagenan muncul karena pemilik dan pengelola adalah pihak yang berbeda.
+Laba bersih Rp500 juta dan saham beredar 1 juta lembar. Berapa earning per share-nya?|Rp500|Rp50|Rp5.000|Rp200|500.000.000 : 1.000.000 = Rp500 per lembar.
+Harga saham Rp5.000 dan EPS Rp500. Berapa price earning ratio-nya?|10 kali|5 kali|2,5 kali|50 kali|5.000 : 500 = 10. Investor membayar 10 kali laba per lembar saham.
+Laba bersih Rp200 juta dan dividen yang dibagikan Rp80 juta. Berapa dividend payout ratio-nya?|40%|60%|25%|80%|(80 : 200) x 100% = 40%. Sisanya menjadi laba ditahan.
+Biaya utang 10% dan tarif pajak 20%. Berapa biaya utang setelah pajak?|8%|12%|10%|2%|10% x (1 - 0,20) = 8%.
+Utang 40% dengan biaya setelah pajak 5%, ekuitas 60% dengan biaya 15%. Berapa WACC-nya?|11%|10%|20%|9%|(0,40 x 5%) + (0,60 x 15%) = 2% + 9% = 11%.
+Nilai kini kas masuk Rp120 juta dan investasi awal Rp100 juta. Berapa NPV-nya?|Rp20 juta|Rp220 juta|Rp1,2 juta|Minus Rp20 juta|120 juta - 100 juta = 20 juta, jadi proyek layak.
+Nilai kini kas masuk Rp120 juta dan investasi awal Rp100 juta. Berapa profitability index-nya?|1,2|0,83|0,2|2,2|120 : 100 = 1,2. Proyek layak bila hasilnya lebih dari 1.
+Menurut aturan 72, uang berbunga 8% per tahun menjadi dua kali lipat dalam berapa tahun?|Sekitar 9 tahun|Sekitar 6 tahun|Sekitar 12 tahun|Sekitar 16 tahun|72 : 8 = 9. Aturan ini hanya perkiraan cepat.
+Pemakaian 20 unit per hari, waktu tunggu 5 hari, tanpa persediaan pengaman. Berapa titik pemesanan kembali?|100 unit|25 unit|4 unit|200 unit|20 x 5 = 100 unit.
+Persediaan tambahan untuk berjaga-jaga dari keterlambatan pemasok disebut apa?|Safety stock|Barang dalam proses|Barang konsinyasi|Reorder point|Safety stock mencegah kehabisan barang saat ada hal tak terduga.
+Umur persediaan 40 hari, umur piutang 30 hari, umur utang usaha 25 hari. Berapa siklus konversi kasnya?|45 hari|95 hari|35 hari|70 hari|40 + 30 - 25 = 45 hari.
+Beli saham Rp1.000, lalu dijual Rp1.300. Keuntungan dari selisih harga disebut apa?|Capital gain|Dividen|Kupon|Diskonto|Dividen adalah bagian laba, sedangkan capital gain berasal dari selisih harga.
+Apa hubungan umum antara risiko dan tingkat pengembalian yang diharapkan?|Risiko lebih tinggi, harapan hasil lebih tinggi|Risiko lebih tinggi, harapan hasil lebih rendah|Keduanya tidak berhubungan|Risiko nol memberi hasil tertinggi|Investor meminta imbalan lebih untuk menanggung risiko lebih besar.
+Perusahaan menjual saham ke publik untuk pertama kali. Kegiatan ini disebut apa?|Initial public offering|Stock split|Right issue|Buyback|IPO dilakukan di pasar perdana.
+Pemegang saham preferen umumnya punya kelebihan apa?|Didahulukan dalam pembagian dividen|Selalu punya hak suara lebih besar|Bebas dari segala risiko|Menerima bunga tetap dari bank|Dividen saham preferen dibayar sebelum dividen saham biasa.
+Di Indonesia, lembaga apa yang mengawasi pasar modal?|Otoritas Jasa Keuangan|Lembaga Penjamin Simpanan|Badan Pusat Statistik|Direktorat Jenderal Pajak|OJK mengatur dan mengawasi sektor jasa keuangan, termasuk pasar modal.
+Kas masuk Rp10 juta setiap akhir tahun selama 5 tahun. Pola pembayaran ini disebut apa?|Anuitas biasa|Perpetuitas|Pembayaran tunggal|Bunga sederhana|Jumlahnya sama dan jarak waktunya tetap. Perpetuitas berlangsung tanpa akhir.
 #analisa-laporan-keuangan
 Pada neraca common size, pos mana yang menjadi dasar 100%?|Total aset|Laba bersih|Kas|Utang lancar|Setiap pos neraca dinyatakan sebagai persentase dari total aset.
 Biaya tetap Rp20 juta, harga Rp50.000, biaya variabel Rp30.000 per unit. Berapa titik impasnya?|1.000 unit|400 unit|667 unit|2.000 unit|20.000.000 : (50.000 - 30.000) = 1.000 unit.
@@ -573,6 +633,26 @@ Penjualan Rp500 juta dan titik impas Rp400 juta. Berapa margin of safety-nya?|20
 Penjualan tetap, tetapi laba kotor turun. Apa penyebab yang paling mungkin?|Harga pokok penjualan naik|Beban bunga naik|Tarif pajak naik|Dividen bertambah|Laba kotor hanya dipengaruhi penjualan dan harga pokok penjualan.
 Harga pokok penjualan Rp600 juta dan rata-rata persediaan Rp150 juta. Berapa perputaran persediaannya?|4 kali|3 kali|6 kali|9 kali|600 : 150 = 4 kali dalam satu periode.
 Dua perusahaan sejenis ukurannya jauh berbeda. Analisis apa yang memudahkan perbandingannya?|Common size|Titik impas|Sumber dan penggunaan kas|Margin of safety|Common size mengubah angka menjadi persentase sehingga ukuran perusahaan tidak mengganggu.
+Pihak mana yang paling berkepentingan pada kemampuan perusahaan membayar utang?|Kreditor|Pelanggan|Pesaing|Karyawan magang|Kreditor ingin memastikan pinjaman dan bunganya bisa dibayar.
+Opini auditor mana yang paling baik?|Wajar tanpa pengecualian|Wajar dengan pengecualian|Tidak wajar|Tidak menyatakan pendapat|Artinya laporan disajikan wajar dalam semua hal yang material.
+Pembelian mesin tercatat pada bagian mana dalam laporan arus kas?|Aktivitas investasi|Aktivitas operasi|Aktivitas pendanaan|Aktivitas penjualan|Aktivitas investasi mencakup jual beli aset jangka panjang.
+Pembayaran dividen umumnya dilaporkan pada aktivitas apa dalam arus kas?|Pendanaan|Investasi|Operasi|Produksi|Aktivitas pendanaan berkaitan dengan modal dan utang jangka panjang.
+Penjualan Rp200 juta naik menjadi Rp260 juta. Berapa persen kenaikannya?|30%|23%|60%|13%|(260 - 200) : 200 = 30%.
+Kas Rp50 juta dan total aset Rp1 miliar. Berapa persentase kas pada common size?|5%|20%|0,5%|50%|50 juta : 1.000 juta = 5%.
+HPP Rp120 juta dan penjualan Rp200 juta. Berapa persentase HPP pada common size laba rugi?|60%|40%|167%|80%|(120 : 200) x 100% = 60%. Sisanya 40% adalah margin laba kotor.
+Penjualan gedung secara tunai termasuk apa dalam analisis kas?|Sumber kas|Penggunaan kas|Beban usaha|Penambahan utang|Aset berkurang dan kas bertambah.
+Piutang usaha bertambah besar. Apa pengaruhnya terhadap kas?|Kas tertahan pada pelanggan|Kas langsung bertambah|Kas tidak pernah terpengaruh|Utang usaha ikut hilang|Penjualan sudah dicatat, tetapi uangnya belum diterima.
+Total utang Rp400 juta dan total aset Rp1 miliar. Berapa debt to asset ratio-nya?|40%|60%|250%|25%|(400 : 1.000) x 100% = 40%. Artinya 40% aset dibiayai utang.
+Laba bersih Rp60 juta dan total aset Rp600 juta. Berapa return on assets-nya?|10%|6%|36%|1%|(60 : 600) x 100% = 10%.
+Penjualan Rp900 juta dan total aset Rp600 juta. Berapa perputaran total asetnya?|1,5 kali|0,67 kali|3 kali|15 kali|900 : 600 = 1,5. Setiap Rp1 aset menghasilkan Rp1,5 penjualan.
+Perputaran persediaan 12 kali setahun. Berapa rata-rata lama barang tersimpan (1 tahun = 360 hari)?|30 hari|12 hari|60 hari|90 hari|360 : 12 = 30 hari.
+Laba operasi Rp300 juta dan beban bunga Rp100 juta. Berapa kali bunga tertutup laba?|3 kali|2 kali|4 kali|0,33 kali|300 : 100 = 3. Makin tinggi, makin aman bagi pemberi pinjaman.
+Biaya tetap dan biaya variabel sama, harga jual dinaikkan. Apa yang terjadi pada titik impas?|Titik impas turun|Titik impas naik|Titik impas tetap|Titik impas hilang|Margin kontribusi per unit membesar, jadi unit yang harus dijual lebih sedikit.
+Biaya tetap Rp30 juta, target laba Rp10 juta, margin kontribusi Rp20.000 per unit. Berapa unit yang harus dijual?|2.000 unit|1.500 unit|500 unit|4.000 unit|(30 juta + 10 juta) : 20.000 = 2.000 unit.
+Mana contoh biaya tetap?|Sewa gedung|Bahan baku|Komisi per penjualan|Kemasan produk|Sewa tidak berubah meskipun jumlah produksi naik atau turun.
+Rasio keuangan sebaiknya dibandingkan dengan apa?|Periode lalu dan rata-rata industri|Nomor urut perusahaan di bursa|Jumlah karyawan pesaing|Angka yang disukai pemilik|Tanpa pembanding, angka rasio sulit dinilai baik atau buruk.
+Rasio lancar sangat tinggi karena persediaan menumpuk. Apa kemungkinan masalahnya?|Barang sulit terjual|Kas terlalu banyak|Utang jangka panjang lunas|Laba pasti meningkat|Rasio yang tinggi belum tentu baik. Periksa isi aset lancarnya.
+Rincian kebijakan akuntansi perusahaan paling lengkap dibaca di bagian mana?|Catatan atas laporan keuangan|Laporan laba rugi|Laporan perubahan ekuitas|Sampul laporan tahunan|Catatan ini menjelaskan angka-angka pada laporan utama.
 #analisa-kredit
 Dalam prinsip 5C, penilaian terhadap watak dan itikad baik calon debitur disebut apa?|Character|Capacity|Capital|Condition|Character menilai kemauan debitur untuk membayar kembali kreditnya.
 Agunan yang diserahkan calon debitur termasuk unsur 5C yang mana?|Collateral|Capital|Character|Capacity|Collateral adalah jaminan bila sumber pembayaran utama gagal.
@@ -594,6 +674,26 @@ Tanah dan bangunan sebagai agunan kredit diikat dengan apa?|Hak tanggungan|Fidus
 Mobil dijaminkan, tetapi tetap dipakai debitur. Jaminan apa yang digunakan?|Fidusia|Gadai|Hak tanggungan|Deposito|Pada fidusia, barangnya tetap dikuasai debitur. Pada gadai, barangnya diserahkan.
 Lewat layanan apa bank di Indonesia mengecek riwayat kredit calon debitur?|SLIK OJK|BI-RTGS|SKNBI|LPS|SLIK memuat riwayat kredit debitur dari lembaga keuangan pelapor.
 Setelah kredit cair, bank rutin memantau usaha debitur. Apa tujuannya?|Mengetahui gejala masalah sejak dini|Menambah jumlah agunan setiap bulan|Mengambil alih usaha debitur|Menghapus kewajiban membayar bunga|Masalah yang ketahuan lebih awal lebih mudah diselesaikan.
+Batas tertinggi kredit yang disetujui bank untuk debitur disebut apa?|Plafon kredit|Provisi kredit|Agunan kredit|Tunggakan kredit|Debitur tidak boleh menarik dana melebihi plafon.
+Masa ketika debitur belum wajib mengangsur pokok disebut apa?|Masa tenggang|Masa penagihan|Masa jatuh tempo|Masa pelunasan|Masa tenggang atau grace period memberi waktu sampai usaha menghasilkan.
+Biaya yang dipungut bank di awal, biasanya sebagai persentase plafon, disebut apa?|Provisi|Denda|Subsidi bunga|Premi asuransi|Provisi dibayar sekali saat kredit disetujui atau dicairkan.
+Penghasilan Rp10 juta dan total angsuran Rp3 juta per bulan. Berapa debt service ratio-nya?|30%|70%|33%|3%|(3 : 10) x 100% = 30%.
+Tunggakan 91 sampai 120 hari masuk kolektibilitas apa?|Kurang lancar|Dalam perhatian khusus|Diragukan|Macet|Di atas 120 sampai 180 hari diragukan, lebih dari 180 hari macet.
+Tunggakan lebih dari 180 hari masuk kolektibilitas apa?|Macet|Diragukan|Kurang lancar|Lancar|Macet adalah kolektibilitas 5, tingkat yang paling buruk.
+Keputusan kredit melibatkan unit bisnis dan unit risiko yang terpisah. Prinsip apa ini?|Four eyes principle|Prinsip bunga majemuk|Prinsip FOB|Prinsip konservatisme akuntansi|Minimal dua pihak menilai, sehingga keputusan lebih objektif.
+Siapa yang biasanya mencari calon debitur dan menjaga hubungan dengan mereka?|Account officer|Teller|Satpam bank|Auditor eksternal|Account officer juga mengumpulkan data awal untuk analisis kredit.
+Bank mengunjungi tempat usaha calon debitur untuk mencocokkan data. Kegiatan ini disebut apa?|On the spot|Kliring|Overbooking|Roll over|Kunjungan langsung membantu memastikan usahanya benar-benar berjalan.
+Batas penyediaan dana bank kepada satu peminjam atau kelompok peminjam disebut apa?|BMPK|SBDK|NPL|LDR|Batas Maksimum Pemberian Kredit mencegah risiko menumpuk pada satu pihak.
+Suku bunga acuan yang wajib diumumkan bank sebagai dasar penetapan bunga kreditnya disebut apa?|SBDK|BMPK|SLIK|CAR|SBDK adalah Suku Bunga Dasar Kredit, belum termasuk premi risiko debitur.
+Pinjaman Rp12 juta dengan bunga efektif 12% per tahun. Berapa bunga bulan pertama?|Rp120.000|Rp1.440.000|Rp12.000|Rp240.000|12 juta x 1% per bulan = 120.000. Bulan berikutnya turun mengikuti sisa pokok.
+Pada sistem anuitas, apa yang tetap sama setiap bulan?|Total angsuran|Porsi bunga|Porsi pokok|Sisa pinjaman|Totalnya sama, tetapi porsi bunga mengecil dan porsi pokok membesar.
+Program kredit bersubsidi pemerintah untuk usaha mikro dan kecil di Indonesia disebut apa?|Kredit Usaha Rakyat|Kredit sindikasi|Kredit ekspor|Kartu kredit|KUR disalurkan melalui bank dan lembaga keuangan yang ditunjuk.
+Kredit yang bisa ditarik dan disetor kapan saja sesuai kebutuhan sampai batas plafon disebut apa?|Kredit rekening koran|Kredit angsuran|Kredit sindikasi|Kredit pemilikan rumah|Bunganya dihitung dari dana yang benar-benar dipakai.
+Agunan apa yang paling mudah dicairkan bank?|Deposito yang diblokir|Tanah di lokasi terpencil|Mesin pabrik khusus|Persediaan barang musiman|Agunan tunai nilainya pasti dan cepat dipakai melunasi kredit.
+Kredit macet dikeluarkan dari neraca, tetapi tetap ditagih. Tindakan ini disebut apa?|Hapus buku|Hapus tagih|Restrukturisasi|Pelunasan dipercepat|Pada hapus tagih, bank benar-benar melepaskan hak tagihnya.
+Syarat yang wajib dipatuhi debitur selama kredit berjalan disebut apa?|Covenant|Provisi|Diskonto|Kliring|Contohnya larangan menambah utang baru tanpa persetujuan bank.
+Kredit tersebar ke banyak sektor usaha. Apa manfaatnya bagi bank?|Risiko tidak menumpuk di satu sektor|Bunga kredit menjadi nol|Semua kredit pasti lancar|Tidak perlu menganalisis debitur|Diversifikasi mengurangi dampak bila satu sektor sedang lesu.
+Laba terlihat besar, tetapi arus kas operasi terus negatif. Apa yang sebaiknya dilakukan analis?|Menelusuri piutang dan persediaannya|Langsung menyetujui kreditnya|Mengabaikan laporan arus kas|Menaikkan plafon kreditnya|Angsuran dibayar dengan kas, jadi laba saja belum cukup.
 #lalu-lintas-pembayaran
 Siapa yang menerbitkan letter of credit?|Bank penerbit atas permintaan importir|Eksportir|Perusahaan pelayaran|Kantor bea cukai|Bank penerbit (issuing bank) membuka L/C atas permintaan importir.
 Dokumen apa yang menjadi bukti muat barang lewat laut?|Bill of lading|Invoice|Packing list|Polis asuransi|Bill of lading diterbitkan oleh pihak pengangkut.
@@ -615,6 +715,26 @@ Cara pembayaran mana yang paling berisiko bagi importir?|Pembayaran di muka|Open
 Pada inkaso D/P, kapan importir menerima dokumen?|Setelah membayar|Setelah menandatangani kontrak|Setelah barang terjual|Sebelum barang dikapalkan|D/P berarti documents against payment: bayar dulu, dokumen diserahkan.
 Jaringan apa yang dipakai bank di dunia untuk bertukar pesan transaksi?|SWIFT|SLIK|SKNBI|QRIS|SWIFT mengirim pesan transaksi. Dananya diselesaikan lewat rekening antarbank.
 Rekening bank Indonesia yang ada di bank luar negeri, dari sudut pandang bank Indonesia itu, disebut apa?|Rekening nostro|Rekening vostro|Rekening escrow|Rekening deposito|Nostro berarti rekening kami di bank lain. Vostro adalah kebalikannya.
+Sistem Bank Indonesia untuk transfer bernilai besar yang diselesaikan seketika per transaksi disebut apa?|BI-RTGS|SKNBI|QRIS|SWIFT|RTGS berarti real time gross settlement.
+Sistem kliring nasional Bank Indonesia disebut apa?|SKNBI|BI-RTGS|SLIK|LPS|Pada kliring, transaksi antarbank diperhitungkan dan diselesaikan secara berkala.
+Layanan Bank Indonesia untuk transfer ritel antarbank yang berjalan 24 jam disebut apa?|BI-FAST|BI-Rate|BI Checking|JISDOR|BI-FAST berjalan setiap hari tanpa mengenal hari libur.
+Standar kode QR untuk pembayaran di Indonesia disebut apa?|QRIS|SWIFT|IBAN|RTGS|QRIS membuat satu kode QR bisa dibaca berbagai aplikasi pembayaran.
+Apa perbedaan utama bilyet giro dengan cek?|Bilyet giro tidak bisa diuangkan tunai|Bilyet giro selalu tanpa nama penerima|Bilyet giro diterbitkan oleh nasabah tabungan|Bilyet giro berlaku di semua negara|Dana bilyet giro hanya dipindahkan ke rekening penerima.
+L/C yang haknya bisa dialihkan kepada pihak lain disebut apa?|Transferable L/C|Sight L/C|Standby L/C|Red clause L/C|Biasanya dipakai pedagang perantara yang barangnya berasal dari pemasok lain.
+L/C yang mengizinkan eksportir menerima uang muka sebelum pengapalan disebut apa?|Red clause L/C|Usance L/C|Standby L/C|Transferable L/C|Uang mukanya membantu eksportir membiayai pengadaan barang.
+L/C yang berfungsi sebagai jaminan bila salah satu pihak ingkar janji disebut apa?|Standby L/C|Sight L/C|Red clause L/C|Usance L/C|Standby L/C biasanya hanya dicairkan jika kewajiban tidak dipenuhi.
+Dokumen pengangkutan untuk pengiriman lewat udara disebut apa?|Air waybill|Bill of lading|Packing list|Delivery order|Berbeda dengan bill of lading, air waybill bukan bukti kepemilikan barang.
+Pemberitahuan kepada bea cukai untuk barang yang akan diekspor disebut apa?|PEB|PIB|SKA|NPWP|PEB adalah Pemberitahuan Ekspor Barang. Untuk impor dipakai PIB.
+Kode internasional untuk menggolongkan jenis barang dalam perdagangan disebut apa?|HS code|SWIFT code|QR code|Kode pos|HS code menentukan antara lain besarnya bea masuk.
+Bill of lading tanpa catatan kerusakan barang atau kemasan disebut apa?|Clean bill of lading|Through bill of lading|Order bill of lading|Blank bill of lading|Bank umumnya meminta bill of lading yang bersih.
+Pada syarat EXW, kewajiban penjual paling jauh sampai mana?|Menyediakan barang di tempat penjual|Memuat barang ke atas kapal|Membayar ongkos kapal|Mengantar barang ke gudang pembeli|EXW adalah syarat dengan kewajiban penjual paling ringan.
+Syarat Incoterms mana yang memberi kewajiban paling berat kepada penjual?|DDP|EXW|FOB|CFR|DDP berarti penjual mengantar sampai tujuan dan menanggung bea masuk.
+Pada inkaso D/A, kapan importir menerima dokumen?|Setelah mengaksep wesel|Setelah melunasi pembayaran|Setelah barang habis terjual|Sebelum kontrak ditandatangani|D/A berarti documents against acceptance. Pembayarannya menyusul saat jatuh tempo.
+Bank menjual dolar kepada nasabah. Kurs apa yang dipakai?|Kurs jual|Kurs beli|Kurs tengah|Kurs pajak|Kurs dilihat dari sisi bank: bank menjual, maka memakai kurs jual.
+Kurs jual Rp18.500 per dolar. Berapa rupiah untuk membeli 200 dolar?|Rp3.700.000|Rp370.000|Rp9.250.000|Rp37.000.000|18.500 x 200 = 3.700.000, belum termasuk biaya.
+Bank yang membeli atau mengambil alih dokumen ekspor sesuai L/C disebut apa?|Negotiating bank|Issuing bank|Remitting bank|Collecting bank|Eksportir bisa lebih cepat menerima dana melalui bank ini.
+Janji tertulis bank untuk membayar bila nasabahnya gagal memenuhi kewajiban disebut apa?|Bank garansi|Bilyet giro|Sertifikat deposito|Polis asuransi|Sering dipakai dalam tender dan pelaksanaan proyek.
+Eksportir mengajukan dokumen setelah masa berlaku L/C habis. Apa akibatnya?|Bank berhak menolak pembayaran|Pembayaran tetap wajib dilakukan|Nilai L/C otomatis naik|Importir wajib membayar ganda|Tanggal berlaku adalah syarat L/C yang harus dipenuhi.
 #bisnis-internasional
 Perusahaan membangun dan mengendalikan pabrik di negara lain. Kegiatan ini disebut apa?|Foreign direct investment|Investasi portofolio|Ekspor tidak langsung|Lisensi|FDI memberi investor kendali atas usaha di negara tujuan.
 Pajak yang dikenakan pada barang impor disebut apa?|Tarif|Kuota|Subsidi|Embargo|Tarif membuat harga barang impor lebih mahal di dalam negeri.
@@ -636,6 +756,68 @@ Apa tujuan hedging dalam transaksi internasional?|Melindungi diri dari perubahan
 Obligasi berdenominasi dolar diterbitkan perusahaan Indonesia di London. Obligasi apa ini?|Eurobond|Obligasi domestik|Obligasi daerah|Commercial paper|Eurobond memakai mata uang yang berbeda dari mata uang negara tempat diterbitkan.
 Perusahaan memindahkan proses produksinya ke negara lain agar lebih hemat. Praktik apa ini?|Offshoring|Dumping|Hedging|Franchising|Offshoring adalah soal lokasi, sedangkan outsourcing soal siapa yang mengerjakan.
 Larangan total berdagang dengan negara tertentu disebut apa?|Embargo|Kuota|Tarif|Subsidi|Embargo biasanya diterapkan karena alasan politik atau keamanan.
+Paham yang menganggap negara makin kuat bila ekspornya melebihi impor disebut apa?|Merkantilisme|Liberalisme|Globalisasi|Sosialisme|Merkantilisme mendorong ekspor dan membatasi impor.
+Siapa yang memperkenalkan teori siklus hidup produk internasional?|Raymond Vernon|David Ricardo|Adam Smith|Geert Hofstede|Teori ini menjelaskan mengapa lokasi produksi berpindah seiring usia produk.
+Model Diamond untuk menjelaskan daya saing negara dikemukakan oleh siapa?|Michael Porter|Raymond Vernon|David Ricardo|Philip Kotler|Unsurnya antara lain kondisi faktor, permintaan, industri pendukung, dan persaingan.
+Pemerintah asing mengambil alih aset perusahaan. Risiko apa ini?|Risiko politik|Risiko kurs|Risiko budaya|Risiko teknologi|Pengambilalihan seperti ini disebut ekspropriasi atau nasionalisasi.
+Izin impor yang rumit dan standar teknis berlebihan termasuk apa?|Hambatan nontarif|Hambatan tarif|Subsidi ekspor|Bea masuk|Hambatannya bukan pajak, tetapi tetap menyulitkan barang masuk.
+Bantuan pemerintah agar produsen dalam negeri lebih mampu bersaing disebut apa?|Subsidi|Kuota|Embargo|Dumping|Subsidi bisa berupa uang, keringanan pajak, atau bunga murah.
+Membangun fasilitas baru dari nol di negara lain disebut investasi apa?|Greenfield|Akuisisi|Portofolio|Lisensi|Akuisisi berarti membeli perusahaan yang sudah berjalan.
+Membeli saham perusahaan asing tanpa ikut mengendalikan usahanya termasuk apa?|Investasi portofolio|Foreign direct investment|Joint venture|Waralaba|Tujuannya mencari hasil investasi, bukan mengelola perusahaan.
+Kontraktor membangun pabrik lengkap lalu menyerahkannya dalam keadaan siap pakai. Kontrak apa ini?|Turnkey project|Kontrak manajemen|Lisensi|Franchising|Pemilik tinggal menjalankan pabriknya.
+Blok kerja sama perdagangan Amerika Serikat, Meksiko, dan Kanada disebut apa?|USMCA|ASEAN|Uni Eropa|MERCOSUR|USMCA menggantikan NAFTA.
+Kerja sama ekonomi negara Asia Tenggara yang membuka arus barang, jasa, dan tenaga terampil disebut apa?|Masyarakat Ekonomi ASEAN|Uni Eropa|OPEC|USMCA|MEA berlaku sejak akhir 2015.
+Bentuk integrasi mana yang paling erat?|Uni ekonomi|Kawasan perdagangan bebas|Serikat pabean|Pasar bersama|Uni ekonomi juga menyelaraskan kebijakan ekonomi antaranggotanya.
+Masyarakat yang mengutamakan kepentingan kelompok disebut apa dalam dimensi Hofstede?|Kolektivis|Individualis|Maskulin|Berorientasi pendek|Indonesia termasuk masyarakat yang cenderung kolektivis.
+Dalam budaya konteks tinggi, bagaimana pesan biasanya disampaikan?|Tersirat lewat situasi dan sikap|Selalu tertulis sangat rinci|Hanya melalui kontrak hukum|Tanpa memperhatikan hubungan|Jepang sering dijadikan contoh budaya konteks tinggi.
+Cabang di setiap negara dipimpin oleh orang lokal. Pendekatan apa ini?|Polisentris|Etnosentris|Geosentris|Egosentris|Orang lokal dianggap paling memahami pasar dan budayanya.
+Harga barang yang sama antarnegara dibandingkan untuk menilai kurs. Konsep apa ini?|Paritas daya beli|Keunggulan absolut|Neraca perdagangan|Transfer pricing|Indeks Big Mac adalah contoh populernya.
+Perjanjian hari ini untuk menukar mata uang pada tanggal mendatang dengan kurs yang sudah disepakati disebut apa?|Kontrak forward|Transaksi spot|Arbitrase|Embargo|Kontrak forward memberi kepastian kurs bagi eksportir dan importir.
+Perdagangan yang membayar barang dengan barang lain, bukan uang, disebut apa?|Barter|Dumping|Hedging|Lisensi|Barter termasuk bentuk imbal dagang atau countertrade.
+Produk sama persis dijual di semua negara agar biaya rendah. Strategi apa ini?|Standardisasi|Adaptasi|Diversifikasi|Lokalisasi|Standardisasi menghemat biaya, tetapi bisa kurang cocok dengan selera lokal.
+Lembaga mana yang membantu negara dengan masalah neraca pembayaran?|IMF|WTO|WHO|ILO|IMF adalah International Monetary Fund atau Dana Moneter Internasional.
+#business-modelling
+Business Model Canvas terdiri dari berapa blok?|9 blok|7 blok|5 blok|12 blok|Sembilan blok itu merangkum cara usaha menciptakan dan memperoleh nilai.
+Siapa yang mempopulerkan Business Model Canvas?|Alexander Osterwalder|Michael Porter|Philip Kotler|Peter Drucker|Ia menulisnya bersama Yves Pigneur dalam buku Business Model Generation.
+Blok yang menjelaskan manfaat yang ditawarkan kepada pelanggan disebut apa?|Value propositions|Key partners|Cost structure|Channels|Blok ini menjawab mengapa pelanggan memilih produkmu.
+Kelompok orang yang ingin dilayani usaha masuk ke blok mana?|Customer segments|Key resources|Revenue streams|Key activities|Makin jelas segmennya, makin mudah merancang penawarannya.
+Toko fisik, situs web, dan marketplace untuk menjangkau pelanggan masuk ke blok mana?|Channels|Customer relationships|Key partners|Cost structure|Channels adalah jalur menyampaikan produk kepada pelanggan.
+Pemasok dan mitra pengiriman masuk ke blok mana?|Key partners|Key resources|Customer segments|Revenue streams|Mitra membantu usaha melakukan hal yang tidak dikerjakan sendiri.
+Merek, mesin, dan tenaga ahli masuk ke blok mana?|Key resources|Key activities|Channels|Value propositions|Sumber daya ini dibutuhkan agar model bisnis bisa berjalan.
+Aplikasi gratis dengan fitur tambahan berbayar memakai model apa?|Freemium|Waralaba|Lelang|Sewa guna usaha|Sebagian kecil pengguna berbayar membiayai pengguna gratis.
+Pelanggan membayar rutin setiap bulan untuk menonton film. Model pendapatan apa ini?|Berlangganan|Komisi|Penjualan aset|Iklan|Model ini memberi pendapatan yang lebih mudah diperkirakan.
+Marketplace mengambil potongan dari setiap transaksi penjual. Sumber pendapatan apa ini?|Komisi|Lisensi|Biaya berlangganan|Bunga pinjaman|Pendapatannya naik seiring bertambahnya transaksi.
+Printer dijual murah, tintanya dijual dengan untung lebih besar. Pola apa ini?|Razor and blade|Freemium|Crowdfunding|Dropshipping|Produk utama menarik pembeli, produk isi ulang menghasilkan keuntungan.
+Versi produk paling sederhana untuk menguji minat pasar disebut apa?|Minimum viable product|Produk premium|Produk substitusi|Purwarupa akhir|MVP membantu belajar dari pelanggan sebelum mengeluarkan biaya besar.
+Startup mengubah arah model bisnisnya karena ide awal tidak diminati. Tindakan ini disebut apa?|Pivot|Merger|Likuidasi|Ekspansi|Pivot dilakukan berdasarkan hasil belajar dari pasar.
+Biaya promosi Rp10 juta menghasilkan 200 pelanggan baru. Berapa biaya memperoleh satu pelanggan?|Rp50.000|Rp20.000|Rp500.000|Rp5.000|10.000.000 : 200 = Rp50.000 per pelanggan.
+Model bisnis lebih sehat bila nilai seumur hidup pelanggan bagaimana?|Lebih besar dari biaya memperolehnya|Lebih kecil dari biaya memperolehnya|Sama dengan nol|Tidak perlu diperhitungkan|Bila biayanya lebih besar, usaha merugi pada setiap pelanggan baru.
+Alat untuk memetakan apa yang dilihat, didengar, dipikirkan, dan dirasakan pelanggan disebut apa?|Empathy map|Peta persediaan|Neraca lajur|Diagram Gantt|Empathy map membantu memahami kebutuhan pelanggan lebih dalam.
+Cara terbaik memeriksa apakah masalah pelanggan benar-benar ada adalah apa?|Berbicara langsung dengan calon pelanggan|Menebak dari pengalaman sendiri|Menunggu pesaing masuk pasar|Memproduksi sebanyak mungkin|Asumsi harus diuji kepada orang yang akan membeli.
+Penjual menerima pesanan, lalu pemasok mengirim langsung ke pembeli. Model apa ini?|Dropshipping|Freemium|Waralaba|Konsinyasi|Penjual tidak perlu menyimpan persediaan barang.
+Dalam analisis SWOT, unsur mana yang berasal dari luar usaha?|Peluang dan ancaman|Kekuatan dan kelemahan|Kekuatan dan peluang|Kelemahan dan ancaman|Kekuatan dan kelemahan berasal dari dalam usaha.
+Gaji, sewa, dan biaya promosi masuk ke blok mana?|Cost structure|Revenue streams|Key resources|Channels|Blok ini merangkum biaya terbesar untuk menjalankan model bisnis.
+#customer-relationship-management
+Apa tujuan utama CRM?|Membangun hubungan jangka panjang dengan pelanggan|Mengurangi jumlah pelanggan lama|Menjual sekali lalu selesai|Menghapus data pelanggan|Hubungan yang baik membuat pelanggan kembali dan merekomendasikan usaha.
+Upaya agar pelanggan lama tetap membeli disebut apa?|Retensi pelanggan|Akuisisi pelanggan|Segmentasi pasar|Penetrasi harga|Akuisisi adalah upaya memperoleh pelanggan baru.
+Total nilai yang diperkirakan diberikan seorang pelanggan selama berhubungan dengan usaha disebut apa?|Customer lifetime value|Harga pokok penjualan|Market share|Break even point|Nilai ini membantu menentukan pelanggan mana yang perlu diprioritaskan.
+Awal bulan ada 200 pelanggan, 10 berhenti. Berapa churn rate-nya?|5%|10%|20%|2%|(10 : 200) x 100% = 5%.
+Setiap titik ketika pelanggan berinteraksi dengan usaha disebut apa?|Touchpoint|Checkpoint|Break point|Benchmark|Contohnya kasir, situs web, media sosial, dan layanan pengaduan.
+Kasir menawarkan kentang goreng kepada pembeli burger. Teknik apa ini?|Cross-selling|Up-selling|Win-back|Rebranding|Cross-selling menawarkan produk lain yang melengkapi.
+Pelanggan memilih kopi kecil, lalu ditawari ukuran besar. Teknik apa ini?|Up-selling|Cross-selling|Bundling gratis|Referral|Up-selling menawarkan versi yang lebih tinggi dari produk yang sama.
+Skor kesediaan pelanggan merekomendasikan usaha kepada orang lain disebut apa?|Net Promoter Score|Churn rate|Return on assets|Lead time|Pertanyaannya memakai skala 0 sampai 10.
+60% pelanggan promoter, 25% pasif, 15% detractor. Berapa Net Promoter Score-nya?|45|60|75|35|NPS = promoter - detractor = 60 - 15 = 45.
+Pada analisis RFM, huruf R berarti apa?|Recency|Revenue|Retention|Relationship|Recency adalah seberapa baru pelanggan terakhir membeli.
+CRM yang mengotomatiskan penjualan, pemasaran, dan layanan sehari-hari disebut apa?|CRM operasional|CRM analitis|CRM kolaboratif|CRM akuntansi|CRM operasional langsung mendukung kegiatan yang bertemu pelanggan.
+CRM yang mengolah data untuk memahami perilaku pelanggan disebut apa?|CRM analitis|CRM operasional|CRM manual|CRM produksi|Hasilnya dipakai untuk segmentasi dan perkiraan kebutuhan pelanggan.
+Pelanggan puas ketika kinerja produk bagaimana?|Memenuhi atau melampaui harapannya|Di bawah harapannya|Sama dengan produk pesaing|Tidak pernah berubah|Kepuasan adalah perbandingan antara kinerja dan harapan.
+Langkah pertama yang tepat saat menerima keluhan pelanggan adalah apa?|Mendengarkan dengan empati|Menyalahkan pelanggan|Mengalihkan pembicaraan|Menunda tanpa kabar|Pelanggan yang keluhannya ditangani baik sering menjadi lebih setia.
+Menyapa pelanggan dengan nama dan memberi saran sesuai riwayat belanjanya disebut apa?|Personalisasi|Standardisasi|Digitalisasi|Diversifikasi|Personalisasi membuat pelanggan merasa dikenali.
+Tahapan pelanggan sejak mengenal sampai menjadi setia digambarkan dalam apa?|Customer journey map|Laporan arus kas|Diagram Gantt|Neraca saldo|Peta ini menunjukkan bagian pengalaman yang perlu diperbaiki.
+Kartu poin yang bisa ditukar hadiah termasuk program apa?|Program loyalitas|Program pensiun|Program lisensi|Program audit|Tujuannya mendorong pembelian berulang.
+Menghubungi pelanggan yang sudah lama tidak membeli agar kembali disebut strategi apa?|Win-back|Cross-selling|Skimming|Up-selling|Menarik kembali pelanggan lama sering lebih murah daripada mencari yang baru.
+Pengalaman pelanggan menyatu antara toko, situs web, dan aplikasi. Pendekatan apa ini?|Omnichannel|Single channel|Dropshipping|Outsourcing|Pelanggan bisa pindah saluran tanpa mengulang dari awal.
+Apa yang wajib diperhatikan saat mengumpulkan data pelanggan?|Persetujuan dan keamanan datanya|Menjual data ke pihak lain|Menyimpan kata sandi mereka|Menyebarkannya di media sosial|Indonesia memiliki Undang-Undang Pelindungan Data Pribadi.
 </script>
 <script>{
 // Alamat layanan Google Apps Script (Code.gs). Kosong = mode pratinjau.
@@ -702,17 +884,17 @@ function find(){
 let cur,sb=0;
 function list(){const c=cur,b=c.s[sb],f=c.s[0];
  return b.m.length?`${b.m.map(m=>`<div class="row"><a href="${e(m.u)}" data-c="${c.id}" ${A}><span><b>${e(m.j)}</b>${m.p===m.j?'':`<small>${e(ses(m.p))}</small>`}</span><em>Buka</em></a></div>`).join('')}`
- :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:`<p>Sudah punya pertanyaan? Tulis dulu di ruang diskusi.</p><a class="btn" href="#diskusi" data-go="${c.id}">Buka diskusi</a>`}</div>`}
+ :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:`<p>Sudah punya pertanyaan? Tulis dulu di ruang diskusi.</p><a class="btn" href="#diskusi" data-go="${c.id}">Buka diskusi</a>`}${Q[c.id]?` <a class="btn alt" href="#kuis" data-go="${c.id}">Coba kuisnya</a>`:''}</div>`}
 function course(c){if(cur!==c)sb=0;cur=c;$('v-mk').className=c.c;
- $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}${b.m.length?'':'<small>Segera hadir</small>'}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${c.m.length?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba lima soal acak, atau tanyakan bagian yang masih bingung.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`}
+ $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}${b.m.length?'':'<small>Segera hadir</small>'}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${c.m.length?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba beberapa soal acak, atau tanyakan bagian yang masih bingung.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`}
 $('v-mk').onclick=v=>{const b=v.target.closest('[data-s]');if(!b)return;sb=+b.dataset.s;$('sl').innerHTML=list();document.querySelectorAll('.subs button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sb))};
 const pn=c=>c.c==='llp'?c.s[0].n:c.n;let qk='',qi=0,ord=[],L=[],salah=[];
-const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),AQ=Object.values(Q).flat(),NQ=5;
+const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),AQ=Object.values(Q).flat();let NQ=[5,10,20].includes(get('jumlah',5))?get('jumlah',5):5;const jml=()=>{$('qn').innerHTML='<b>Jumlah soal</b>'+[5,10,20].map(n=>`<button type="button" data-n="${n}" aria-pressed="${n===NQ}">${n}</button>`).join('')};
 let lihat=new Set(get('soal',[]));const tandai=x=>{lihat.add(x.id);put('soal',[...lihat])};
 /* soal yang belum pernah muncul didahulukan; kalau habis, diputar lagi dari awal */
 function ambil(P,n){let a=mix(P.filter(x=>!lihat.has(x.id)));if(a.length<n){const r=mix(P.filter(x=>lihat.has(x.id)));P.forEach(x=>lihat.delete(x.id));a=a.concat(r)}
  if(P===AQ){const u=new Set(),d=a.filter(x=>!u.has(x.k)&&u.add(x.k));a=d.concat(a.filter(x=>!d.includes(x)))}return a.slice(0,n)}
-function quiz(k){qk=k;qi=0;salah=[];L=ambil(k?Q[k]:AQ,NQ);chips('qc',k,1,C.filter(c=>Q[c.id]));ask()}
+function quiz(k){qk=k;qi=0;salah=[];L=ambil(k?Q[k]:AQ,NQ);jml();chips('qc',k,1,C.filter(c=>Q[c.id]));ask()}
 function ask(){const z=$('qz'),n=L.length;
  if(qi>=n){const b=n-salah.length;z.className=qk?by(qk).c:C[0].c;z.innerHTML=`<b>${qk?e(by(qk).n):'Semua mata kuliah'}</b><div class="big">${b}/${n}</div><h2>${b===n?'Sempurna, semua benar!':b>=n/2?'Bagus, tinggal sedikit lagi.':'Yuk, buka lagi materinya lalu coba soal lain.'}</h2>${salah.length?`<div class="ulas"><b>Yang perlu dibaca lagi</b>${salah.map(x=>`<p>${e(x.q)}<br><b>${e(x.o[0])}</b>${qk?'':`<br><a href="#${x.k}">Buka materi ${e(pn(by(x.k)))}</a>`}</p>`).join('')}</div>`:''}<div class="fb" style="justify-content:flex-start"><button class="btn" data-a="ulang">Main lagi, soal baru</button>${qk?`<a class="btn" href="#${qk}">Buka materi</a>`:''}</div>`;return}
  const s=L[qi],c=by(s.k);tandai(s);z.className=c.c;ord=mix(s.o);z.innerHTML=`<div class="steps">${L.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div><p class="ket">${qk?'Soal':e(pn(c))+', soal'} ${qi+1} dari ${n}</p><h2>${e(s.q)}</h2><div class="opts">${ord.map((o,i)=>`<button type="button" data-o="${i}">${e(o)}</button>`).join('')}</div><div class="fb"></div>`}
@@ -730,7 +912,7 @@ $('df').onsubmit=async v=>{v.preventDefault();const p={id:'p'+Date.now(),n:$('fn
  if(API){s.textContent='Mengirim...';try{const r=await(await fetch(API,{method:'POST',body:JSON.stringify(p)})).json();if(!r.ok)throw r.pesan}catch(x){s.textContent=typeof x==='string'?x:'Belum terkirim. Cek internet lalu tekan Kirim lagi, tulisanmu masih ada.';return}s.textContent='Terkirim. Kirimanmu tampil setelah disetujui dosen.'}
  else{T.push(p);dk='';s.textContent='Tersimpan untuk pratinjau ini saja.'}
  $('ft').value='';put('ft','');reply(null);talk()};
-$('qc').onclick=v=>{const k=v.target.dataset.k;if(k!=null)quiz(k)};$('dc').onclick=v=>{const k=v.target.dataset.k;if(k!=null){dk=k;if(k)$('fm').value=k;talk()}};
+$('qn').onclick=v=>{const n=+v.target.dataset.n;if(n){NQ=n;put('jumlah',n);quiz(qk)}};$('qc').onclick=v=>{const k=v.target.dataset.k;if(k!=null)quiz(k)};$('dc').onclick=v=>{const k=v.target.dataset.k;if(k!=null){dk=k;if(k)$('fm').value=k;talk()}};
 document.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;if(a.dataset.c)put('terakhir',{c:a.dataset.c,u:a.getAttribute('href')});if(a.dataset.go){dk=a.dataset.go;$('fm').value=dk;if(Q[dk])quiz(dk)}});
 $('q').oninput=find;
 function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis','diskusi','aplikasi','profil','pasar'].includes(h)?h:'materi';
