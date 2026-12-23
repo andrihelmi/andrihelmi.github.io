@@ -76,11 +76,11 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:none;font-weight:700;font-size:15px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--c,var(--act));color:var(--k);border-color:transparent}.chips button:not([class])[aria-pressed=true]{color:var(--actink)}
 #qz{background:var(--c);color:var(--k);border-radius:28px;padding:clamp(20px,4vw,40px);min-height:400px;display:flex;flex-direction:column}#qz h2{font-size:clamp(20px,2.800vw,30px);margin:14px 0 22px;max-width:24em}
 .steps{display:flex;gap:6px}.steps i{height:8px;flex:1;border-radius:4px;background:#1c183633}.steps i.on{background:var(--k)}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;color:inherit;text-decoration:line-through}
+.ket{margin:16px 0 0;font-weight:700}#qz .ket+h2{margin-top:6px}.ulas{max-width:44em}.ulas p{margin:10px 0 0;padding-top:10px;border-top:2px solid rgba(28,24,54,.18)}.ulas a{color:inherit;font-weight:700}.shh .lnk{white-space:nowrap}.shh{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{min-height:60px;padding:10px 18px;border-radius:18px;border:2px solid var(--k);background:#fff;color:var(--k);font-weight:700;text-align:left;cursor:pointer}.opts button:enabled:hover{background:var(--k);color:#fff}.opts .ok{background:#1c1836;color:#fff}.opts .no{background:transparent;color:inherit;text-decoration:line-through}
 .fb{margin:18px 0 0;min-height:52px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}#qz .btn{background:var(--k);color:#fff}.big{font:600 clamp(64px,12vw,120px)/1 Unbounded,sans-serif;margin:10px 0}
 @media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="v-kuis" hidden><div class="w"><h1 class="ttl">Kuis kilat</h1><p class="lead">Empat soal per mata kuliah untuk mengecek pemahaman. Hasilnya hanya untuk kamu dan tidak masuk nilai.</p><div class="chips" id="qc"></div><div id="qz" aria-live="polite"></div></div></section>
+<section id="v-kuis" hidden><div class="w"><h1 class="ttl">Kuis kilat</h1><p class="lead">Lima soal acak, selalu berganti setiap kali kamu main. Hasilnya hanya untuk kamu dan tidak masuk nilai.</p><div class="chips" id="qc"></div><div id="qz" aria-live="polite"></div></div></section>
 <style>
 .disk{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:36px;align-items:start}form{display:grid;gap:14px;background:var(--pane);border-radius:26px;padding:22px}form h2{font-size:20px}form .in{border-color:transparent}form .in:focus{border-color:var(--ink)}textarea.in{min-height:120px;resize:vertical}form p{margin:0;font-size:14px;color:var(--soft)}
 .th{border-radius:22px;border:2px solid var(--line);padding:18px 20px;margin-bottom:14px}.th p{margin:8px 0 0;overflow-wrap:anywhere;white-space:pre-line}.who{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;color:var(--soft)}.who b{color:var(--ink);font-size:16px}.tag{background:var(--c);color:var(--k);border-radius:12px;padding:2px 10px;font-weight:700}
@@ -335,36 +335,148 @@ Nilai yang paling sering muncul dalam sekumpulan data disebut apa?|Modus|Median|
 Kamu ingin membandingkan rata-rata tiga kelompok independen. Uji mana yang cocok?|ANOVA satu arah|Uji t dua sampel|Analisis korelasi|Deret berkala|ANOVA dipakai untuk membandingkan rata-rata lebih dari dua kelompok.
 Koefisien korelasi r = -0,90 menunjukkan apa?|Hubungan kuat, berlawanan arah|Hubungan lemah, berlawanan arah|Hubungan kuat, searah|Tidak ada hubungan|Angka mendekati 1 berarti kuat, tanda minus berarti berlawanan arah.
 Persamaan regresi Y = 10 + 2X. Berapa nilai Y jika X = 5?|20|15|60|17|Y = 10 + (2 x 5) = 20.
+Data: 4, 6, 8, 10, 12. Berapa rata-ratanya?|8|10|7|40|Jumlahnya 40, dibagi 5 data, hasilnya 8.
+Data: 3, 12, 5, 9, 8. Berapa mediannya?|8|5|7,4|9|Urutkan dulu menjadi 3, 5, 8, 9, 12. Nilai tengahnya 8.
+Data: 12, 15, 20, 27, 35. Berapa jangkauannya (range)?|23|35|47|20|Jangkauan adalah nilai terbesar dikurangi terkecil: 35 - 12 = 23.
+Varians sebuah data adalah 16. Berapa standar deviasinya?|4|8|32|256|Standar deviasi adalah akar dari varians.
+Grafik batang berimpit yang menggambarkan distribusi frekuensi disebut apa?|Histogram|Diagram lingkaran|Diagram garis|Diagram pencar|Pada histogram, batangnya berimpit karena kelas datanya bersambung.
+Menarik kesimpulan tentang populasi dari data sampel adalah tugas statistika apa?|Statistika inferensial|Statistika deskriptif|Statistika penyajian|Statistika sensus|Statistika deskriptif hanya menggambarkan data, tidak menyimpulkan populasinya.
+Jenis kelamin responden termasuk skala data apa?|Nominal|Ordinal|Interval|Rasio|Skala nominal hanya membedakan kategori, tanpa urutan.
+Peringkat juara 1, 2, dan 3 termasuk skala data apa?|Ordinal|Nominal|Interval|Rasio|Ada urutannya, tetapi jarak antarperingkat belum tentu sama.
+Kuartil kedua (Q2) nilainya sama dengan ukuran apa?|Median|Modus|Rata-rata|Varians|Q2 membagi data tepat di tengah, sama seperti median.
+Nilai p sebesar 0,03 dan taraf signifikansi 0,05. Apa keputusannya?|H0 ditolak|H0 gagal ditolak|Taraf signifikansi dinaikkan|Pengujian dibatalkan|H0 ditolak karena nilai p lebih kecil daripada taraf signifikansi.
+Nilai mahasiswa yang sama dibandingkan sebelum dan sesudah pelatihan. Uji apa yang cocok?|Uji t berpasangan|Uji t dua sampel independen|Uji t satu sampel|Analisis deret berkala|Datanya berpasangan karena berasal dari orang yang sama.
+Rata-rata nilai satu kelas dibandingkan dengan standar 75. Uji apa yang cocok?|Uji t satu sampel|Uji t berpasangan|ANOVA satu arah|Analisis korelasi|Hanya ada satu kelompok yang dibandingkan dengan satu angka acuan.
+Koefisien determinasi (R kuadrat) bernilai 0,64. Apa artinya?|64% variasi Y dijelaskan oleh model|Koefisien korelasinya pasti 0,64|64% data tergolong valid|Kesalahan prediksinya 64%|Sisanya, 36%, dijelaskan oleh faktor lain di luar model.
+Penjualan sirop selalu naik setiap Ramadan. Pola ini disebut apa dalam deret berkala?|Variasi musiman|Tren jangka panjang|Variasi siklis|Variasi acak|Pola musiman berulang secara teratur, biasanya dalam satu tahun.
+Pada persamaan Y = 10 + 2X, apa arti angka 2?|Perubahan Y saat X naik satu satuan|Nilai Y ketika X sama dengan nol|Kuatnya korelasi X dan Y|Jumlah sampel yang dipakai|Angka 2 adalah koefisien regresi. Angka 10 adalah nilai Y saat X nol.
+Rata-rata 50 dan standar deviasi 5. Berapa koefisien variasinya?|10%|5%|45%|55%|Koefisien variasi = (5 : 50) x 100% = 10%.
 #metode-penelitian
 Variabel yang dipengaruhi oleh variabel lain disebut apa?|Variabel dependen|Variabel independen|Variabel kontrol|Variabel moderasi|Variabel dependen adalah akibat yang ingin dijelaskan.
 Memilih sampel berdasarkan kriteria tertentu dari peneliti adalah teknik apa?|Purposive sampling|Simple random sampling|Snowball sampling|Systematic sampling|Purposive sampling memakai pertimbangan atau kriteria yang ditetapkan peneliti.
 Apa arti hipotesis dalam penelitian kuantitatif?|Dugaan sementara yang akan diuji|Kesimpulan akhir penelitian|Daftar pertanyaan kuesioner|Ringkasan penelitian terdahulu|Hipotesis adalah jawaban sementara yang dibuktikan lewat data.
 Jawaban kuesioner yang kamu kumpulkan langsung dari responden termasuk data apa?|Data primer|Data sekunder|Data panel|Data arsip|Data primer diperoleh langsung dari sumber pertama.
+Apa fungsi definisi operasional variabel?|Menjelaskan cara variabel diukur|Menentukan jumlah responden|Menyimpulkan hasil penelitian|Merangkum teori terdahulu|Definisi operasional mengubah konsep menjadi indikator yang bisa diukur.
+Variabel yang memperkuat atau memperlemah pengaruh X terhadap Y disebut apa?|Variabel moderasi|Variabel mediasi|Variabel dependen|Variabel kontrol|Moderasi mengubah kuat atau arah pengaruh, sedangkan mediasi menjadi perantaranya.
+X memengaruhi Y melalui Z. Apa sebutan untuk Z?|Variabel mediasi|Variabel moderasi|Variabel independen|Variabel kontrol|Variabel mediasi menjadi perantara antara X dan Y.
+Populasi 400 orang dan batas kesalahan 10%. Berapa sampel menurut rumus Slovin?|80|40|100|200|400 : (1 + 400 x 0,1 x 0,1) = 400 : 5 = 80.
+Responden pertama merekomendasikan responden berikutnya. Teknik sampling apa ini?|Snowball sampling|Quota sampling|Systematic sampling|Simple random sampling|Jumlah respondennya bertambah seperti bola salju. Cocok untuk kelompok yang sulit ditemukan.
+Populasi dibagi menurut angkatan, lalu tiap angkatan diambil acak. Teknik apa ini?|Stratified random sampling|Simple random sampling|Snowball sampling|Purposive sampling|Populasi dibagi menjadi strata lebih dulu supaya setiap lapisan terwakili.
+Kuesioner dikatakan valid jika memenuhi syarat apa?|Mengukur hal yang memang ingin diukur|Diisi oleh lebih dari 100 orang|Hasilnya selalu mendukung hipotesis|Pertanyaannya sedikit dan singkat|Validitas berbicara tentang ketepatan alat ukur.
+Cronbach's alpha biasanya dipakai untuk menguji apa?|Reliabilitas instrumen|Normalitas data|Pengaruh antarvariabel|Ukuran sampel|Cronbach's alpha menunjukkan konsistensi antarbutir pertanyaan.
+Pilihan jawaban dari sangat tidak setuju sampai sangat setuju memakai skala apa?|Skala Likert|Skala Guttman|Skala rasio|Skala nominal|Skala Likert mengukur sikap atau persepsi secara bertingkat.
+Apa yang dimaksud research gap?|Celah yang belum terjawab penelitian terdahulu|Selisih waktu pengumpulan data|Perbedaan jumlah sampel dan populasi|Kesalahan peneliti saat mengolah data|Research gap menjadi alasan mengapa penelitianmu perlu dilakukan.
+Peneliti ingin memahami pengalaman pelaku UMKM secara mendalam lewat wawancara. Pendekatan apa yang cocok?|Kualitatif|Kuantitatif|Eksperimen|Sensus|Pendekatan kualitatif menggali makna dan pengalaman, bukan menguji angka.
+Laporan keuangan yang diunduh dari situs bursa termasuk data apa?|Data sekunder|Data primer|Data eksperimen|Data wawancara|Data sekunder sudah dikumpulkan dan disajikan oleh pihak lain.
+Judul: "Pengaruh Harga terhadap Keputusan Pembelian". Mana variabel independennya?|Harga|Keputusan pembelian|Pembeli|Pengaruh|Harga adalah penyebab yang diduga memengaruhi keputusan pembelian.
+Data 30 perusahaan selama 5 tahun termasuk jenis data apa?|Data panel|Data cross-section|Data time series|Data nominal|Data panel menggabungkan banyak objek dengan beberapa periode waktu.
+Apa yang dimaksud kesalahan tipe I?|Menolak H0 padahal H0 benar|Gagal menolak H0 padahal H0 salah|Salah memasukkan data responden|Memilih sampel yang terlalu besar|Peluang kesalahan tipe I dibatasi oleh taraf signifikansi.
+Peneliti mencatat perilaku pembeli langsung di toko tanpa bertanya. Teknik apa ini?|Observasi|Wawancara|Kuesioner|Studi pustaka|Observasi mengumpulkan data lewat pengamatan langsung.
 #manajemen-keuangan
 Uang Rp1.000.000 dibungakan majemuk 10% per tahun. Berapa nilainya setelah 2 tahun?|Rp1.210.000|Rp1.200.000|Rp1.100.000|Rp1.020.000|1.000.000 x 1,10 x 1,10 = 1.210.000.
 NPV sebuah proyek bernilai positif. Apa artinya?|Proyek layak secara finansial|Proyek pasti rugi|Modal belum kembali|Tingkat diskonto nol|NPV positif berarti nilai kini arus kas masuk melebihi investasinya.
 Bagaimana rumus current ratio?|Aset lancar dibagi liabilitas jangka pendek|Total utang dibagi ekuitas|Laba bersih dibagi penjualan|Kas dibagi total aset|Current ratio mengukur kemampuan membayar kewajiban jangka pendek.
 Apa tujuan utama manajemen keuangan perusahaan?|Memaksimalkan nilai perusahaan|Memperbanyak persediaan|Menghindari semua utang|Menyimpan kas sebanyak mungkin|Keputusan keuangan diarahkan untuk meningkatkan nilai perusahaan.
+Kamu akan menerima Rp1.210.000 dua tahun lagi. Berapa nilai kininya pada tingkat diskonto 10%?|Rp1.000.000|Rp1.100.000|Rp968.000|Rp1.210.000|1.210.000 : (1,10 x 1,10) = 1.000.000.
+Investasi Rp100 juta menghasilkan kas masuk Rp25 juta per tahun. Berapa payback period-nya?|4 tahun|2,5 tahun|5 tahun|25 tahun|100 juta : 25 juta = 4 tahun.
+Apa yang dimaksud IRR?|Tingkat diskonto yang membuat NPV nol|Selisih laba dan biaya modal|Lama waktu modal kembali|Laba bersih dibagi total aset|IRR lalu dibandingkan dengan biaya modal untuk menilai kelayakan proyek.
+IRR proyek 15% dan biaya modalnya 12%. Apa keputusan yang tepat?|Terima, karena IRR melebihi biaya modal|Tolak, karena IRR melebihi biaya modal|Tolak, karena IRR di bawah 20%|Terima, karena biaya modal di atas 10%|Proyek konvensional layak bila IRR lebih tinggi daripada biaya modal.
+Instrumen pasar uang umumnya berjangka waktu berapa lama?|Paling lama satu tahun|Antara tiga dan lima tahun|Lebih dari sepuluh tahun|Tidak memiliki jatuh tempo|Pasar uang untuk dana jangka pendek, pasar modal untuk jangka panjang.
+Mana yang termasuk instrumen pasar modal?|Saham|Sertifikat deposito|Commercial paper|Pinjaman antarbank|Tiga pilihan lainnya adalah instrumen pasar uang.
+Apa tujuan menghitung economic order quantity (EOQ)?|Menekan total biaya pesan dan simpan|Memperbesar stok di gudang|Mempercepat penagihan piutang|Menentukan harga jual produk|EOQ adalah jumlah pesanan yang membuat total biaya persediaan paling rendah.
+Kebutuhan 1.000 unit setahun, biaya pesan Rp5.000, biaya simpan Rp1.000 per unit. Berapa EOQ-nya?|100 unit|50 unit|200 unit|1.000 unit|Akar dari (2 x 1.000 x 5.000 : 1.000) = akar 10.000 = 100.
+Penjualan kredit Rp600 juta dan rata-rata piutang Rp100 juta. Berapa perputaran piutangnya?|6 kali|5 kali|7 kali|60 kali|600 juta : 100 juta = 6 kali dalam setahun.
+Piutang berputar 6 kali setahun. Berapa rata-rata umur piutangnya (1 tahun = 360 hari)?|60 hari|6 hari|36 hari|90 hari|360 : 6 = 60 hari.
+Aset lancar Rp500 juta dan liabilitas jangka pendek Rp300 juta. Berapa modal kerja bersihnya?|Rp200 juta|Rp800 juta|Rp500 juta|Rp300 juta|Modal kerja bersih = aset lancar dikurangi liabilitas jangka pendek.
+Total utang Rp300 juta dan ekuitas Rp200 juta. Berapa debt to equity ratio-nya?|1,5 kali|0,67 kali|0,6 kali|2,5 kali|300 : 200 = 1,5. Utangnya satu setengah kali modal sendiri.
+Apa arti syarat pembayaran 2/10, n/30?|Diskon 2% bila dibayar dalam 10 hari|Diskon 10% bila dibayar dalam 2 hari|Denda 2% setelah 10 hari|Cicilan 2 kali selama 30 hari|Jika diskon tidak diambil, tagihan lunas paling lambat 30 hari.
+Perusahaan menyimpan kas untuk kebutuhan mendadak. Motif apa ini?|Motif berjaga-jaga|Motif transaksi|Motif spekulasi|Motif konsumsi|Motif transaksi untuk kebutuhan rutin, motif berjaga-jaga untuk hal tak terduga.
+Bagaimana rumus return on equity (ROE)?|Laba bersih dibagi ekuitas|Laba bersih dibagi penjualan|Penjualan dibagi total aset|Utang dibagi ekuitas|ROE menunjukkan laba yang dihasilkan dari modal pemilik.
+Rp1.000.000 dibungakan sederhana (bukan majemuk) 10% per tahun. Berapa nilainya setelah 2 tahun?|Rp1.200.000|Rp1.210.000|Rp1.100.000|Rp1.020.000|Bunganya Rp100.000 per tahun, jadi totalnya Rp200.000.
 #analisa-laporan-keuangan
 Pada neraca common size, pos mana yang menjadi dasar 100%?|Total aset|Laba bersih|Kas|Utang lancar|Setiap pos neraca dinyatakan sebagai persentase dari total aset.
 Biaya tetap Rp20 juta, harga Rp50.000, biaya variabel Rp30.000 per unit. Berapa titik impasnya?|1.000 unit|400 unit|667 unit|2.000 unit|20.000.000 : (50.000 - 30.000) = 1.000 unit.
 Penjualan tahun dasar Rp200 juta, tahun ini Rp250 juta. Berapa angka indeksnya?|125|80|50|150|(250 : 200) x 100 = 125.
 Laba kotor dihitung dari penjualan bersih dikurangi apa?|Harga pokok penjualan|Beban pajak|Beban bunga|Dividen|Laba kotor belum memperhitungkan beban operasi, bunga, dan pajak.
+Membandingkan laporan keuangan perusahaan yang sama antarperiode disebut analisis apa?|Analisis horizontal|Analisis vertikal|Analisis titik impas|Analisis kredit|Analisis horizontal melihat perubahan pos yang sama dari waktu ke waktu.
+Pada laba rugi common size, pos mana yang menjadi dasar 100%?|Penjualan bersih|Laba bersih|Total aset|Beban operasi|Setiap pos laba rugi dinyatakan sebagai persentase dari penjualan bersih.
+Laporan mana yang menunjukkan kinerja perusahaan selama satu periode?|Laporan laba rugi|Laporan posisi keuangan|Daftar aset tetap|Rekening koran|Laporan posisi keuangan menunjukkan keadaan pada satu tanggal tertentu.
+Aset Rp900 juta dan liabilitas Rp500 juta. Berapa ekuitasnya?|Rp400 juta|Rp1,4 miliar|Rp500 juta|Rp900 juta|Aset = liabilitas + ekuitas, jadi 900 - 500 = 400.
+Dalam analisis sumber dan penggunaan dana, bertambahnya utang bank termasuk apa?|Sumber dana|Penggunaan dana|Biaya tetap|Laba ditahan|Utang baru menambah dana yang tersedia bagi perusahaan.
+Pembelian mesin secara tunai termasuk apa dalam analisis kas?|Penggunaan kas|Sumber kas|Pendapatan usaha|Pengurangan utang|Kas keluar untuk menambah aset tetap.
+Mengapa penyusutan ditambahkan kembali ke laba saat menghitung arus kas operasi?|Beban ini tidak mengeluarkan kas|Beban ini menambah utang|Penyusutan adalah pendapatan|Penyusutan dibayar tahun depan|Penyusutan mengurangi laba di atas kertas, tetapi kasnya tidak keluar.
+Pos apa yang dikeluarkan dari aset lancar saat menghitung quick ratio?|Persediaan|Kas|Piutang usaha|Setara kas|Persediaan perlu waktu untuk dijual sehingga dianggap kurang likuid.
+Aset lancar Rp300 juta, persediaan Rp100 juta, liabilitas jangka pendek Rp100 juta. Berapa quick ratio-nya?|2 kali|3 kali|1 kali|4 kali|(300 - 100) : 100 = 2 kali.
+Laba bersih Rp20 juta dari penjualan Rp200 juta. Berapa net profit margin-nya?|10%|20%|5%|40%|(20 : 200) x 100% = 10%.
+Kas naik dari Rp40 juta menjadi Rp50 juta. Berapa persen kenaikannya?|25%|20%|10%|80%|Kenaikan 10 juta dibagi angka awal 40 juta = 25%.
+Biaya tetap Rp40 juta dan rasio margin kontribusi 40%. Berapa penjualan impasnya?|Rp100 juta|Rp16 juta|Rp56 juta|Rp80 juta|40 juta : 0,40 = 100 juta.
+Penjualan Rp500 juta dan titik impas Rp400 juta. Berapa margin of safety-nya?|20%|25%|80%|10%|(500 - 400) : 500 = 20%. Penjualan boleh turun 20% sebelum rugi.
+Penjualan tetap, tetapi laba kotor turun. Apa penyebab yang paling mungkin?|Harga pokok penjualan naik|Beban bunga naik|Tarif pajak naik|Dividen bertambah|Laba kotor hanya dipengaruhi penjualan dan harga pokok penjualan.
+Harga pokok penjualan Rp600 juta dan rata-rata persediaan Rp150 juta. Berapa perputaran persediaannya?|4 kali|3 kali|6 kali|9 kali|600 : 150 = 4 kali dalam satu periode.
+Dua perusahaan sejenis ukurannya jauh berbeda. Analisis apa yang memudahkan perbandingannya?|Common size|Titik impas|Sumber dan penggunaan kas|Margin of safety|Common size mengubah angka menjadi persentase sehingga ukuran perusahaan tidak mengganggu.
 #analisa-kredit
 Dalam prinsip 5C, penilaian terhadap watak dan itikad baik calon debitur disebut apa?|Character|Capacity|Capital|Condition|Character menilai kemauan debitur untuk membayar kembali kreditnya.
 Agunan yang diserahkan calon debitur termasuk unsur 5C yang mana?|Collateral|Capital|Character|Capacity|Collateral adalah jaminan bila sumber pembayaran utama gagal.
 Rasio NPL membandingkan apa?|Kredit bermasalah dengan total kredit|Total kredit dengan dana pihak ketiga|Laba bersih dengan total aset|Modal dengan aset berisiko|NPL yang tinggi menandakan kualitas kredit bank menurun.
 Kredit untuk membeli rumah yang ditempati sendiri termasuk jenis apa?|Kredit konsumtif|Kredit modal kerja|Kredit investasi|Kredit ekspor|Kredit konsumtif dipakai untuk kebutuhan pribadi, bukan kegiatan usaha.
+Dalam prinsip 5C, apa yang dinilai pada unsur capacity?|Kemampuan debitur membayar kredit|Watak dan itikad baik debitur|Nilai agunan yang diserahkan|Keadaan ekonomi secara umum|Capacity dilihat dari usaha dan arus kas calon debitur.
+Dalam prinsip 5C, apa yang dinilai pada unsur capital?|Modal sendiri yang dimiliki debitur|Lokasi usaha debitur|Riwayat pekerjaan debitur|Jaminan tambahan dari keluarga|Modal sendiri menunjukkan keseriusan debitur ikut menanggung risiko.
+Bank menilai prospek industri dan keadaan ekonomi calon debitur. Unsur 5C yang mana ini?|Condition|Character|Capital|Collateral|Condition melihat faktor luar yang bisa memengaruhi usaha debitur.
+Kredit untuk membeli bahan baku dan membayar upah termasuk jenis apa?|Kredit modal kerja|Kredit investasi|Kredit konsumtif|Kredit pemilikan rumah|Kredit modal kerja membiayai kebutuhan operasional sehari-hari.
+Kredit untuk membeli mesin pabrik termasuk jenis apa?|Kredit investasi|Kredit modal kerja|Kredit konsumtif|Kredit tanpa agunan|Kredit investasi membiayai aset yang dipakai dalam jangka panjang.
+Kualitas kredit mana yang belum termasuk NPL?|Dalam perhatian khusus|Kurang lancar|Diragukan|Macet|NPL mencakup kurang lancar, diragukan, dan macet.
+Harga rumah Rp500 juta dan kredit yang diberikan Rp400 juta. Berapa loan to value-nya?|80%|20%|125%|40%|(400 : 500) x 100% = 80%.
+Total kredit Rp100 miliar, yang bermasalah Rp3 miliar. Berapa NPL bruto-nya?|3%|97%|30%|0,3%|(3 : 100) x 100% = 3%.
+Pada metode bunga flat, bunga dihitung dari apa?|Pokok pinjaman awal|Sisa pokok pinjaman|Nilai agunan|Jumlah angsuran terakhir|Karena dihitung dari pokok awal, bunga flat sama besar setiap bulan.
+Pinjaman Rp12 juta selama 1 tahun dengan bunga flat 12% per tahun. Berapa bunga per bulannya?|Rp120.000|Rp144.000|Rp1.440.000|Rp1.000.000|12 juta x 12% : 12 bulan = 120.000.
+Debitur kesulitan membayar, lalu bank memperpanjang jangka waktu kreditnya. Tindakan ini disebut apa?|Restrukturisasi kredit|Hapus buku|Sindikasi kredit|Eksekusi agunan|Restrukturisasi membantu debitur yang usahanya masih punya prospek.
+Satu proyek besar dibiayai beberapa bank bersama-sama. Kredit apa ini?|Kredit sindikasi|Kredit konsumtif|Kredit rekening koran|Kredit program|Sindikasi membagi dana dan risiko kepada beberapa bank.
+Tanah dan bangunan sebagai agunan kredit diikat dengan apa?|Hak tanggungan|Fidusia|Gadai|Surat kuasa menjual|Hak tanggungan adalah lembaga jaminan khusus untuk hak atas tanah.
+Mobil dijaminkan, tetapi tetap dipakai debitur. Jaminan apa yang digunakan?|Fidusia|Gadai|Hak tanggungan|Deposito|Pada fidusia, barangnya tetap dikuasai debitur. Pada gadai, barangnya diserahkan.
+Lewat layanan apa bank di Indonesia mengecek riwayat kredit calon debitur?|SLIK OJK|BI-RTGS|SKNBI|LPS|SLIK memuat riwayat kredit debitur dari lembaga keuangan pelapor.
+Setelah kredit cair, bank rutin memantau usaha debitur. Apa tujuannya?|Mengetahui gejala masalah sejak dini|Menambah jumlah agunan setiap bulan|Mengambil alih usaha debitur|Menghapus kewajiban membayar bunga|Masalah yang ketahuan lebih awal lebih mudah diselesaikan.
 #lalu-lintas-pembayaran
 Siapa yang menerbitkan letter of credit?|Bank penerbit atas permintaan importir|Eksportir|Perusahaan pelayaran|Kantor bea cukai|Bank penerbit (issuing bank) membuka L/C atas permintaan importir.
 Dokumen apa yang menjadi bukti muat barang lewat laut?|Bill of lading|Invoice|Packing list|Polis asuransi|Bill of lading diterbitkan oleh pihak pengangkut.
 Dalam L/C, pihak yang berhak menerima pembayaran disebut apa?|Beneficiary|Applicant|Issuing bank|Carrier|Beneficiary umumnya adalah eksportir atau penjual.
 Siapa yang disebut applicant dalam L/C?|Importir yang mengajukan pembukaan L/C|Eksportir yang mengirim barang|Bank penerus L/C|Perusahaan asuransi|Applicant adalah pembeli yang meminta bank menerbitkan L/C.
+Pada syarat FOB, risiko berpindah ke pembeli saat apa?|Barang sudah berada di atas kapal|Barang keluar dari gudang penjual|Barang tiba di gudang pembeli|Kontrak jual beli ditandatangani|Pada FOB, penjual bertanggung jawab sampai barang dimuat di kapal di pelabuhan muat.
+Harga CIF mencakup apa saja?|Harga barang, asuransi, dan ongkos angkut|Harga barang dan bea masuk|Ongkos angkut dan pajak impor|Harga barang tanpa biaya lain|CIF adalah singkatan dari cost, insurance, and freight.
+Kapan sight L/C dibayar?|Saat dokumen yang sesuai ditunjukkan|Setelah barang habis terjual|Sebelum barang diproduksi|Setahun setelah pengapalan|Sight berarti atas unjuk: dokumen sesuai, pembayaran dilakukan.
+L/C yang dibayar beberapa waktu setelah dokumen diajukan atau barang dikapalkan disebut apa?|Usance L/C|Sight L/C|Red clause L/C|Standby L/C|Usance L/C memberi importir tenggang waktu pembayaran.
+Apa tugas utama advising bank?|Meneruskan L/C kepada eksportir|Mengangkut barang ke pelabuhan|Menetapkan harga barang|Memungut bea masuk|Advising bank juga memeriksa keaslian L/C sebelum meneruskannya.
+Bank yang menambahkan jaminan pembayarannya sendiri pada L/C disebut apa?|Confirming bank|Advising bank|Remitting bank|Collecting bank|Eksportir jadi memegang dua janji bayar: bank penerbit dan bank pengonfirmasi.
+Aturan ICC mana yang lazim dipakai untuk L/C?|UCP 600|Incoterms 2020|URC 522|Basel III|Incoterms mengatur syarat penyerahan barang, URC 522 mengatur inkaso.
+Dokumen apa yang merinci isi, berat, dan jumlah tiap kemasan?|Packing list|Commercial invoice|Bill of lading|Certificate of origin|Packing list memudahkan pemeriksaan fisik barang.
+Dokumen apa yang menerangkan negara asal barang?|Certificate of origin|Packing list|Polis asuransi|Bill of lading|Surat keterangan asal bisa dipakai untuk memperoleh keringanan tarif.
+Isi dokumen tidak cocok dengan syarat L/C. Keadaan ini disebut apa?|Discrepancy|Endorsement|Negotiation|Confirmation|Dokumen yang tidak sesuai bisa membuat bank menolak pembayaran.
+Atas dasar apa bank membayar L/C?|Kesesuaian dokumen dengan syarat L/C|Pemeriksaan fisik barang di kapal|Pengakuan lisan dari importir|Keuntungan yang diperoleh eksportir|Bank berurusan dengan dokumen, bukan dengan barangnya.
+Cara pembayaran mana yang paling berisiko bagi eksportir?|Open account|Pembayaran di muka|Sight L/C|L/C yang dikonfirmasi|Pada open account, barang dikirim lebih dulu dan pembayaran menyusul.
+Cara pembayaran mana yang paling berisiko bagi importir?|Pembayaran di muka|Open account|Sight L/C|Usance L/C|Uang sudah dikirim, sementara barangnya belum tentu datang.
+Pada inkaso D/P, kapan importir menerima dokumen?|Setelah membayar|Setelah menandatangani kontrak|Setelah barang terjual|Sebelum barang dikapalkan|D/P berarti documents against payment: bayar dulu, dokumen diserahkan.
+Jaringan apa yang dipakai bank di dunia untuk bertukar pesan transaksi?|SWIFT|SLIK|SKNBI|QRIS|SWIFT mengirim pesan transaksi. Dananya diselesaikan lewat rekening antarbank.
+Rekening bank Indonesia yang ada di bank luar negeri, dari sudut pandang bank Indonesia itu, disebut apa?|Rekening nostro|Rekening vostro|Rekening escrow|Rekening deposito|Nostro berarti rekening kami di bank lain. Vostro adalah kebalikannya.
 #bisnis-internasional
 Perusahaan membangun dan mengendalikan pabrik di negara lain. Kegiatan ini disebut apa?|Foreign direct investment|Investasi portofolio|Ekspor tidak langsung|Lisensi|FDI memberi investor kendali atas usaha di negara tujuan.
 Pajak yang dikenakan pada barang impor disebut apa?|Tarif|Kuota|Subsidi|Embargo|Tarif membuat harga barang impor lebih mahal di dalam negeri.
 Pembatasan jumlah barang yang boleh diimpor disebut apa?|Kuota|Tarif|Dumping|Devaluasi|Kuota membatasi jumlah, sedangkan tarif mengenakan pajak.
 Negara anggota bebas bea satu sama lain dan memakai tarif luar yang sama, tetapi tenaga kerja dan modal belum bebas bergerak. Bentuk integrasi apa ini?|Serikat pabean|Kawasan perdagangan bebas|Pasar bersama|Uni ekonomi|Pada kawasan perdagangan bebas, tiap negara masih memakai tarif luar sendiri.
+Siapa tokoh yang memperkenalkan teori keunggulan komparatif?|David Ricardo|Adam Smith|Michael Porter|Raymond Vernon|Adam Smith dikenal dengan keunggulan absolut, Porter dengan keunggulan kompetitif.
+Menurut teori keunggulan komparatif, negara sebaiknya memproduksi apa?|Barang dengan biaya peluang terendah|Semua barang yang dibutuhkan rakyat|Barang dengan harga jual tertinggi|Barang yang tidak dibuat negara lain|Perdagangan tetap menguntungkan meski satu negara unggul di semua barang.
+Barang dijual di luar negeri lebih murah daripada harga normal di negara asalnya. Praktik apa ini?|Dumping|Embargo|Lisensi|Hedging|Negara tujuan bisa membalasnya dengan bea masuk antidumping.
+Perusahaan mengizinkan pihak asing memakai teknologinya dengan imbalan royalti. Strategi apa ini?|Lisensi|Ekspor langsung|Akuisisi|Joint venture|Lisensi memungkinkan masuk ke pasar asing tanpa membangun pabrik sendiri.
+Dua perusahaan dari negara berbeda mendirikan perusahaan baru yang dimiliki bersama. Bentuk apa ini?|Joint venture|Lisensi|Waralaba|Ekspor tidak langsung|Modal, keuntungan, dan risiko ditanggung bersama.
+Kurs berubah dari Rp15.000 menjadi Rp16.000 per dolar AS. Apa artinya?|Rupiah melemah terhadap dolar|Rupiah menguat terhadap dolar|Dolar melemah terhadap rupiah|Nilai keduanya tidak berubah|Perlu lebih banyak rupiah untuk membeli satu dolar.
+Rupiah melemah. Siapa yang cenderung diuntungkan?|Eksportir yang dibayar dalam dolar|Importir bahan baku|Pemilik utang dalam dolar|Wisatawan yang ke luar negeri|Dolar yang diterima eksportir bernilai lebih banyak dalam rupiah.
+Organisasi dunia yang mengatur aturan perdagangan antarnegara adalah apa?|WTO|IMF|WHO|OPEC|WTO adalah World Trade Organization, berkantor di Jenewa.
+Dalam dimensi budaya Hofstede, apa arti power distance?|Penerimaan atas ketimpangan kekuasaan|Jarak kantor pusat dan cabang|Keberanian mengambil risiko|Orientasi pada masa depan|Pada power distance tinggi, bawahan cenderung menerima keputusan atasan.
+Semua posisi kunci di cabang luar negeri diisi orang dari negara asal perusahaan. Pendekatan apa ini?|Etnosentris|Polisentris|Geosentris|Regiosentris|Polisentris memakai orang lokal, geosentris memilih yang terbaik dari mana saja.
+Karyawan yang ditugaskan bekerja di luar negara asalnya disebut apa?|Ekspatriat|Importir|Investor asing|Imigran|Ekspatriat biasanya dibekali pelatihan budaya sebelum berangkat.
+Restoran cepat saji menambah menu nasi di Indonesia. Strategi pemasaran apa ini?|Adaptasi produk|Standardisasi produk|Dumping harga|Integrasi vertikal|Produknya disesuaikan dengan selera dan kebiasaan setempat.
+Apa tujuan hedging dalam transaksi internasional?|Melindungi diri dari perubahan kurs|Menghindari kewajiban pajak|Menaikkan tarif impor|Mempercepat pengiriman barang|Hedging bisa dilakukan misalnya dengan kontrak forward.
+Obligasi berdenominasi dolar diterbitkan perusahaan Indonesia di London. Obligasi apa ini?|Eurobond|Obligasi domestik|Obligasi daerah|Commercial paper|Eurobond memakai mata uang yang berbeda dari mata uang negara tempat diterbitkan.
+Perusahaan memindahkan proses produksinya ke negara lain agar lebih hemat. Praktik apa ini?|Offshoring|Dumping|Hedging|Franchising|Offshoring adalah soal lokasi, sedangkan outsourcing soal siapa yang mengerjakan.
+Larangan total berdagang dengan negara tertentu disebut apa?|Embargo|Kuota|Tarif|Subsidi|Embargo biasanya diterapkan karena alasan politik atau keamanan.
 </script>
 <script>{
 // Alamat layanan Google Apps Script (Code.gs). Kosong = mode pratinjau.
@@ -384,7 +496,7 @@ llp:`<path d="M96 88h38v34H96zM138 88h38v34h-38z" fill="#ff8db4"/><path d="M180 
 const art=c=>`<svg viewBox="0 0 300 200" aria-hidden="true">${ART[c]}</svg>`;
 const link=x=>/^https?:/.test(x)?x:`https://drive.google.com/file/d/${x}/view`;
 const read=()=>{const o=[];for(const l of $('data').textContent.trim().split('\n')){const p=l.split('|'),c=o.at(-1);if(l[0]==='#')o.push({id:p[0].slice(1),n:p[1],c:p[2],d:p[3],s:[],m:[]});else if(l[0]==='@')c.s.push({n:p[0].slice(1),b:p[1],bu:p[2],m:[]});else{const m={p:p[0],j:p[1],u:link(p[2])};c.s.at(-1).m.push(m);c.m.push(m)}}return o};
-const C=read(),Q={};{let k;for(const l of $('soal').textContent.trim().split('\n'))if(l[0]==='#')Q[k=l.slice(1)]=[];else{const p=l.split('|');Q[k].push({q:p[0],o:p.slice(1,5),w:p[5]})}}
+const C=read(),Q={};{let k;for(const l of $('soal').textContent.trim().split('\n'))if(l[0]==='#')Q[k=l.slice(1)]=[];else{const p=l.split('|');Q[k].push({k,id:k+Q[k].length,q:p[0],o:p.slice(1,5),w:p[5]})}}
 const by=i=>C.find(c=>c.id===i),done=get('selesai',{}),ses=p=>/^\d/.test(p)?'Sesi '+p:p,A='target="_blank" rel="noopener"';
 
 const chips=(el,cur,all,L=C)=>$(el).innerHTML=(all?`<button type="button" data-k="" aria-pressed="${!cur}">Semua</button>`:'')+L.map(c=>`<button type="button" class="${c.c}" data-k="${c.id}" aria-pressed="${cur===c.id}">${e(c.c==='llp'?c.s[0].n:c.n)}</button>`).join('');
@@ -401,8 +513,9 @@ let wl='';function langit(){const d=wib(),h=d.getUTCHours()+d.getUTCMinutes()/60
  $('sky').innerHTML=(mal?[[318,92],[352,44],[470,30],[545,70],[590,24]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="2.500" fill="#fff"/>`).join(''):'')+`<path d="${c}L3000 232V900H-3000Z" fill="var(--hill)"/><path d="M400 67v833" stroke="var(--on)" stroke-width="2.500" stroke-dasharray="6 7" opacity=".45"/><circle cx="${x}" cy="${y}" r="24" fill="${mal?'#fff3c4':'#ffd43b'}" stroke="#1c1836" stroke-width="4"/>${mal?`<circle cx="${x-7}" cy="${y-5}" r="4.500" fill="#e2cf8a"/><circle cx="${x+8}" cy="${y+7}" r="3" fill="#e2cf8a"/>`:''}`}
 let hr=-1;function harian(){const n=Math.floor(wib()/864e5);if(n===hr)return;hr=n;const I=$('istilah').textContent.trim().split('\n'),[c,j,t]=I[n%I.length].split('|'),b=by(c);
  $('ist').className='ist '+b.c;$('ist').innerHTML=`<b>Istilah hari ini</b><h3>${e(j)}</h3><p>${e(t)}</p><a href="#${c}">Pelajari di ${e(b.n)}</a>`;
- const L=Object.entries(Q).flatMap(([k,q])=>q.map(x=>[k,x])),[qc,x]=L[n*5%L.length],o=mix(x.o),z=$('sh');z.className='soal';z.innerHTML=`<b>Soal hari ini, ${e(by(qc).n)}</b><h3>${e(x.q)}</h3><div class="opts">${o.map((v,i)=>`<button type="button" data-o="${i}">${e(v)}</button>`).join('')}</div><div class="fb" role="status"></div>`;
- z.onclick=v=>{const a=v.target.dataset.o;if(a==null)return;z.querySelectorAll('.opts button').forEach((y,i)=>{y.disabled=true;if(o[i]===x.o[0])y.className='ok';else if(i==a)y.className='no'});z.querySelector('.fb').innerHTML=`<span><b>${o[a]===x.o[0]?'Benar!':'Belum tepat.'}</b> ${e(x.w)}</span><a class="btn" href="#kuis" data-go="${qc}">Lanjut kuis</a>`}}
+}
+function satu(){const x=ambil(AQ,1)[0],o=mix(x.o),z=$('sh');tandai(x);z.innerHTML=`<div class="shh"><b>Soal cepat, ${e(pn(by(x.k)))}</b><button class="lnk" type="button" data-n>Ganti soal</button></div><h3>${e(x.q)}</h3><div class="opts">${o.map((v,i)=>`<button type="button" data-o="${i}">${e(v)}</button>`).join('')}</div><div class="fb" role="status"></div>`;
+ z.onclick=v=>{if('n' in v.target.dataset)return satu();const a=v.target.dataset.o;if(a==null)return;z.querySelectorAll('.opts button').forEach((y,i)=>{y.disabled=true;if(o[i]===x.o[0])y.className='ok';else if(i==a)y.className='no'});z.querySelector('.fb').innerHTML=`<span><b>${o[a]===x.o[0]?'Benar!':'Belum tepat.'}</b> ${e(x.w)}</span><a class="btn" href="#kuis" data-go="${x.k}">Lanjut kuis</a>`}}
 const M=$('makro').textContent.trim().split('\n').map(l=>l.split('|')),rp=(n,d=0)=>'Rp'+n.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d});
 const VAL=[['USD','Dolar AS',1],['EUR','Euro',1],['SGD','Dolar Singapura',1],['MYR','Ringgit Malaysia',1],['CNY','Yuan Tiongkok',1],['SAR','Riyal Saudi',1],['AUD','Dolar Australia',1],['JPY','Yen Jepang',100]];
 const pd=t=>t.replace(/^(\d+ \S{3})\S*/,'$1').replace('Triwulan','Triw.');let KU=get('kurs');function ekon(){const t=KU&&new Date(KU.t*1e3+252e5),tg=t&&`${t.getUTCDate()} ${BL[t.getUTCMonth()]} ${t.getUTCFullYear()}`;
@@ -425,17 +538,21 @@ function list(){const c=cur,b=c.s[sb],f=c.s[0];
  return b.m.length?`<b id="pt"></b><div class="bar"><i id="pb"></i></div>${b.m.map((m,i)=>`<div class="row"><input type="checkbox" data-i="${i}" aria-label="Tandai ${e(m.j)} selesai" ${done[m.u]?'checked':''}><a href="${e(m.u)}" data-c="${c.id}" ${A}><span><b>${e(m.j)}</b>${m.p===m.j?'':`<small>${e(ses(m.p))}</small>`}</span><em>Buka</em></a></div>`).join('')}`
  :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:`<p>Sudah punya pertanyaan? Tulis dulu di ruang diskusi.</p><a class="btn" href="#diskusi" data-go="${c.id}">Buka diskusi</a>`}</div>`}
 function course(c){if(cur!==c)sb=0;cur=c;$('v-mk').className=c.c;
- $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}${b.m.length?'':'<small>Segera hadir</small>'}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${c.m.length?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba empat soal singkat, atau tanyakan bagian yang masih bingung.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`;prog()}
+ $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}${b.m.length?'':'<small>Segera hadir</small>'}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${c.m.length?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba lima soal acak, atau tanyakan bagian yang masih bingung.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`;prog()}
 $('v-mk').onclick=v=>{const b=v.target.closest('[data-s]');if(!b)return;sb=+b.dataset.s;$('sl').innerHTML=list();document.querySelectorAll('.subs button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sb));prog()};
-let qk=C[0].id,qi=0,sc=0,ord=[];
-const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
-function quiz(k){qk=k;qi=sc=0;chips('qc',k,0,C.filter(c=>Q[c.id]));ask()}
-function ask(){const c=by(qk),L=Q[qk],z=$('qz');z.className=c.c;
- if(qi>=L.length){z.innerHTML=`<b>${e(c.n)}</b><div class="big">${sc}/${L.length}</div><h2>${sc===L.length?'Sempurna, semua benar!':sc>=L.length/2?'Bagus, tinggal sedikit lagi.':'Yuk, buka lagi materinya lalu coba ulang.'}</h2><div class="fb" style="justify-content:flex-start"><button class="btn" data-a="ulang">Coba lagi</button><a class="btn" href="#${c.id}">Buka materi</a></div>`;return}
- const s=L[qi];ord=mix(s.o);z.innerHTML=`<div class="steps">${L.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div><h2>${e(s.q)}</h2><div class="opts">${ord.map((o,i)=>`<button type="button" data-o="${i}">${e(o)}</button>`).join('')}</div><div class="fb"></div>`}
+const pn=c=>c.c==='llp'?c.s[0].n:c.n;let qk='',qi=0,ord=[],L=[],salah=[];
+const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),AQ=Object.values(Q).flat(),NQ=5;
+let lihat=new Set(get('soal',[]));const tandai=x=>{lihat.add(x.id);put('soal',[...lihat])};
+/* soal yang belum pernah muncul didahulukan; kalau habis, diputar lagi dari awal */
+function ambil(P,n){let a=mix(P.filter(x=>!lihat.has(x.id)));if(a.length<n){const r=mix(P.filter(x=>lihat.has(x.id)));P.forEach(x=>lihat.delete(x.id));a=a.concat(r)}
+ if(P===AQ){const u=new Set(),d=a.filter(x=>!u.has(x.k)&&u.add(x.k));a=d.concat(a.filter(x=>!d.includes(x)))}return a.slice(0,n)}
+function quiz(k){qk=k;qi=0;salah=[];L=ambil(k?Q[k]:AQ,NQ);chips('qc',k,1,C.filter(c=>Q[c.id]));ask()}
+function ask(){const z=$('qz'),n=L.length;
+ if(qi>=n){const b=n-salah.length;z.className=qk?by(qk).c:C[0].c;z.innerHTML=`<b>${qk?e(by(qk).n):'Semua mata kuliah'}</b><div class="big">${b}/${n}</div><h2>${b===n?'Sempurna, semua benar!':b>=n/2?'Bagus, tinggal sedikit lagi.':'Yuk, buka lagi materinya lalu coba soal lain.'}</h2>${salah.length?`<div class="ulas"><b>Yang perlu dibaca lagi</b>${salah.map(x=>`<p>${e(x.q)}<br><b>${e(x.o[0])}</b>${qk?'':`<br><a href="#${x.k}">Buka materi ${e(pn(by(x.k)))}</a>`}</p>`).join('')}</div>`:''}<div class="fb" style="justify-content:flex-start"><button class="btn" data-a="ulang">Main lagi, soal baru</button>${qk?`<a class="btn" href="#${qk}">Buka materi</a>`:''}</div>`;return}
+ const s=L[qi],c=by(s.k);tandai(s);z.className=c.c;ord=mix(s.o);z.innerHTML=`<div class="steps">${L.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div><p class="ket">${qk?'Soal':e(pn(c))+', soal'} ${qi+1} dari ${n}</p><h2>${e(s.q)}</h2><div class="opts">${ord.map((o,i)=>`<button type="button" data-o="${i}">${e(o)}</button>`).join('')}</div><div class="fb"></div>`}
 $('qz').onclick=v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset.a==='ulang')return quiz(qk);if(b.dataset.a==='lanjut'){qi++;return ask()}
- const s=Q[qk][qi],ok=ord[b.dataset.o]===s.o[0];if(ok)sc++;$('qz').querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(ord[i]===s.o[0])x.className='ok';else if(x===b)x.className='no'});
- $('qz').querySelector('.fb').innerHTML=`<span><b>${ok?'Benar!':'Belum tepat.'}</b> ${e(s.w)}</span><button class="btn" data-a="lanjut">${qi+1<Q[qk].length?'Soal berikutnya':'Lihat hasil'}</button>`};
+ const s=L[qi],ok=ord[b.dataset.o]===s.o[0];if(!ok)salah.push(s);$('qz').querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(ord[i]===s.o[0])x.className='ok';else if(x===b)x.className='no'});
+ $('qz').querySelector('.fb').innerHTML=`<span><b>${ok?'Benar!':'Belum tepat.'}</b> ${e(s.w)}</span><button class="btn" data-a="lanjut">${qi+1<L.length?'Soal berikutnya':'Lihat hasil'}</button>`};
 let dk='',to=null,T=API?[]:[{id:'c1',c:'statistika',n:'Contoh mahasiswa',k:'II-A',t:'Pak, kapan kita pakai median dan kapan pakai rata-rata?'},{id:'c2',r:'c1',n:'Andri Helmi',d:1,t:'Pakai median kalau ada nilai yang ekstrem, misalnya data pendapatan. Kalau datanya cukup merata, rata-rata sudah mewakili.'}];
 function talk(){chips('dc',dk,1);const L=T.filter(x=>!x.r&&(!dk||x.c===dk)).reverse();
  $('dl').innerHTML=(API?'':'<p class="lead" style="margin-top:0">Percakapan ini contoh tampilan. Kiriman saat pratinjau hanya terlihat olehmu.</p>')+(L.map(x=>{const c=by(x.c);return `<article class="th ${c?c.c:''}"><div class="who"><b>${e(x.n)}</b>${e(x.k)}${c?`<span class="tag">${e(c.n)}</span>`:''}</div><p>${e(x.t)}</p>${T.filter(y=>y.r===x.id).map(y=>`<div class="rep ${y.d?'d':''}"><div class="who"><b>${e(y.n)}</b>${y.d?'Dosen':e(y.k)}</div><p>${e(y.t)}</p></div>`).join('')}<button class="lnk" type="button" data-r="${e(x.id)}">Balas</button></article>`}).join('')||'<p>Belum ada pertanyaan di mata kuliah ini. Jadilah yang pertama bertanya.</p>')}
@@ -447,19 +564,19 @@ $('df').onsubmit=async v=>{v.preventDefault();const p={id:'p'+Date.now(),n:$('fn
  if(API){s.textContent='Mengirim...';try{const r=await(await fetch(API,{method:'POST',body:JSON.stringify(p)})).json();if(!r.ok)throw r.pesan}catch(x){s.textContent=typeof x==='string'?x:'Belum terkirim. Cek internet lalu tekan Kirim lagi, tulisanmu masih ada.';return}s.textContent='Terkirim. Kirimanmu tampil setelah disetujui dosen.'}
  else{T.push(p);dk='';s.textContent='Tersimpan untuk pratinjau ini saja.'}
  $('ft').value='';put('ft','');reply(null);talk()};
-$('qc').onclick=v=>{const k=v.target.dataset.k;if(k)quiz(k)};$('dc').onclick=v=>{const k=v.target.dataset.k;if(k!=null){dk=k;if(k)$('fm').value=k;talk()}};
+$('qc').onclick=v=>{const k=v.target.dataset.k;if(k!=null)quiz(k)};$('dc').onclick=v=>{const k=v.target.dataset.k;if(k!=null){dk=k;if(k)$('fm').value=k;talk()}};
 document.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;if(a.dataset.c)put('terakhir',{c:a.dataset.c,u:a.getAttribute('href')});if(a.dataset.go){dk=a.dataset.go;$('fm').value=dk;if(Q[dk])quiz(dk)}});
 $('v-mk').onchange=v=>{const m=cur.s[sb].m[v.target.dataset.i];if(m){if(v.target.checked)done[m.u]=1;else delete done[m.u];put('selesai',done);prog()}};
 $('q').oninput=find;
 function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis','diskusi','aplikasi','profil','pasar'].includes(h)?h:'materi';
- for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+v;
+ for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+v;if(v==='kuis'&&!L.length)quiz('');
  for(const a of document.querySelectorAll('nav a'))a.getAttribute('href')==='#'+(c||v==='pasar'?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  document.title=(c?c.n+' | ':'')+'Ruang Kuliah Andri Helmi';if(c)course(c);else if(v==='materi'){home();find()}else if(v==='diskusi')talk();else if(v==='pasar')pasar();scrollTo(0,0)}
 const W={};{let k;for(const l of $('karya').textContent.trim().split('\n'))if(l[0]==='#')W[k=l.slice(1)]=[];else{const [y,j,t,u]=l.split('|');W[k].push({y,j,t,u:/^https?:/.test(u)?u:u.startsWith('isbn:')?'https://www.google.com/search?tbm=bks&q='+u:u?'https://doi.org/'+u:'https://scholar.google.co.id/scholar?q='+encodeURIComponent('"'+j+'"')})}}
 let wk='Buku',all=0;function works(){const L=W[wk];$('kc').innerHTML=Object.keys(W).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===wk}">${k}</button>`).join('');$('km').hidden=true;
  $('kl').innerHTML=L.map(x=>`<a href="${e(x.u)}" ${A}><span class="yr">${x.y}</span><span><b>${e(x.j)}</b><small>${e(x.t)}</small></span></a>`).join('')}
 $('kc').onclick=v=>{const k=v.target.dataset.k;if(k){wk=k;all=0;works()}};$('km').onclick=()=>{all=1;works()};works();
-addEventListener('hashchange',route);quiz(qk);route();ekon();kurs();$('th').textContent=wib().getUTCFullYear();langit();harian();setInterval(()=>{langit();harian()},5e3);
+addEventListener('hashchange',route);route();ekon();kurs();$('th').textContent=wib().getUTCFullYear();langit();harian();satu();setInterval(()=>{langit();harian()},5e3);
 if(API)fetch(API).then(r=>r.json()).then(d=>{if(Array.isArray(d.diskusi)){T=d.diskusi;talk()}
  for(const m of d.materi||[]){const c=by(m.c);if(c&&m.j&&/^https:\/\//.test(m.u)&&!c.m.some(x=>x.u===m.u)){const x={p:m.p,j:m.j,u:m.u};(c.s.find(b=>b.n===m.s)||c.s[0]).m.push(x);c.m.push(x)}}if(!location.hash.match(/kuis|diskusi/))route()}).catch(()=>{});
 }</script></body></html>
