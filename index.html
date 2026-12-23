@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ruang Kuliah Andri Helmi</title>
-<meta name="description" content="Portal e-learning berisi mata kuliah statistika, metode penelitian, keuangan, perbankan, dan bisnis. Mahasiswa memilih mata kuliah, membuka materi per sesi, mencoba kuis kilat, dan membuka aplikasi pendukung. Tampilan kartu warna cerah seperti aplikasi ponsel.">
+<meta name="description" content="Portal e-learning berisi mata kuliah statistika, metode penelitian, keuangan, perbankan, dan bisnis. Mahasiswa memilih mata kuliah, membuka materi per sesi, mencoba kuis kilat, bertanya di ruang diskusi, dan membuka aplikasi pendukung. Tampilan kartu warna cerah seperti aplikasi ponsel.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Unbounded:wght@600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#181530);--ink:light-dark(#1c1836,#f5f3ff);--soft:light-dark(#5c5779,#bcb6de);--line:light-dark(#e3e0ef,#3a3560);--pane:light-dark(#f3f1fb,#252048);--act:light-dark(#1c1836,#ffd43b);--actink:light-dark(#fff,#1c1836);--k:#1c1836}
@@ -15,7 +15,7 @@ b{font-weight:700}a{color:inherit}button,input,select,textarea{font:inherit;colo
 .btn{padding-block:8px;text-align:center;line-height:1.3}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 .stat{--c:#ffd43b}.met{--c:#ff8db4}.mk{--c:#5fd4c4}.alk{--c:#ff9259}.llp{--c:#8fb8ff}.krd{--c:#c4a8ff}.bi{--c:#ff8a80}.bm{--c:#bde56f}.crm{--c:#7fdcf2}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style><style>.side[hidden],.nodis a[href="#diskusi"]{display:none!important}</style></head><body>
+</style></head><body>
 <style>
 header .w{display:flex;align-items:center;gap:16px;min-height:72px}
 .logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:600 17px Unbounded,sans-serif;letter-spacing:-.02em}.logo svg{width:36px;height:36px;flex:none}
@@ -346,7 +346,7 @@ Negara anggota bebas bea satu sama lain dan memakai tarif luar yang sama, tetapi
 </script>
 <script>{
 // Alamat layanan Google Apps Script (Code.gs). Kosong = mode pratinjau.
-const API='';if(!API)document.documentElement.classList.add('nodis');
+const API='https://script.google.com/macros/s/AKfycby5i9M90BN-52eTrTk6Lu09M_SWmJELS_kP3Ljdglt-pjWZtOa_q5qSSbCpvktshEkz/exec';
 const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('rk-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('rk-'+k,JSON.stringify(v))}catch{}};
 const K='#1c1836',ART={
@@ -390,9 +390,9 @@ let cur,sb=0;
 function prog(){const m=cur.s[sb].m,n=m.length?Math.round(m.filter(x=>done[x.u]).length/m.length*100):0;if($('pt')){$('pt').textContent=n+'% selesai';$('pb').style.width=n+'%'}}
 function list(){const c=cur,b=c.s[sb],f=c.s[0];
  return b.m.length?`<b id="pt"></b><div class="bar"><i id="pb"></i></div>${b.m.map((m,i)=>`<div class="row"><input type="checkbox" data-i="${i}" aria-label="Tandai ${e(m.j)} selesai" ${done[m.u]?'checked':''}><a href="${e(m.u)}" data-c="${c.id}" ${A}><b>${e(m.j)}</b><small>${e(ses(m.p))}</small></a></div>`).join('')}`
- :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:'<p>Materinya sedang disiapkan. Cek lagi nanti, ya.</p>'}</div>`}
+ :`<div class="soon"><h2>Materi ${e(b.n)} segera hadir</h2>${sb&&f.m.length?`<p>Sambil menunggu, kamu bisa mulai dari materi ${e(f.n)}.</p><button class="btn" type="button" data-s="0">Lihat materi ${e(f.n)}</button>`:b.bu?`<p>Sambil menunggu, lihat buku pegangannya.</p><a class="btn" href="${e(b.bu)}" ${A}>${e(b.b)}</a>`:'<p>Pertanyaan seputar mata kuliah ini sudah bisa kamu tulis di ruang diskusi.</p>'}</div>`}
 function course(c){if(cur!==c)sb=0;cur=c;$('v-mk').className=c.c;
- $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"${Q[c.id]||API?'':' hidden'}><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba empat soal singkat.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`;prog()}
+ $('v-mk').innerHTML=`<div class="w"><div class="mkh"><a class="back" href="#materi">Kembali ke semua materi</a><h1>${e(c.n)}</h1><p>${e(c.d)}</p>${art(c.c)}</div>${c.s.length>1?`<div class="subs">${c.s.map((b,i)=>`<button type="button" data-s="${i}" aria-pressed="${i===sb}">${e(b.n)}</button>`).join('')}</div>`:''}<div class="two"><div id="sl">${list()}</div><aside class="side"><h2>${Q[c.id]?'Sudah paham?':'Ada pertanyaan?'}</h2><p>${Q[c.id]?'Coba empat soal singkat, atau tanyakan bagian yang masih bingung.':'Tulis di ruang diskusi supaya bisa dibahas bersama.'}</p>${Q[c.id]?`<a class="btn" href="#kuis" data-go="${c.id}">Mulai kuis</a>`:''}<a class="btn alt" href="#diskusi" data-go="${c.id}">Buka diskusi</a></aside></div></div>`;prog()}
 $('v-mk').onclick=v=>{const b=v.target.closest('[data-s]');if(!b)return;sb=+b.dataset.s;$('sl').innerHTML=list();document.querySelectorAll('.subs button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sb));prog()};
 let qk=C[0].id,qi=0,sc=0,ord=[];
 const mix=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
@@ -404,7 +404,7 @@ $('qz').onclick=v=>{const b=v.target.closest('button');if(!b)return;if(b.dataset
  const s=Q[qk][qi],ok=ord[b.dataset.o]===s.o[0];if(ok)sc++;$('qz').querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(ord[i]===s.o[0])x.className='ok';else if(x===b)x.className='no'});
  $('qz').querySelector('.fb').innerHTML=`<span><b>${ok?'Benar!':'Belum tepat.'}</b> ${e(s.w)}</span><button class="btn" data-a="lanjut">${qi+1<Q[qk].length?'Soal berikutnya':'Lihat hasil'}</button>`};
 let dk='',to=null,T=API?[]:[{id:'c1',c:'statistika',n:'Contoh mahasiswa',k:'II-A',t:'Pak, kapan kita pakai median dan kapan pakai rata-rata?'},{id:'c2',r:'c1',n:'Andri Helmi',d:1,t:'Pakai median kalau ada nilai yang ekstrem, misalnya data pendapatan. Kalau datanya cukup merata, rata-rata sudah mewakili.'}];
-function talk(){chips('dc',dk,1);const L=T.filter(x=>!x.r&&(!dk||x.c===dk));
+function talk(){chips('dc',dk,1);const L=T.filter(x=>!x.r&&(!dk||x.c===dk)).reverse();
  $('dl').innerHTML=(API?'':'<p class="lead" style="margin-top:0">Percakapan ini contoh tampilan. Kiriman saat pratinjau hanya terlihat olehmu.</p>')+(L.map(x=>{const c=by(x.c);return `<article class="th ${c?c.c:''}"><div class="who"><b>${e(x.n)}</b>${e(x.k)}${c?`<span class="tag">${e(c.n)}</span>`:''}</div><p>${e(x.t)}</p>${T.filter(y=>y.r===x.id).map(y=>`<div class="rep ${y.d?'d':''}"><div class="who"><b>${e(y.n)}</b>${y.d?'Dosen':e(y.k)}</div><p>${e(y.t)}</p></div>`).join('')}<button class="lnk" type="button" data-r="${e(x.id)}">Balas</button></article>`}).join('')||'<p>Belum ada pertanyaan di mata kuliah ini. Jadilah yang pertama bertanya.</p>')}
 $('fm').innerHTML=C.map(c=>`<option value="${c.id}">${e(c.n)}</option>`).join('');
 for(const f of ['fn','fk','ft']){$(f).value=get(f,'');$(f).oninput=()=>put(f,$(f).value)}
@@ -418,7 +418,7 @@ $('qc').onclick=v=>{const k=v.target.dataset.k;if(k)quiz(k)};$('dc').onclick=v=>
 document.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;if(a.dataset.c)put('terakhir',{c:a.dataset.c,u:a.getAttribute('href')});if(a.dataset.go){dk=a.dataset.go;$('fm').value=dk;if(Q[dk])quiz(dk)}});
 $('v-mk').onchange=v=>{const m=cur.s[sb].m[v.target.dataset.i];if(m){if(v.target.checked)done[m.u]=1;else delete done[m.u];put('selesai',done);prog()}};
 $('q').oninput=find;
-function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis',API?'diskusi':'','aplikasi','profil'].includes(h)?h:'materi';
+function route(){const h=location.hash.slice(1)||'materi',c=by(h),v=c?'mk':['materi','kuis','diskusi','aplikasi','profil'].includes(h)?h:'materi';
  for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+v;
  for(const a of document.querySelectorAll('nav a'))a.getAttribute('href')==='#'+(c?'materi':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  document.title=(c?c.n+' | ':'')+'Ruang Kuliah Andri Helmi';if(c)course(c);else if(v==='materi'){home();find()}else if(v==='diskusi')talk();scrollTo(0,0)}
