@@ -86,11 +86,11 @@ label{display:block;font-weight:700;margin-bottom:6px}
 @media(max-width:860px){.disk{grid-template-columns:minmax(0,1fr)}}#ask{display:none}@media(max-width:860px){#ask{display:inline-flex;margin-bottom:18px}}@media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.chips button{flex:none}}
 </style>
 <style>
-.tv{height:520px;border:2px solid var(--line);border-radius:24px;overflow:hidden}.tv>div{height:100%}.cat{color:var(--soft);font-size:14px;margin:10px 0 0;max-width:80ch}
+.tv{height:520px!important;border:2px solid var(--line);border-radius:24px;overflow:hidden}.tv>div,.tv iframe{height:100%!important;width:100%!important}.cat{color:var(--soft);font-size:14px;margin:10px 0 0;max-width:80ch}
 .dua{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:start}.dua h2,.ttl3{font-size:clamp(22px,2.6vw,30px);margin:40px 0 14px}
 .kurs{width:100%;border-collapse:collapse}.kurs td,.kurs th{padding:11px 4px;border-bottom:1px solid var(--line);text-align:left}.kurs td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.kurs small{color:var(--soft);font-weight:500;margin-left:6px}
 .mak{border-bottom:1px solid var(--line);padding:0 0 18px;margin-bottom:18px}.mak h3{font-size:17px}.mak .big2{font:600 34px/1.2 Unbounded,sans-serif;letter-spacing:-.02em;margin:6px 0}.mak p{margin:0 0 6px}.mak small{color:var(--soft);font-size:14px}
-@media(max-width:760px){.dua{grid-template-columns:minmax(0,1fr);gap:0}.tv{height:440px}}
+@media(max-width:760px){.dua{grid-template-columns:minmax(0,1fr);gap:0}.tv{height:440px!important}}
 </style>
 <section id="v-pasar" hidden><div class="w"><a class="back" href="#materi">Kembali ke halaman awal</a><h1 class="ttl">Pantau ekonomi</h1><p class="lead">Angka nyata untuk bahan diskusi di kelas. Pilih nama di atas grafik untuk berganti saham.</p>
 <div class="tv" id="tv"></div><p class="cat">Grafik dari <a href="https://id.tradingview.com/symbols/IDX-COMPOSITE/" target="_blank" rel="noopener">TradingView</a>. Harga saham di sini adalah data penutupan, bukan detik ini juga. Untuk harga saat bursa buka, lihat <a href="https://www.idx.co.id/id" target="_blank" rel="noopener">situs Bursa Efek Indonesia</a>. Ditampilkan untuk belajar, bukan ajakan membeli atau menjual.</p>
