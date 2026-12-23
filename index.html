@@ -56,7 +56,7 @@ label{display:block;font-weight:700;margin-bottom:6px}
 .ihsg{background:var(--act);color:var(--actink);border-radius:24px;padding:16px 20px;text-decoration:none;display:flex;align-items:center;gap:12px;justify-content:space-between;line-height:1.35;font-size:14px}.ihsg b{display:block;font-size:16px}.ihsg svg{width:76px;flex:none}@media(prefers-color-scheme:dark){.ihsg{background:var(--pane);color:var(--ink)}}
 @media(max-width:900px){.eko{grid-template-columns:minmax(0,1fr)}}@media(max-width:760px){.eko{gap:10px;margin-bottom:14px}.angka{grid-template-columns:repeat(4,148px);overflow-x:auto;border-radius:20px;scrollbar-width:none}.angka div{padding:10px 14px}.angka small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ihsg{border-radius:20px;padding:10px 16px;min-height:52px}.ihsg span{font-size:0}.ihsg b{font-size:15px}.ihsg svg{width:56px}}
 </style>
-<section id="v-materi"><div class="w"><div class="hero" id="hero" data-w="siang"><svg id="sky" viewBox="0 0 600 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="ht"><p class="now"><span id="tgl"></span><time id="jam"></time></p><h1><span id="sapa">Halo,</span> mau belajar apa hari ini?</h1><div class="cari"><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div></div>
+<section id="v-materi"><div class="w"><div class="hero" id="hero" data-w="siang"><svg id="sky" viewBox="0 0 600 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"></svg><div class="ht"><p class="now"><span id="tgl"></span><time id="jam"></time></p><h1><span id="sapa">Halo,</span> <span id="ajak">mau belajar apa hari ini?</span></h1><div class="cari"><label for="q">Cari materi</label><input class="in" id="q" type="search" placeholder="Misal: regresi, sampling, L/C" autocomplete="off"></div></div></div>
 <div class="res" id="res" aria-live="polite" hidden></div><div id="home"><div class="last" id="last" hidden></div><section class="eko" aria-label="Angka ekonomi terkini"><div class="angka" id="ek"></div><a class="ihsg" href="#pasar"><span><b>IHSG, saham, dan kurs</b>Lihat grafik dan angka lengkapnya</span><svg viewBox="0 0 120 50" aria-hidden="true"><path d="M4 42 24 30l16 8 20-24 16 12 18-18 22 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></section>
 <div class="covers" id="covers"></div>
 <h2 class="ttl2">Buat hari ini</h2><div class="hari"><div class="ist" id="ist"></div><div class="soal" id="sh"></div></div></div></div></section>
@@ -610,9 +610,19 @@ function home(){
 }
 // Waktu selalu WIB, supaya sama untuk semua mahasiswa
 const wib=()=>new Date(Date.now()+252e5),HR=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
-let wl='';function langit(){const d=wib(),h=d.getUTCHours()+d.getUTCMinutes()/60,w=h>=4&&h<11?'pagi':h>=11&&h<15?'siang':h>=15&&h<18?'sore':'malam',dd=n=>String(n).padStart(2,'0');
+/* tiap waktu punya empat pasang warna (langit, bukit) dan empat ajakan; tidak pernah sama dengan kunjungan sebelumnya */
+const SUASANA={pagi:[['#ffe08a','#fff3c9'],['#ffc6d9','#ffe5ee'],['#bdf0d0','#e2faea'],['#ffcfa3','#ffe9d3']],
+ siang:[['#9ad7ff','#d8f0ff'],['#7fe3d4','#cdf6ef'],['#c5ec7e','#e8f9c8'],['#b3c7ff','#dfe7ff']],
+ sore:[['#ffa987','#ffd0ba'],['#ff9fb8','#ffd0dc'],['#d3a8ff','#ead5ff'],['#ffbf5e','#ffe0ac']],
+ malam:[['#2a2266','#43389a'],['#0f3b4f','#1d5f78'],['#4a1d55','#713181'],['#16325c','#28528f']]},
+AJAK={pagi:['mau belajar apa hari ini?','siap belajar hal baru?','yuk, mulai dari satu materi!','semangat kuliah hari ini!'],
+ siang:['mau belajar apa hari ini?','masih semangat belajar?','lanjut satu materi, yuk!','coba satu kuis, yuk!'],
+ sore:['mau belajar apa hari ini?','yuk, ulang materi tadi!','santai sambil belajar, yuk!','sudah coba kuis hari ini?'],
+ malam:['mau belajar apa hari ini?','baca satu materi, yuk!','mau siapkan kuliah besok?','belajar santai malam ini?']},
+putar=(k,n)=>{const a=get(k,-1);let i=Math.floor(Math.random()*(a<0?n:n-1));if(a>=0&&i>=a)i++;put(k,i);return i};
+let wkt='',wl='';function langit(){const d=wib(),h=d.getUTCHours()+d.getUTCMinutes()/60,w=h>=4&&h<11?'pagi':h>=11&&h<15?'siang':h>=15&&h<18?'sore':'malam',dd=n=>String(n).padStart(2,'0');
  $('tgl').textContent=`${HR[d.getUTCDay()]}, ${d.getUTCDate()} ${BL[d.getUTCMonth()]} ${d.getUTCFullYear()}`;$('jam').textContent=`${dd(d.getUTCHours())}.${dd(d.getUTCMinutes())} WIB`;
- const k=w+dd(d.getUTCHours())+dd(d.getUTCMinutes());if(k===wl)return;wl=k;$('hero').dataset.w=w;$('sapa').textContent=`Selamat ${w},`;
+ const k=w+dd(d.getUTCHours())+dd(d.getUTCMinutes());if(k===wl)return;wl=k;if(w!==wkt){wkt=w;const [a,b]=SUASANA[w][putar('langit-'+w,4)],H=$('hero');H.dataset.w=w;H.style.setProperty('--sky',a);H.style.setProperty('--hill',b);$('sapa').textContent=`Selamat ${w},`;$('ajak').textContent=AJAK[w][putar('ajak-'+w,4)]}
  const f=x=>232-165*Math.exp(-(((x-400)/92)**2)/2),mal=h>=18||h<6,t=mal?((h+6)%24)/12:(h-6)/12,x=235+t*330,y=f(x);let c='M-3000 232';for(let i=0;i<=600;i+=10)c+='L'+i+' '+f(i).toFixed(1);
  $('sky').innerHTML=(mal?[[318,92],[352,44],[470,30],[545,70],[590,24]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="2.500" fill="#fff"/>`).join(''):'')+`<path d="${c}L3000 232V900H-3000Z" fill="var(--hill)"/><path d="M400 67v833" stroke="var(--on)" stroke-width="2.500" stroke-dasharray="6 7" opacity=".45"/><circle cx="${x}" cy="${y}" r="24" fill="${mal?'#fff3c4':'#ffd43b'}" stroke="#1c1836" stroke-width="4"/>${mal?`<circle cx="${x-7}" cy="${y-5}" r="4.500" fill="#e2cf8a"/><circle cx="${x+8}" cy="${y+7}" r="3" fill="#e2cf8a"/>`:''}`}
 let hr=-1;function harian(){const n=Math.floor(wib()/864e5);if(n===hr)return;hr=n;const I=$('istilah').textContent.trim().split('\n'),[c,j,t]=I[n%I.length].split('|'),b=by(c);
