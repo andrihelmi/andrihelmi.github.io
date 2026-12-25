@@ -1809,7 +1809,7 @@ krd:`<rect x="80" y="30" width="130" height="172" rx="12" fill="#fff"/><path d="
 bi:`<circle cx="190" cy="118" r="78" fill="#fff" stroke="${K}" stroke-width="8"/><path d="M112 118h156M190 40c-52 44-52 112 0 156M190 40c52 44 52 112 0 156M124 78h132M124 158h132" fill="none" stroke="${K}" stroke-width="6"/><circle cx="142" cy="78" r="13" fill="#ffd43b" stroke="${K}" stroke-width="5"/><circle cx="238" cy="158" r="13" fill="#5fd4c4" stroke="${K}" stroke-width="5"/>`,
 bm:`<rect x="50" y="50" width="230" height="140" rx="12" fill="#fff" stroke="${K}" stroke-width="7"/><path d="M96 50v98M142 50v98M188 50v98M234 50v98M50 148h230M165 148v42M96 99h46M188 99h46" stroke="${K}" stroke-width="5"/><path fill="#ffd43b" d="M150 66h30v28h-30z"/><path fill="#ff8db4" d="M60 72h26v26H60zM244 90h26v26h-26z"/><path fill="#5fd4c4" d="M104 110h28v26h-28zM196 62h28v26h-28z"/><path fill="#8fb8ff" d="M70 158h72v20H70zM184 158h72v20h-72z"/>`,
 crm:`<path d="M60 46h130a18 18 0 0 1 18 18v52a18 18 0 0 1-18 18H104l-30 26v-26H60a18 18 0 0 1-18-18V64a18 18 0 0 1 18-18z" fill="#fff"/><path d="M125 116c-60-34-22-68 0-44 22-24 60 10 0 44z" fill="#ff5c8a"/><path d="M176 104h84a16 16 0 0 1 16 16v34a16 16 0 0 1-16 16h-4v22l-24-22h-56a16 16 0 0 1-16-16v-34a16 16 0 0 1 16-16z" fill="${K}"/><path d="M190 128h56M190 146h34" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/>`,
-llp:`<path d="M96 88h38v34H96zM138 88h38v34h-38z" fill="#ff8db4"/><path d="M180 88h38v34h-38zM117 50h38v34h-38z" fill="#ffd43b"/><path d="M159 50h38v34h-38z" fill="#fff"/><path d="M226 60h30v62h-30z" fill="#fff"/><path d="M60 126h222l-28 46H92z" fill="${K}"/><path d="M-14 178q22-16 44 0t44 0 44 0 44 0 44 0 44 0 50-6v28H-14z" fill="#fff"/>`};
+llp:`<path d="M96 88h38v34H96zM138 88h38v34h-38z" fill="#ff8db4" stroke="${K}" stroke-width="4"/><path d="M180 88h38v34h-38zM117 50h38v34h-38z" fill="#ffd43b" stroke="${K}" stroke-width="4"/><path d="M159 50h38v34h-38z" fill="#fff" stroke="${K}" stroke-width="4"/><path d="M226 60h30v62h-30z" fill="#fff"/><path d="M60 126h222l-28 46H92z" fill="${K}"/><path d="M-14 178q22-16 44 0t44 0 44 0 44 0 44 0 44 0 50-6v28H-14z" fill="#fff"/>`};
 const art=c=>`<svg viewBox="0 0 300 200" aria-hidden="true">${ART[c]}</svg>`;
 const link=x=>/^https?:/.test(x)?x:`https://drive.google.com/file/d/${x}/view`;
 const read=()=>{const o=[];for(const l of $('data').textContent.trim().split('\n')){const p=l.split('|'),c=o.at(-1);if(l[0]==='#')o.push({id:p[0].slice(1),n:p[1],c:p[2],d:p[3],s:[],m:[]});else if(l[0]==='@')c.s.push({n:p[0].slice(1),b:p[1],bu:p[2],m:[]});else{const m={p:p[0],j:p[1],u:link(p[2])};c.s.at(-1).m.push(m);c.m.push(m)}}return o};
@@ -1825,6 +1825,9 @@ function home(){
 }
 // Waktu selalu WIB, supaya sama untuk semua mahasiswa
 const wib=()=>new Date(Date.now()+252e5),HR=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+/* warna mata kuliah berganti tiap hari (WIB): tiga paket sembilan warna, digeser tiap tiga hari, berulang setelah 27 hari */
+const WARNA=['ffd43b ff8db4 5fd4c4 ff9259 c4a8ff 8fb8ff ff8a80 bde56f 7fdcf2','9be7a8 ffb37a b9b4ff ffe27a 6fd0e8 ffa3c7 a8e05f d9a6f5 ff9c8f','ffc861 8fd6ff f7a1d8 8ee6c9 ff9f7a aebcff dcec6a ff95a3 69d8d0'].map(x=>x.split(' ')),WS=document.head.appendChild(document.createElement('style'));let wh=-1;
+function warna(){const n=Math.floor(wib()/864e5);if(n===wh)return;wh=n;WS.textContent='stat met mk alk krd llp bi bm crm'.split(' ').map((c,i)=>`.${c}{--c:#${WARNA[n%3][(i+Math.floor(n/3)*4)%9]}}`).join('')}
 /* tiap waktu punya empat pasang warna (langit, bukit) ; motivasi diambil dari kelompok umum dan waktu itu, yang belum pernah muncul didahulukan */
 const SUASANA={pagi:[['#ffe08a','#fff3c9'],['#ffc6d9','#ffe5ee'],['#bdf0d0','#e2faea'],['#ffcfa3','#ffe9d3']],
  siang:[['#9ad7ff','#d8f0ff'],['#7fe3d4','#cdf6ef'],['#c5ec7e','#e8f9c8'],['#b3c7ff','#dfe7ff']],
@@ -2007,7 +2010,7 @@ const W={};{let k;for(const l of $('karya').textContent.trim().split('\n'))if(l[
 let wk='Buku',all=0;function works(){const L=W[wk];$('kc').innerHTML=Object.keys(W).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===wk}">${k}</button>`).join('');$('km').hidden=true;
  $('kl').innerHTML=L.map(x=>{const i=`<span class="yr">${x.y}</span><span><b>${e(x.j)}</b><small>${e(x.t)}</small></span>`;return x.u?`<a href="${e(x.u)}" ${A}>${i}</a>`:`<div class="nt">${i}</div>`}).join('')}
 $('kc').onclick=v=>{const k=v.target.dataset.k;if(k){wk=k;all=0;works()}};$('km').onclick=()=>{all=1;works()};works();
-addEventListener('hashchange',route);ulas();route();ekon();kurs();$('th').textContent=wib().getUTCFullYear();langit();istilah();satu();setInterval(langit,5e3);
+addEventListener('hashchange',route);ulas();route();ekon();kurs();$('th').textContent=wib().getUTCFullYear();warna();langit();istilah();satu();setInterval(()=>{warna();langit()},5e3);
 // penghitung kunjungan: paling banyak sekali per perangkat per hari, hanya di alamat resmi
 if(location.hostname==='andrihelmi.github.io'){const w=wib().toISOString(),h=w.slice(0,10),bl=h.slice(0,7),tg=+h.slice(8),mi=Math.ceil(tg/7),u='https://abacus.jasoncameron.dev/',baru=!navigator.webdriver&&get('kunjung')!==h,
  a=(k,x)=>fetch(u+(x?'hit':'get')+'/andrihelmi.github.io/'+k).then(r=>r.ok?r.json():r.status===404?{value:0}:Promise.reject()).then(d=>d.value),ak=new Date(Date.UTC(+h.slice(0,4),+h.slice(5,7),0)).getUTCDate(),
