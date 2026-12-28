@@ -424,17 +424,21 @@ semua|Kamu mengutip buku ini. Apa isi pokoknya?|Penguji mengecek apakah sumberny
 <script type="text/plain" id="data">
 #statistika|Statistika|stat|Dari menyajikan data sampai analisis regresi.|D3|statistika
 @Statistika
-Silabus|Silabus|1YFlkqpvu7ggq_-MU_LHfDKkhOncy0xmZ
-1|Pengantar statistika|1xRMO_qhoPQwlD1sUA94-UqNJRnDMAJRD
-2|Penyajian data dan distribusi frekuensi|1GtFrUVAuXP9Ucl6Wn_qTm6UqmmzymsoQ
-3-4|Ukuran gejala pusat dan ukuran letak|1LyjE-6o8Yt3zZYTOxekf-XCsjWqJBjzU
-5|Ukuran dispersi data|14o_TGAtdPDHAlpsXgdl6-mT-TlbrJ_i5
-6-7|Analisis deret berkala|1cgZes4hpzRR_GVoaK3dr66RVwPHRgFYY
-9|Uji beda rata-rata satu sampel|1s4iPibooU82PgJ5k_w1u3P3O5OOx-QKF
-10|Uji beda rata-rata dua sampel|1xWpPwU5oMt8R_unQalaUl71VycDa-hU1
-11|Uji beda lebih dari dua sampel (ANOVA)|1Mqj2QV-usb2vH1l-e-X3f0xP6jpXyla2
-12-13|Analisis korelasi|1AQbvmTG73gWvZbXNL3FG7kCgdysUvxxx
-14-15|Analisis regresi linear|1OBArY78pJjlAxUk3SdPxe3u8uu78gngL
+Silabus|Silabus mata kuliah|18jw0bludPu1ZWisOIkeSaxL7VYkILy3P
+1|Ruang lingkup statistika|1Ubnd9KIphq2osb6Hzv9wYAK3Mf0HhU_W
+2|Penyajian data dan distribusi frekuensi|1_IBYUpII0hiafDZAVhLbP2Vjr5fTzlQ6
+3|Ukuran gejala pusat|1mkv6NBfZukJz_uRVsrVAxW6tua9vq13o
+4|Ukuran letak|15E1ey3F6eIpZLvDtIJQHieemYfBM2GbN
+5|Ukuran dispersi, kemiringan, dan keruncingan|1ed_xJrrk23yPQAUlAqHLGZJi_XGaN-fP
+6|Analisis deret berkala I|1dHzNymog5waV2F_fdbMAQXI5awY67okh
+7|Analisis deret berkala II|158Fd6CtD0ovvMOxZDpHBdzZ7PMXJ-mLV
+9|Uji hipotesis rata-rata satu sampel|1DFSiTeimbzO8pA88Rwb6iG_SJFzaNo05
+10|Uji hipotesis rata-rata dua sampel|1s-iLvLlgfW_CPVNIycQFSW3O7MEhBvQb
+11|Uji ANOVA|1B0utC-SDDjMevdu4PvWbe-KoAc6MwsTP
+12|Analisis korelasi I (Pearson)|1GhCOXSYij8Uo0NhpafdyTSPazlFtAI3A
+13|Analisis korelasi II (signifikansi dan Spearman)|1M2IY1vOofUjZ0llHHfkxMGXCu3cMfgS7
+14|Analisis regresi linear I|1yXJw8fjMzHAMh1iyM08psqAOMZ0F3rYA
+15|Analisis regresi linear II dan pengenalan SPSS|1E-jGr1BmSrfKOdGsgKF4J8xAbWqRoCu5
 #metode-penelitian|Metode Penelitian|met|Bekal menyusun proposal, dari rumusan masalah sampai analisis data.|D3|metode-penelitian
 @Metode Penelitian
 Silabus|Silabus mata kuliah|1xnn4DhqEtQ9aN4iX6AqlISECcEjeDPIy
@@ -2171,7 +2175,7 @@ const link=x=>/^https?:/.test(x)?x:`https://drive.google.com/file/d/${x}/view`;
 const read=()=>{const o=[];for(const l of $('data').textContent.trim().split('\n')){const p=l.split('|'),c=o.at(-1);if(l[0]==='#')o.push({id:p[0].slice(1),n:p[1],c:p[2],d:p[3],lv:p[4],q:p[5],s:[],m:[]});else if(l[0]==='@')c.s.push({n:p[0].slice(1),b:p[1],bu:p[2],m:[]});else{const m={p:p[0],j:p[1],u:link(p[2])};c.s.at(-1).m.push(m);c.m.push(m)}}return o};
 const C=read(),Q={};TP={};{let k,t='';for(const l of $('soal').textContent.trim().split('\n'))if(l[0]==='#'){Q[k=l.slice(1)]=[];TP[k]=[];t=''}else if(l[0]==='~'){const [j,n]=l.slice(1).split('=');n.split(',').forEach(i=>Q[k][i].t=j)}else if(l[0]==='@')TP[k].includes(t=l.slice(1))||TP[k].push(t);else{const p=l.split('|');Q[k].push({k,t,id:k+Q[k].length,q:p[0],o:p.slice(1,5),w:p[5]})}}
 /* judul materi yang isinya sama dengan sesi lain memakai kumpulan soal yang sama */
-const SAMA={'Pengantar statistika bisnis':'Pengantar statistika','Pengantar statistika sosial':'Pengantar statistika','Penyajian data':'Penyajian data dan distribusi frekuensi','Daftar distribusi frekuensi':'Penyajian data dan distribusi frekuensi','Ukuran gejala pusat dan ukuran letak (ringkas)':'Ukuran gejala pusat dan ukuran letak','Pemasaran internasional (tambahan)':'Pemasaran internasional','Variabel penelitian dan kerangka pemikiran':'Variabel penelitian','Definisi operasional variabel dan pengukuran':'Definisi operasional variabel','Teknik sampling penelitian':'Teknik sampling','Interpretasi dan analisis data 1':'Dasar analisis data','Interpretasi dan analisis data 2':'Interpretasi dan analisis data II (data sekunder dan software)','Interpretasi dan analisis data 3':'Interpretasi dan analisis data I (data primer)'},tpk=(k,j)=>{j=SAMA[j]||j;return TP[k]?.includes(j)?j:''},soalT=(k,t)=>t?Q[k].filter(x=>x.t===t):Q[k]
+const SAMA={'Ruang lingkup statistika':'Pengantar statistika','Ukuran gejala pusat':'Ukuran gejala pusat dan ukuran letak','Ukuran letak':'Ukuran gejala pusat dan ukuran letak','Ukuran dispersi, kemiringan, dan keruncingan':'Ukuran dispersi data','Analisis deret berkala I':'Analisis deret berkala','Analisis deret berkala II':'Analisis deret berkala','Uji hipotesis rata-rata satu sampel':'Uji beda rata-rata satu sampel','Uji hipotesis rata-rata dua sampel':'Uji beda rata-rata dua sampel','Uji ANOVA':'Uji beda lebih dari dua sampel (ANOVA)','Analisis korelasi I (Pearson)':'Analisis korelasi','Analisis korelasi II (signifikansi dan Spearman)':'Analisis korelasi','Analisis regresi linear I':'Analisis regresi linear','Analisis regresi linear II dan pengenalan SPSS':'Analisis regresi linear','Pengantar statistika bisnis':'Pengantar statistika','Pengantar statistika sosial':'Pengantar statistika','Penyajian data':'Penyajian data dan distribusi frekuensi','Daftar distribusi frekuensi':'Penyajian data dan distribusi frekuensi','Ukuran gejala pusat dan ukuran letak (ringkas)':'Ukuran gejala pusat dan ukuran letak','Pemasaran internasional (tambahan)':'Pemasaran internasional','Variabel penelitian dan kerangka pemikiran':'Variabel penelitian','Definisi operasional variabel dan pengukuran':'Definisi operasional variabel','Teknik sampling penelitian':'Teknik sampling','Interpretasi dan analisis data 1':'Dasar analisis data','Interpretasi dan analisis data 2':'Interpretasi dan analisis data II (data sekunder dan software)','Interpretasi dan analisis data 3':'Interpretasi dan analisis data I (data primer)'},tpk=(k,j)=>{j=SAMA[j]||j;return TP[k]?.includes(j)?j:''},soalT=(k,t)=>t?Q[k].filter(x=>x.t===t):Q[k]
 /* matkul serumpun berbagi bank soal yang sama, tanpa membedakan jenjang */
 const BK={...Q};for(const c of C)if(c.q&&c.q!==c.id&&c.m.some(m=>TP[c.q].includes(SAMA[m.j]||m.j))){Q[c.id]=BK[c.q];TP[c.id]=TP[c.q]}
 const by=i=>C.find(c=>c.id===i),ses=p=>/^\d/.test(p)?'Sesi '+p:p,A='target="_blank" rel="noopener"';
